@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-29T07:00:14.806961+00:00",
-  "last_count": 3,
+  "last_success": "2026-11-29T17:37:54.075328+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "4955708101": {
@@ -14,7 +14,11 @@
     "5007969101": {
       "title": "Senior Data Scientist",
       "first_seen": "2026-11-01T19:29:19.169229+00:00"
+    },
+    "5054489101": {
+      "title": "Senior Software Engineer",
+      "first_seen": "2026-11-29T17:37:54.075328+00:00"
     }
   },
-  "last_board_total": 4
+  "last_board_total": 5
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-29T07:00:14.812849+00:00",
-  "last_count": 148,
+  "last_success": "2026-11-29T17:37:54.077986+00:00",
+  "last_count": 142,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -14,10 +14,6 @@
     "d85072cf-3d47-4c42-a760-2c691af6093b": {
       "title": "AI Algorithm Engineer - Vision Localization Group",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "5b373ab2-fb86-4ce5-a393-5d838e28b2c4": {
-      "title": "Algo Software Engineer",
-      "first_seen": "2026-11-24T23:49:58.136821+00:00"
     },
     "4445a729-d5ec-4ae4-b1f6-5bea979b4dce": {
       "title": "Algorithm Developer - Vision Algorithms",
@@ -66,10 +62,6 @@
     "a24468db-ec96-48fc-bb2b-fcd576e39ba1": {
       "title": "Autonomous Vehicle System Integrator",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
-    "52e503fe-c6a7-4df9-bd51-eb187a286716": {
-      "title": "AV Perception Product Manager",
-      "first_seen": "2026-11-24T02:06:09.953477+00:00"
     },
     "73a2fc5d-ed55-4bd5-b421-ba40955d8247": {
       "title": "Backend Team Lead - REM Engineering",
@@ -215,10 +207,6 @@
       "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "2da0a061-36d1-4c97-b45e-17aee11fb49b": {
-      "title": "Experienced Deep Learning Optimization Engineer- Compilers Team",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
     "25b51d8d-b2aa-49b9-9864-3b78e8a2a591": {
       "title": "Experienced DFT Engineer",
       "first_seen": "2026-09-07T12:15:49.288407+00:00"
@@ -255,10 +243,6 @@
       "title": "Experienced Software Engineer - Data Systems & Tools",
       "first_seen": "2026-10-12T21:12:11.890194+00:00"
     },
-    "86638ec0-b5f8-4cd5-b3f9-19b1b8932368": {
-      "title": "Experienced Software Linux Integration Engineer - OS team",
-      "first_seen": "2026-11-05T17:16:53.363700+00:00"
-    },
     "a7d5dc9d-6f9f-4572-8932-71f57cc6c7db": {
       "title": "Experienced Technical Project Manager",
       "first_seen": "2026-11-04T21:13:28.707222+00:00"
@@ -290,10 +274,6 @@
     "f405d1be-1fde-4d92-8710-96d8ed0cc620": {
       "title": "IC Package Layout Engineer",
       "first_seen": "2026-10-11T12:36:12.433855+00:00"
-    },
-    "c964c792-eff5-4427-a847-38144b9cd7cd": {
-      "title": "Information Security Engineer",
-      "first_seen": "2026-10-13T16:52:25.844896+00:00"
     },
     "0f1300dc-6177-4b40-a0c3-4678149293da": {
       "title": "Integration and Validation Architect",
@@ -347,10 +327,6 @@
       "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
       "first_seen": "2026-11-04T14:18:43.080260+00:00"
     },
-    "ba1193d8-8c0f-4103-a04c-be61e67c6b5e": {
-      "title": "Physical Design  Backend Engineer",
-      "first_seen": "2026-08-31T20:45:43.754663+00:00"
-    },
     "570619b3-b8ec-478c-916a-04c588feb434": {
       "title": "Physical Design Expert",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -380,10 +356,6 @@
       "first_seen": "2026-10-12T10:35:45.180661+00:00"
     },
     "c980d794-a1c8-41c3-ae2c-730e1260831e": {
-      "title": "Reinforcement Learning Researcher | Learned-Policy Group",
-      "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
-    "cfd0e9f7-d62e-408b-90e5-91d3046d130e": {
       "title": "Reinforcement Learning Researcher | Learned-Policy Group",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
     },
@@ -422,14 +394,6 @@
     "a3c063b1-9d4e-436e-b0d8-c1619377be37": {
       "title": "Senior C++ Developer – Neural Network Integration & Production 3D Sensing Systems",
       "first_seen": "2026-11-18T00:53:02.709377+00:00"
-    },
-    "d1b15808-b89c-4b61-b329-438963133015": {
-      "title": "Senior Data & ML Engineer",
-      "first_seen": "2026-11-15T16:13:48.219620+00:00"
-    },
-    "0d17f0b5-29db-4e7e-8688-08f69d91ad0f": {
-      "title": "Senior Data & ML Engineer - 3D Perception Team",
-      "first_seen": "2026-10-25T11:10:18.615752+00:00"
     },
     "b88433c6-bee5-47be-a91b-9bd8ebe50d00": {
       "title": "Senior Deep Learning Algorithm Engineer",
@@ -535,6 +499,10 @@
       "title": "Software Group Manager - OS Integration & Automation",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
+    "cca5c58c-d3ad-46dd-935e-096f3724acc8": {
+      "title": "Software Integration Engineer",
+      "first_seen": "2026-11-29T17:37:54.077986+00:00"
+    },
     "5d23dc1d-fc84-427d-96cf-cd151087561d": {
       "title": "Solution Architect for Embedded Autonomous Vehicle System",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -555,6 +523,10 @@
       "title": "System Integration Engineer - Temporary Position",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
     },
+    "11c86fe6-fadd-4511-a7bd-3d71c5ef317a": {
+      "title": "Systems Engineer",
+      "first_seen": "2026-11-29T17:37:54.077986+00:00"
+    },
     "072a02e8-0ac6-47e8-b36d-a7c50b896ca6": {
       "title": "Talent Sourcer",
       "first_seen": "2026-11-26T16:44:07.724783+00:00"
@@ -570,6 +542,10 @@
     "24b128d9-342e-4127-9dac-cde79f0a8652": {
       "title": "Technical Program Manager",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
+    },
+    "abad479b-d0e5-45b9-b217-ad596fc6aedb": {
+      "title": "Technical Program Manager",
+      "first_seen": "2026-11-29T17:37:54.077986+00:00"
     },
     "a0f7bc46-fd68-481a-a646-46c2a943e031": {
       "title": "Technical Project Manager - EPGSW",
@@ -596,5 +572,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 178
+  "last_board_total": 172
 }

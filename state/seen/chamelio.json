@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-11-29T07:00:14.758742+00:00",
-  "last_count": 9,
+  "last_success": "2026-11-29T17:37:54.030666+00:00",
+  "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
     "20792f61-d947-4535-acb2-2f55814ce733": {
       "title": "Senior Fullstack Engineer",
       "first_seen": "2026-11-11T19:29:47.770807+00:00"
-    },
-    "b71809e1-4d9e-462e-b432-5d9c59adc8e8": {
-      "title": "Senior Backend Engineer",
-      "first_seen": "2026-11-03T16:57:44.508811+00:00"
     },
     "7144f524-5857-4b55-93e2-fa77f491177f": {
       "title": "Customer Success Manager – LegalTech",
@@ -40,5 +36,5 @@
       "first_seen": "2026-11-16T19:29:33.063148+00:00"
     }
   },
-  "last_board_total": 16
+  "last_board_total": 15
 }

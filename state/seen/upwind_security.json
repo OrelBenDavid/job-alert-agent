@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-29T07:00:14.862779+00:00",
-  "last_count": 24,
+  "last_success": "2026-11-29T17:37:54.105862+00:00",
+  "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
     "9F.472": {
@@ -38,6 +38,10 @@
     "CA.042": {
       "title": "Frontend Software Engineer",
       "first_seen": "2026-08-20T06:56:59.899617+00:00"
+    },
+    "1F.574": {
+      "title": "Junior Software Engineer, Platforms",
+      "first_seen": "2026-11-29T17:37:54.105862+00:00"
     },
     "80.574": {
       "title": "Legal Counsel",
@@ -100,5 +104,5 @@
       "first_seen": "2026-08-20T06:56:59.899617+00:00"
     }
   },
-  "last_board_total": 94
+  "last_board_total": 95
 }

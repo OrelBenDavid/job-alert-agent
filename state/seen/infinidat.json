@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-29T07:00:14.793882+00:00",
-  "last_count": 20,
+  "last_success": "2026-11-29T17:37:54.063395+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "4C.D6A": {
@@ -15,6 +15,10 @@
       "title": "C/C++ Senior Developer",
       "first_seen": "2026-10-29T18:22:31.234000+00:00"
     },
+    "C5.57E": {
+      "title": "DataPath Test Team Leader",
+      "first_seen": "2026-11-29T17:37:54.063395+00:00"
+    },
     "32.D63": {
       "title": "Experience Hardware Integration Engineer",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
@@ -27,6 +31,10 @@
       "title": "Hardware Validation Team Lead",
       "first_seen": "2026-11-22T11:00:36.982368+00:00"
     },
+    "0F.577": {
+      "title": "HR specialist",
+      "first_seen": "2026-11-29T17:37:54.063395+00:00"
+    },
     "BD.B6D": {
       "title": "In-direct Procurement Specialist",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
@@ -38,10 +46,6 @@
     "17.476": {
       "title": "IT Infrastructure Engineer",
       "first_seen": "2026-11-01T19:29:19.156279+00:00"
-    },
-    "3D.173": {
-      "title": "Junior Software Engineer",
-      "first_seen": "2026-11-26T16:44:07.692964+00:00"
     },
     "FD.F6B": {
       "title": "NPI Engineer",
@@ -84,5 +88,5 @@
       "first_seen": "2026-11-22T11:00:36.982368+00:00"
     }
   },
-  "last_board_total": 39
+  "last_board_total": 38
 }

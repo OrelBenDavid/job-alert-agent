@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-11-29T07:00:14.871009+00:00",
-  "last_count": 14,
+  "last_success": "2026-11-29T17:37:54.119169+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
-    "8323413": {
-      "title": "Enterprise Sales & Partnerships - Retail & New Verticals",
-      "first_seen": "2026-10-26T12:44:14.780958+00:00"
-    },
     "7865639": {
       "title": "Enterprise Sales - Retail Media",
       "first_seen": "2026-09-17T11:28:45.975440+00:00"
@@ -30,10 +26,6 @@
     "7218515": {
       "title": "Store Manager",
       "first_seen": "2026-08-18T19:28:38.367077+00:00"
-    },
-    "7483616": {
-      "title": "Strategy & Operations Manager",
-      "first_seen": "2026-11-26T16:44:07.849021+00:00"
     },
     "8417144": {
       "title": "Support Team Lead",
@@ -60,5 +52,5 @@
       "first_seen": "2026-10-26T20:24:20.719839+00:00"
     }
   },
-  "last_board_total": 185
+  "last_board_total": 183
 }

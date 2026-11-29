@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-11-29T07:00:14.795785+00:00",
+  "last_success": "2026-11-29T17:37:54.067006+00:00",
   "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
+    "BE.474": {
+      "title": "AI Inference Engineer",
+      "first_seen": "2026-11-15T16:13:48.175863+00:00"
+    },
     "3D.472": {
       "title": "Head of Corporate Security",
       "first_seen": "2026-11-11T19:29:47.835742+00:00"
@@ -10,10 +14,6 @@
     "07.57A": {
       "title": "Lab Engineer",
       "first_seen": "2026-11-18T20:20:40.890638+00:00"
-    },
-    "BE.474": {
-      "title": "ML Ops Engineer",
-      "first_seen": "2026-11-15T16:13:48.175863+00:00"
     },
     "78.266": {
       "title": "Security Researcher",

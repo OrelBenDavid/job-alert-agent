@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-29T07:00:14.863885+00:00",
-  "last_count": 42,
+  "last_success": "2026-11-29T17:37:54.112257+00:00",
+  "last_count": 43,
   "consecutive_failures": 0,
   "jobs": {
     "9A.472": {
@@ -30,6 +30,10 @@
     "96.614": {
       "title": "Data Path Senior Software Engineer",
       "first_seen": "2026-08-13T11:24:49.422813+00:00"
+    },
+    "89.D04": {
+      "title": "Frontend Developer",
+      "first_seen": "2026-11-29T17:37:54.112257+00:00"
     },
     "8F.946": {
       "title": "Graduate QA Automation Engineer",
@@ -172,5 +176,5 @@
       "first_seen": "2026-08-13T11:24:49.422813+00:00"
     }
   },
-  "last_board_total": 266
+  "last_board_total": 267
 }

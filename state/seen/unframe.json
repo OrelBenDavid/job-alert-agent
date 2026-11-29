@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-11-29T07:00:14.862376+00:00",
+  "last_success": "2026-11-29T17:37:54.105604+00:00",
   "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "5032551101": {
-      "title": "Applied AI Engineer",
+      "title": "Applied AI Researcher",
       "first_seen": "2026-11-10T19:36:40.272966+00:00"
     },
     "5010019101": {
@@ -23,9 +23,9 @@
       "title": "Full Stack Software Engineer",
       "first_seen": "2026-11-02T21:39:34.219344+00:00"
     },
-    "5016196101": {
+    "5054477101": {
       "title": "Group Product Manager – Product Growth",
-      "first_seen": "2026-10-26T20:24:20.705843+00:00"
+      "first_seen": "2026-11-29T17:37:54.105604+00:00"
     },
     "5030332101": {
       "title": "Product Manager",
@@ -35,9 +35,9 @@
       "title": "Recruiter",
       "first_seen": "2026-11-19T20:25:30.347843+00:00"
     },
-    "5009607101": {
+    "5054480101": {
       "title": "Software Engineering Tech Lead",
-      "first_seen": "2026-10-19T12:52:15.584027+00:00"
+      "first_seen": "2026-11-29T17:37:54.105604+00:00"
     }
   },
   "last_board_total": 24
