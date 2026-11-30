@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-30T07:53:20.002815+00:00",
-  "last_count": 7,
+  "last_success": "2026-11-30T22:19:42.434125+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "CE.076": {
@@ -19,10 +19,6 @@
       "title": "Product Manager, MSP",
       "first_seen": "2026-10-04T12:11:37.785712+00:00"
     },
-    "44.470": {
-      "title": "Sr. Devops Engineer",
-      "first_seen": "2026-10-28T20:11:58.092366+00:00"
-    },
     "23.C62": {
       "title": "Sr. X Developer",
       "first_seen": "2026-10-12T10:35:45.166048+00:00"
@@ -32,5 +28,5 @@
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
     }
   },
-  "last_board_total": 13
+  "last_board_total": 12
 }

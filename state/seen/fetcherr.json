@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-11-30T07:53:19.986390+00:00",
+  "last_success": "2026-11-30T22:19:42.408848+00:00",
   "last_count": 19,
   "consecutive_failures": 0,
   "jobs": {
@@ -26,14 +26,6 @@
     "B5.079": {
       "title": "Data Scientist",
       "first_seen": "2026-08-17T07:09:57.462329+00:00"
-    },
-    "DB.D6C": {
-      "title": "Data Scientist - Deep Learning Forecasting",
-      "first_seen": "2026-08-13T11:24:25.510473+00:00"
-    },
-    "DB.D6C-9D.50A": {
-      "title": "Data Scientist - Deep Learning Forecasting",
-      "first_seen": "2026-08-13T11:24:25.510473+00:00"
     },
     "4F.57D": {
       "title": "Data Scientist Engineer",
@@ -62,6 +54,14 @@
     "33.47F": {
       "title": "IT Team Lead",
       "first_seen": "2026-10-20T08:24:16.463316+00:00"
+    },
+    "8F.576": {
+      "title": "ML Engineer",
+      "first_seen": "2026-11-30T22:19:42.408848+00:00"
+    },
+    "8F.576-9D.50A": {
+      "title": "ML Engineer",
+      "first_seen": "2026-11-30T22:19:42.408848+00:00"
     },
     "B8.E68": {
       "title": "MLOps Team Lead",

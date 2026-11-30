@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-11-30T07:53:19.951211+00:00",
+  "last_success": "2026-11-30T22:19:42.349852+00:00",
   "last_count": 23,
   "consecutive_failures": 0,
   "jobs": {
@@ -26,10 +26,6 @@
     "8882917002": {
       "title": "Data Analyst",
       "first_seen": "2026-11-02T10:52:35.605094+00:00"
-    },
-    "8964692002": {
-      "title": "Data Engineer",
-      "first_seen": "2026-11-29T17:37:54.019077+00:00"
     },
     "8695882002": {
       "title": "DevOps Platform Engineer",
@@ -90,6 +86,10 @@
     "8535473002": {
       "title": "Senior Support Engineer",
       "first_seen": "2026-08-18T19:28:22.746067+00:00"
+    },
+    "8964692002": {
+      "title": "Software Engineer",
+      "first_seen": "2026-11-29T17:37:54.019077+00:00"
     },
     "8868191002": {
       "title": "Software Team Leader- Domain Team",

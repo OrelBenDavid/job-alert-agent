@@ -1,12 +1,16 @@
 {
-  "last_success": "2026-11-30T07:53:20.059696+00:00",
-  "last_count": 1,
+  "last_success": "2026-11-30T22:19:42.524205+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
+    "4525471009": {
+      "title": "Red Team Developer",
+      "first_seen": "2026-11-30T22:19:42.524205+00:00"
+    },
     "4260248009": {
       "title": "Security Researcher",
       "first_seen": "2026-08-18T19:28:34.673082+00:00"
     }
   },
-  "last_board_total": 5
+  "last_board_total": 6
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-30T07:53:19.972380+00:00",
-  "last_count": 17,
+  "last_success": "2026-11-30T22:19:42.385334+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "5549978004": {
@@ -43,10 +43,6 @@
       "title": "Onboarding Manager- Mid Market & Enterprise team",
       "first_seen": "2026-09-22T11:24:07.967567+00:00"
     },
-    "5840326004": {
-      "title": "Product Manager",
-      "first_seen": "2026-08-18T19:28:22.756143+00:00"
-    },
     "6209632004": {
       "title": "Senior Backend Platform Engineer",
       "first_seen": "2026-09-28T21:11:02.381001+00:00"
@@ -72,5 +68,5 @@
       "first_seen": "2026-10-22T17:01:56.033791+00:00"
     }
   },
-  "last_board_total": 37
+  "last_board_total": 73
 }
