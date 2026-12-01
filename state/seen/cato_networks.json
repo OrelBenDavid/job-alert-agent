@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-30T22:19:42.364192+00:00",
-  "last_count": 39,
+  "last_success": "2026-12-01T15:43:02.741580+00:00",
+  "last_count": 41,
   "consecutive_failures": 0,
   "jobs": {
     "4951235101": {
@@ -19,13 +19,17 @@
       "title": "Automation Engineer - Networking",
       "first_seen": "2026-11-22T11:00:36.910856+00:00"
     },
-    "5041536101": {
-      "title": "DevOps Engineer",
-      "first_seen": "2026-11-19T20:25:30.203432+00:00"
+    "5049002101": {
+      "title": "Deal Desk Team Lead",
+      "first_seen": "2026-12-01T15:43:02.741580+00:00"
     },
     "5042127101": {
       "title": "DevOps Engineer",
       "first_seen": "2026-11-25T19:06:15.862342+00:00"
+    },
+    "5041536101": {
+      "title": "DevOps Engineer",
+      "first_seen": "2026-11-19T20:25:30.203432+00:00"
     },
     "4853323101": {
       "title": "Full Stack Developer",
@@ -38,6 +42,10 @@
     "4967083101": {
       "title": "GTM Product Marketing Manager EMEA",
       "first_seen": "2026-11-18T11:28:43.364025+00:00"
+    },
+    "5054488101": {
+      "title": "HR Operations",
+      "first_seen": "2026-12-01T15:43:02.741580+00:00"
     },
     "4832252101": {
       "title": "IT Support Specialist",
@@ -123,6 +131,10 @@
       "title": "Software Architect",
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     },
+    "5036503101": {
+      "title": "Software Engineer",
+      "first_seen": "2026-11-17T15:51:27.161943+00:00"
+    },
     "5030360101": {
       "title": "Software Engineer",
       "first_seen": "2026-11-10T19:36:40.115616+00:00"
@@ -134,10 +146,6 @@
     "5030362101": {
       "title": "Software Engineer",
       "first_seen": "2026-11-10T19:36:40.115616+00:00"
-    },
-    "5036503101": {
-      "title": "Software Engineer",
-      "first_seen": "2026-11-17T15:51:27.161943+00:00"
     },
     "5028381101": {
       "title": "Software Engineer Data Platform",
@@ -160,5 +168,5 @@
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     }
   },
-  "last_board_total": 118
+  "last_board_total": 121
 }

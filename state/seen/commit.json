@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-11-30T22:19:42.384722+00:00",
-  "last_count": 49,
+  "last_success": "2026-12-01T15:43:02.751040+00:00",
+  "last_count": 51,
   "consecutive_failures": 0,
   "jobs": {
     "17.574": {
@@ -54,6 +54,10 @@
     "6E.47E": {
       "title": "DevOps Tech Lead- Cloud Security",
       "first_seen": "2026-11-08T10:06:45.174906+00:00"
+    },
+    "00.67E": {
+      "title": "Experienced Back-End Engineer",
+      "first_seen": "2026-12-01T15:43:02.751040+00:00"
     },
     "65.56C": {
       "title": "GenAI Expert",
@@ -183,6 +187,10 @@
       "title": "Systems & Infrastructure Administrator (AI-Enabled)",
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
     },
+    "30.67C": {
+      "title": "אינטגרטור/ית",
+      "first_seen": "2026-12-01T15:43:02.751040+00:00"
+    },
     "70.86A": {
       "title": "אינטגרטור/ית RF",
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
@@ -200,5 +208,5 @@
       "first_seen": "2026-10-12T21:12:11.505587+00:00"
     }
   },
-  "last_board_total": 126
+  "last_board_total": 127
 }

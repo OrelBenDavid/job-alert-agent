@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-11-30T22:19:42.565586+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-01T15:43:02.839791+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
+    "20.672": {
+      "title": "Digital Growth Manager",
+      "first_seen": "2026-12-01T15:43:02.839791+00:00"
+    },
     "8E.F6B": {
       "title": "Legal Counsel",
       "first_seen": "2026-08-13T11:24:49.430840+00:00"

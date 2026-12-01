@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-11-30T22:19:42.379434+00:00",
+  "last_success": "2026-12-01T15:43:02.748748+00:00",
   "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
@@ -15,10 +15,6 @@
       "title": "Controller",
       "first_seen": "2026-10-01T12:58:35.238488+00:00"
     },
-    "8C.270": {
-      "title": "Executive Assistant to the CRO",
-      "first_seen": "2026-10-11T12:36:12.374019+00:00"
-    },
     "6E.575": {
       "title": "HW Board Design Engineer",
       "first_seen": "2026-11-26T16:44:07.628568+00:00"
@@ -30,6 +26,10 @@
     "E5.073": {
       "title": "Product Engineering",
       "first_seen": "2026-08-19T10:21:23.599750+00:00"
+    },
+    "07.576": {
+      "title": "Product Line Manager – Private Networks Solutions",
+      "first_seen": "2026-12-01T15:43:02.748748+00:00"
     },
     "13.378": {
       "title": "Regulatory and compliance Engineer",
