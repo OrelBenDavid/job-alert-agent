@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.760096+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-02T15:00:58.735993+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "DB.474": {
@@ -15,6 +15,10 @@
       "title": "Senior Mechanical Engineer",
       "first_seen": "2026-09-03T16:17:31.987240+00:00"
     },
+    "B0.67A": {
+      "title": "Senior Product Manager – Digital Health Platform",
+      "first_seen": "2026-12-02T15:00:58.735993+00:00"
+    },
     "E4.578": {
       "title": "System Engineer",
       "first_seen": "2026-11-17T03:39:32.328707+00:00"
@@ -28,5 +32,5 @@
       "first_seen": "2026-08-13T11:24:19.179824+00:00"
     }
   },
-  "last_board_total": 7
+  "last_board_total": 8
 }

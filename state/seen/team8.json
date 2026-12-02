@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.832313+00:00",
-  "last_count": 39,
+  "last_success": "2026-12-02T15:00:58.896667+00:00",
+  "last_count": 40,
   "consecutive_failures": 0,
   "jobs": {
     "23.474": {
@@ -61,10 +61,6 @@
     },
     "A4.271": {
       "title": "Popai Health- Full Stack Developer",
-      "first_seen": "2026-09-08T11:05:09.328794+00:00"
-    },
-    "35.27E": {
-      "title": "Popai Health- Senior Product Manager",
       "first_seen": "2026-09-08T11:05:09.328794+00:00"
     },
     "42.365": {
@@ -155,10 +151,18 @@
       "title": "Team8-Cybersecurity Marketing Manager",
       "first_seen": "2026-10-21T11:36:48.121920+00:00"
     },
+    "E0.679": {
+      "title": "Team8– AI-Native VC Associate, Cybersecurity & AI Infrastructure",
+      "first_seen": "2026-12-02T15:00:58.896667+00:00"
+    },
     "13.46A": {
       "title": "US CPA – Financial Intelligence Architect (Service SMB Focus)",
       "first_seen": "2026-08-13T11:24:41.070265+00:00"
+    },
+    "E0.67C": {
+      "title": "Wisor- Deployment Strategist (DS)",
+      "first_seen": "2026-12-02T15:00:58.896667+00:00"
     }
   },
-  "last_board_total": 49
+  "last_board_total": 50
 }

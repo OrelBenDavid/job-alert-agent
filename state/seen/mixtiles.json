@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.790256+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-02T15:00:58.796858+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "8916613002": {
@@ -25,10 +25,6 @@
     },
     "8542310002": {
       "title": "Engineering Manager, Oasis",
-      "first_seen": "2026-08-18T19:28:26.423735+00:00"
-    },
-    "8595229002": {
-      "title": "General Counsel",
       "first_seen": "2026-08-18T19:28:26.423735+00:00"
     },
     "8204477002": {
@@ -56,5 +52,5 @@
       "first_seen": "2026-08-18T19:28:26.423735+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 12
 }

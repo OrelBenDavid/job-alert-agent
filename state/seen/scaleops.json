@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.823646+00:00",
-  "last_count": 33,
+  "last_success": "2026-12-02T15:00:58.873304+00:00",
+  "last_count": 32,
   "consecutive_failures": 0,
   "jobs": {
     "4919302101": {
@@ -105,10 +105,6 @@
     },
     "4919434101": {
       "title": "Staff Backend Engineer",
-      "first_seen": "2026-08-18T19:28:34.673082+00:00"
-    },
-    "4919667101": {
-      "title": "Technical Account Management, Lead",
       "first_seen": "2026-08-18T19:28:34.673082+00:00"
     },
     "4930936101": {

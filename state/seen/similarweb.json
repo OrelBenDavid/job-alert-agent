@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.826122+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-02T15:00:58.879196+00:00",
+  "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
     "6897277": {
@@ -11,6 +11,10 @@
       "title": "Big Data Engineer",
       "first_seen": "2026-08-13T13:25:04.791162+00:00"
     },
+    "8437719": {
+      "title": "Customer Success Manager - Enterprise",
+      "first_seen": "2026-12-02T15:00:58.879196+00:00"
+    },
     "8377855": {
       "title": "Customer Success Manager- SMB",
       "first_seen": "2026-11-11T10:40:02.512101+00:00"
@@ -20,7 +24,7 @@
       "first_seen": "2026-08-13T13:25:04.791162+00:00"
     },
     "8365427": {
-      "title": "Data Team Lead",
+      "title": "Data & Solutions Team Lead",
       "first_seen": "2026-11-09T15:56:39.575839+00:00"
     },
     "8258464": {
@@ -72,5 +76,5 @@
       "first_seen": "2026-10-14T17:00:25.393209+00:00"
     }
   },
-  "last_board_total": 54
+  "last_board_total": 52
 }

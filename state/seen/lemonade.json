@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.785615+00:00",
-  "last_count": 24,
+  "last_success": "2026-12-02T15:00:58.776961+00:00",
+  "last_count": 23,
   "consecutive_failures": 0,
   "jobs": {
     "9a6153da-639d-413e-b9bf-68ebf5f8c269": {
@@ -28,7 +28,7 @@
       "first_seen": "2026-08-18T22:29:25.511367+00:00"
     },
     "581af361-6d5e-4bda-a380-5fdaf49a6f31": {
-      "title": "Senior Director of Brand Marketing",
+      "title": "Brand Director",
       "first_seen": "2026-12-01T15:43:02.785615+00:00"
     },
     "70be3cf8-107a-4352-bdbe-648de1040e33": {
@@ -71,10 +71,6 @@
       "title": "Senior Product Designer",
       "first_seen": "2026-09-14T19:48:42.893891+00:00"
     },
-    "436a57de-015f-4386-9cc8-b5cf7d87d0ab": {
-      "title": "Sr. Compliance Analyst",
-      "first_seen": "2026-09-02T20:55:41.971813+00:00"
-    },
     "db5a4007-49a2-42d1-8104-d185c19b066a": {
       "title": "Director of Business Technology & AI Ops",
       "first_seen": "2026-09-07T12:15:49.278666+00:00"
@@ -100,5 +96,5 @@
       "first_seen": "2026-11-03T16:57:44.576641+00:00"
     }
   },
-  "last_board_total": 41
+  "last_board_total": 40
 }

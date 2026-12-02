@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.774113+00:00",
-  "last_count": 24,
+  "last_success": "2026-12-02T15:00:58.771145+00:00",
+  "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
     "8391555": {
@@ -74,6 +74,10 @@
     "8416860": {
       "title": "Senior Product Marketing Manager, Governance",
       "first_seen": "2026-11-25T19:06:15.923169+00:00"
+    },
+    "7510102": {
+      "title": "Senior Software Engineer - Generative AI",
+      "first_seen": "2026-12-02T15:00:58.771145+00:00"
     },
     "8401762": {
       "title": "Senior Talent Acquisition Partner",

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.751040+00:00",
-  "last_count": 51,
+  "last_success": "2026-12-02T15:00:58.723461+00:00",
+  "last_count": 50,
   "consecutive_failures": 0,
   "jobs": {
     "17.574": {
@@ -163,10 +163,6 @@
       "title": "Software Architect",
       "first_seen": "2026-10-15T16:47:46.889604+00:00"
     },
-    "A4.47B": {
-      "title": "Software Engineer",
-      "first_seen": "2026-11-08T17:52:13.180894+00:00"
-    },
     "A5.D62": {
       "title": "Software Project Manager",
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
@@ -208,5 +204,5 @@
       "first_seen": "2026-10-12T21:12:11.505587+00:00"
     }
   },
-  "last_board_total": 127
+  "last_board_total": 126
 }

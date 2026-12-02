@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.791047+00:00",
-  "last_count": 145,
+  "last_success": "2026-12-02T15:00:58.798496+00:00",
+  "last_count": 146,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -14,6 +14,14 @@
     "d85072cf-3d47-4c42-a760-2c691af6093b": {
       "title": "AI Algorithm Engineer - Vision Localization Group",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
+    },
+    "b1abd9a9-39f4-466b-b14b-f16013202861": {
+      "title": "AI Implementer",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
+    "e190d4bb-4ef0-4aaa-ab44-b55858a29d14": {
+      "title": "AI Implementer",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
     "5b373ab2-fb86-4ce5-a393-5d838e28b2c4": {
       "title": "Algo Software Engineer",
@@ -75,10 +83,6 @@
       "title": "Business Operations Coordinator",
       "first_seen": "2026-11-25T19:06:15.947456+00:00"
     },
-    "da4f0a8d-6af3-4150-9acf-1898e83d5a61": {
-      "title": "C++ Developer – Neural Network Integration & Production 3D Sensing Systems",
-      "first_seen": "2026-11-18T00:53:02.709377+00:00"
-    },
     "fb6ae5c4-6bcc-46a9-8107-ac537b8a546e": {
       "title": "C++ Embedded Software Team Leader",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
@@ -95,6 +99,10 @@
       "title": "Compute HW Platform Manager",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
     },
+    "06289ebe-d521-4dcd-81a8-a1b388367ecd": {
+      "title": "Control Algorithms Engineer",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
     "89b5d584-1a18-4087-a8ca-46172fdf9c29": {
       "title": "Cyber Security Solution Architect",
       "first_seen": "2026-08-16T18:39:15.555736+00:00"
@@ -103,17 +111,9 @@
       "title": "Cyber Security Solution Architect",
       "first_seen": "2026-08-16T18:39:15.555736+00:00"
     },
-    "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
-      "title": "Data Operations Engineer",
-      "first_seen": "2026-11-25T19:06:15.947456+00:00"
-    },
     "e0c886ae-e178-4c78-b59c-4a20a70a1048": {
       "title": "Data Science Product Lead - Algorithms Division",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
-    "babc54fb-939c-44a4-ba19-fa39b10d6831": {
-      "title": "Data Scientist",
-      "first_seen": "2026-11-30T22:19:42.465181+00:00"
     },
     "c359a528-8058-4393-818b-52e162418a58": {
       "title": "Deep Learning Algorithm Developer",
@@ -126,6 +126,14 @@
     "3f688c83-654a-49c2-aa7e-d2636adfc6b0": {
       "title": "Deep Learning Algorithm Engineer - REM Semantics",
       "first_seen": "2026-08-27T14:03:31.417061+00:00"
+    },
+    "a5f9e2a7-0642-4bfd-8d00-25730788a521": {
+      "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
+    "eb428a41-16a8-43b4-9ef9-6eea2153c974": {
+      "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
     "01a16cde-2ce4-4c80-a6df-fe56bc223816": {
       "title": "Deep Learning Algorithm Engineer | Learned-Policy Group",
@@ -195,6 +203,10 @@
       "title": "Experienced Control Algorithms Engineer",
       "first_seen": "2026-09-06T10:45:34.607349+00:00"
     },
+    "ebef8b2d-9655-4fa8-a4b2-618291b9281e": {
+      "title": "Experienced Data Project Manager",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
     "878a21c9-1159-4c3d-957d-d278de51b202": {
       "title": "Experienced Deep Learning Algorithm Developer",
       "first_seen": "2026-09-03T11:04:08.063162+00:00"
@@ -263,10 +275,6 @@
       "title": "Experienced Verification Engineer",
       "first_seen": "2026-08-23T09:01:22.333835+00:00"
     },
-    "e7b3913f-8b67-4e41-b8ee-fb898208f5c1": {
-      "title": "Field Engineer in Detroit - Relocation",
-      "first_seen": "2026-11-30T22:19:42.465181+00:00"
-    },
     "58a5fc1c-dc5c-4ac3-958e-f814eb8a5271": {
       "title": "Hardware Lab Technician",
       "first_seen": "2026-11-12T10:52:16.271512+00:00"
@@ -307,13 +315,21 @@
       "title": "IT DevOps Team Lead",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
+    "a72f52ff-0e16-48dc-893b-a45e62c4a443": {
+      "title": "IT Procurement and Budget Coordinator",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
+    "ead24f46-ca30-46ff-bd04-2f19489cd7fd": {
+      "title": "IT Procurement and Budget Coordinator",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
     "d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
       "title": "IT Support Specialist",
       "first_seen": "2026-11-22T19:25:28.038491+00:00"
     },
-    "0dc9875d-91a5-4b2f-a6d1-f7b630123616": {
-      "title": "Linux Lab Systems Engineer",
-      "first_seen": "2026-11-02T21:39:34.126367+00:00"
+    "459dcdea-8e2e-4f7c-a25b-efcb348b4c8f": {
+      "title": "Linux System Administrator",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
     "1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e": {
       "title": "Machine Learning Software Engineer",
@@ -326,10 +342,6 @@
     "eb3dfa0f-563f-4734-824f-39c3ae88685e": {
       "title": "Mechanical Test Engineer",
       "first_seen": "2026-10-07T13:08:47.179245+00:00"
-    },
-    "2aa6daf7-93a0-4053-ae47-6d4d5f6bcebc": {
-      "title": "NPI Logistic and Operations Student - Radar",
-      "first_seen": "2026-11-17T15:51:27.233615+00:00"
     },
     "12c753a2-6aea-4528-b700-5c96ec833c35": {
       "title": "Operations Control Center Operator - Student Position",
@@ -371,14 +383,6 @@
       "title": "Reinforcement Learning Researcher | Learned-Policy Group",
       "first_seen": "2026-10-12T10:35:45.180661+00:00"
     },
-    "c980d794-a1c8-41c3-ae2c-730e1260831e": {
-      "title": "Reinforcement Learning Researcher | Learned-Policy Group",
-      "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
-    "603cb801-760e-4155-be2c-f7f8951d75dc": {
-      "title": "Research Engineer, Applied AI & Multimodal Models",
-      "first_seen": "2026-11-25T19:06:15.947456+00:00"
-    },
     "18798a36-f350-4166-a3aa-1d863708cfc9": {
       "title": "Safety Architect",
       "first_seen": "2026-11-09T15:56:39.507119+00:00"
@@ -407,13 +411,17 @@
       "title": "Senior C Software Engineer",
       "first_seen": "2026-09-14T12:31:04.081629+00:00"
     },
-    "a3c063b1-9d4e-436e-b0d8-c1619377be37": {
-      "title": "Senior C++ Developer – Neural Network Integration & Production 3D Sensing Systems",
-      "first_seen": "2026-11-18T00:53:02.709377+00:00"
-    },
     "b88433c6-bee5-47be-a91b-9bd8ebe50d00": {
       "title": "Senior Deep Learning Algorithm Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
+    },
+    "7953d28e-5ad5-4fa8-b59b-320ffd41c0cf": {
+      "title": "Senior Deep Learning Algorithm Engineer – Sensing Group",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
+    "ae850c97-bb95-431d-ad86-591855ac5f63": {
+      "title": "Senior Deep Learning Algorithm Engineer – Sensing Group",
+      "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
     "aed812a3-0f66-4ec1-baf9-a0bbb4e9c8d2": {
       "title": "Senior Deep Learning Researcher",
@@ -452,7 +460,7 @@
       "first_seen": "2026-11-01T13:07:06.541381+00:00"
     },
     "66f2586a-b2bf-4f35-ae8e-8ee6aeda14d6": {
-      "title": "Senior Information Systems Engineer AI & Automation",
+      "title": "Senior Information Systems Engineer",
       "first_seen": "2026-09-29T12:38:07.422231+00:00"
     },
     "0dc494b2-3b63-49f6-8270-6471ee0627c0": {
@@ -527,10 +535,6 @@
       "title": "System Integration Engineer",
       "first_seen": "2026-08-26T09:51:33.846604+00:00"
     },
-    "cb66d92f-f4e9-4578-9d51-2ac0394aca20": {
-      "title": "System Integration Engineer",
-      "first_seen": "2026-11-16T19:29:33.143551+00:00"
-    },
     "a1fbc8e5-2ec7-4a30-b699-dc940e22e259": {
       "title": "System Integration Engineer - Temporary Position",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
@@ -584,5 +588,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 175
+  "last_board_total": 174
 }

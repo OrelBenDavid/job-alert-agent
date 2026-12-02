@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.846343+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-02T15:00:58.940312+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "8129327": {
@@ -18,6 +18,10 @@
     "8348000": {
       "title": "Engineering Manager, Machine Learning, Ranking",
       "first_seen": "2026-11-04T21:13:28.764503+00:00"
+    },
+    "8433813": {
+      "title": "Lead, Strategic Partnerships",
+      "first_seen": "2026-12-02T15:00:58.940312+00:00"
     },
     "6557032": {
       "title": "Senior Software Engineer, Big Data",
@@ -56,5 +60,5 @@
       "first_seen": "2026-11-10T01:25:33.137742+00:00"
     }
   },
-  "last_board_total": 51
+  "last_board_total": 52
 }

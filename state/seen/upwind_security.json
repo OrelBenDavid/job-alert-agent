@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-01T15:43:02.834681+00:00",
+  "last_success": "2026-12-02T15:00:58.918005+00:00",
   "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
@@ -39,10 +39,6 @@
       "title": "Frontend Software Engineer",
       "first_seen": "2026-08-20T06:56:59.899617+00:00"
     },
-    "8F.570": {
-      "title": "Full Stack Engineer",
-      "first_seen": "2026-11-30T22:19:42.552884+00:00"
-    },
     "80.574": {
       "title": "Legal Counsel",
       "first_seen": "2026-11-15T16:13:48.305864+00:00"
@@ -54,6 +50,10 @@
     "E3.571": {
       "title": "Mid Enterprise- Account Executive",
       "first_seen": "2026-11-12T19:47:37.776974+00:00"
+    },
+    "C0.67C": {
+      "title": "Office Manager",
+      "first_seen": "2026-12-02T15:00:58.918005+00:00"
     },
     "52.375": {
       "title": "Pre-Sales Engineer- TLV",

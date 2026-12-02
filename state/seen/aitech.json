@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-12-01T15:43:02.730282+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-02T15:00:58.693506+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "0D.079": {
       "title": "Configuration Control Engineer (Electronics & NPI)",
       "first_seen": "2026-08-19T13:01:25.176435+00:00"
-    },
-    "44.E61": {
-      "title": "Director of AI Enablement",
-      "first_seen": "2026-08-13T11:24:10.777326+00:00"
     },
     "9F.575": {
       "title": "Electronics Testing & Integration Technician – Evening Shift",
@@ -24,5 +20,5 @@
       "first_seen": "2026-11-01T19:29:19.108328+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 13
 }

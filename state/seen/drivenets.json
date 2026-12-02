@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.759486+00:00",
-  "last_count": 47,
+  "last_success": "2026-12-02T15:00:58.734658+00:00",
+  "last_count": 45,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -88,7 +88,7 @@
       "first_seen": "2026-10-06T15:50:15.935694+00:00"
     },
     "51.859": {
-      "title": "QA E2E Engineer",
+      "title": "QA E2E Engineer- ACO",
       "first_seen": "2026-10-14T11:38:22.135350+00:00"
     },
     "D0.477": {
@@ -98,10 +98,6 @@
     "96.57C": {
       "title": "QA Engineer – Firmware Team",
       "first_seen": "2026-11-18T00:53:02.652926+00:00"
-    },
-    "4A.371": {
-      "title": "Receptionist & People Operations Coordinator",
-      "first_seen": "2026-10-07T13:08:46.737728+00:00"
     },
     "81.369": {
       "title": "Senior Backend Developer /Tech Lead",
@@ -155,10 +151,6 @@
       "title": "System Architect",
       "first_seen": "2026-09-15T11:34:07.597510+00:00"
     },
-    "CA.B64": {
-      "title": "System Architect",
-      "first_seen": "2026-08-13T11:24:19.177817+00:00"
-    },
     "B5.117": {
       "title": "System Architect – Networking Solution",
       "first_seen": "2026-08-13T11:24:19.177817+00:00"
@@ -192,5 +184,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 56
+  "last_board_total": 54
 }

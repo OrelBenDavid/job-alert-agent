@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-01T15:43:02.810944+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-02T15:00:58.847873+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "6a2da84e-9d36-4c7f-9713-5492dd72c338": {
@@ -22,6 +22,10 @@
     "73443969-f834-4d5f-bc2f-f85ac6af4dbe": {
       "title": "Integration & Validation Engineer",
       "first_seen": "2026-11-22T19:25:28.068857+00:00"
+    },
+    "56786ab6-bdb3-41f2-b749-b77b7c834ef2": {
+      "title": "Junior System Integration Engineer",
+      "first_seen": "2026-12-02T15:00:58.847873+00:00"
     },
     "22903dae-4ee6-4aa5-b22c-eb66ab0565dd": {
       "title": "PHY Algorithms Senior Engineer - AI/ML",
@@ -84,5 +88,5 @@
       "first_seen": "2026-09-15T11:34:07.675531+00:00"
     }
   },
-  "last_board_total": 55
+  "last_board_total": 56
 }
