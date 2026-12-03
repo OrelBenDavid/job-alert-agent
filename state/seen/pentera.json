@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-02T15:00:58.851631+00:00",
+  "last_success": "2026-12-03T19:27:16.118242+00:00",
   "last_count": 15,
   "consecutive_failures": 0,
   "jobs": {
@@ -39,17 +39,17 @@
       "title": "Security Researcher",
       "first_seen": "2026-10-06T15:50:16.422888+00:00"
     },
-    "2F.074": {
-      "title": "Senior Backend Engineer",
-      "first_seen": "2026-08-24T13:05:04.492567+00:00"
-    },
     "79.D6D": {
       "title": "Senior Product Manager",
       "first_seen": "2026-08-13T11:24:34.306915+00:00"
     },
     "BB.47E": {
-      "title": "Senior Software Engineer -  Platform",
+      "title": "Senior Software Engineer -  Attack Platform",
       "first_seen": "2026-11-04T21:13:28.721370+00:00"
+    },
+    "2F.074": {
+      "title": "Senior Software Engineer - Attack Infrastructure",
+      "first_seen": "2026-08-24T13:05:04.492567+00:00"
     },
     "BF.474": {
       "title": "System Administrator",

@@ -1,7 +1,12 @@
 {
-  "last_success": "2026-12-02T15:00:58.822842+00:00",
-  "last_count": 0,
+  "last_success": "2026-12-03T19:27:16.102525+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
-  "jobs": {},
-  "last_board_total": 0
+  "jobs": {
+    "91.67F": {
+      "title": "Marketing Lead",
+      "first_seen": "2026-12-03T19:27:16.102525+00:00"
+    }
+  },
+  "last_board_total": 1
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.888748+00:00",
-  "last_count": 12,
+  "last_success": "2026-12-03T19:27:16.170981+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "88.E47": {
@@ -31,10 +31,6 @@
       "title": "Graphic Designer - (Temporary for 9 months)",
       "first_seen": "2026-11-24T02:06:10.003044+00:00"
     },
-    "85.27F": {
-      "title": "Growth Data Analyst",
-      "first_seen": "2026-12-02T15:00:58.888748+00:00"
-    },
     "ED.575": {
       "title": "Monetization Graphic Designer",
       "first_seen": "2026-12-01T15:43:02.828332+00:00"
@@ -52,5 +48,5 @@
       "first_seen": "2026-08-16T09:35:33.190901+00:00"
     }
   },
-  "last_board_total": 18
+  "last_board_total": 16
 }

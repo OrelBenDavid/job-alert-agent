@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.759947+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-03T19:27:16.044047+00:00",
+  "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
     "8b9bee00-2a81-4872-93f9-e85b1f3cef07": {
@@ -34,11 +34,7 @@
     "3659b0d5-7c04-43d9-b20b-a3b6cceea3fd": {
       "title": "Marketing Ops Specialist",
       "first_seen": "2026-11-24T23:49:58.121054+00:00"
-    },
-    "67d2aeeb-7583-4a61-9884-5bce26b00b39": {
-      "title": "Senior Compliance Advisor",
-      "first_seen": "2026-11-30T22:19:42.430685+00:00"
     }
   },
-  "last_board_total": 21
+  "last_board_total": 20
 }

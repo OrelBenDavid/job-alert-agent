@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.749187+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-03T19:27:16.034004+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "46.A6A": {
@@ -15,9 +15,17 @@
       "title": "Gett Together Pre-Sale expert",
       "first_seen": "2026-09-03T11:04:08.044755+00:00"
     },
+    "81.67F": {
+      "title": "People Operations Specialist",
+      "first_seen": "2026-12-03T19:27:16.034004+00:00"
+    },
     "6C.473": {
       "title": "Product Lead – Marketplace",
       "first_seen": "2026-11-04T14:18:43.047352+00:00"
+    },
+    "D1.67B": {
+      "title": "Senior Brand & Marketing Designer",
+      "first_seen": "2026-12-03T19:27:16.034004+00:00"
     },
     "C2.47D": {
       "title": "Senior Product Manager, Mobile (Rider App)",
@@ -32,5 +40,5 @@
       "first_seen": "2026-11-10T19:36:40.162936+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 10
 }

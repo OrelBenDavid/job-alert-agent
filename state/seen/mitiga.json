@@ -1,16 +1,12 @@
 {
-  "last_success": "2026-12-02T15:00:58.796351+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-03T19:27:16.075820+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
   "jobs": {
     "C0.674": {
       "title": "Senior AI Security Researcher",
       "first_seen": "2026-12-02T15:00:58.796351+00:00"
-    },
-    "A5.271": {
-      "title": "Senior SW Engineer",
-      "first_seen": "2026-09-08T11:05:09.163916+00:00"
     }
   },
-  "last_board_total": 2
+  "last_board_total": 1
 }

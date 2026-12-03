@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-12-02T15:00:58.839570+00:00",
+  "last_success": "2026-12-03T19:27:16.105070+00:00",
   "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "75.47B": {
-      "title": "NLP Research Engineer",
+      "title": "Applied Research Engineer",
       "first_seen": "2026-11-03T16:57:45.047388+00:00"
     },
     "13.471": {

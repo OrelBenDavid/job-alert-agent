@@ -1,14 +1,14 @@
 {
-  "last_success": "2026-12-01T15:43:02.755558+00:00",
-  "last_count": 29,
-  "consecutive_failures": 1,
+  "last_success": "2026-12-03T19:27:16.000344+00:00",
+  "last_count": 26,
+  "consecutive_failures": 0,
   "jobs": {
     "9ec7fe5f-ce24-4f27-affc-9004f0140d37": {
       "title": "Billing & Order-to-Cash (O2C) Specialist",
       "first_seen": "2026-11-22T11:00:36.934220+00:00"
     },
     "3e6b46ef-3a45-41fa-bec7-338cb9683b82": {
-      "title": "Director Of Supply Chain",
+      "title": "Director of Supply Chain",
       "first_seen": "2026-10-26T12:44:14.668705+00:00"
     },
     "fa8e398e-7bd5-4c4b-bd89-0e8fcac30926": {
@@ -30,10 +30,6 @@
     "3c2159b1-a9c1-4f7a-b6c2-ef3117cd264e": {
       "title": "Legal & Compliance Counsel",
       "first_seen": "2026-10-29T18:22:31.202597+00:00"
-    },
-    "6a52d9de-ec0e-48f7-8c4f-ba409b0dd256": {
-      "title": "Market Intelligence Analyst (Drone & Counter-Drone Systems)",
-      "first_seen": "2026-08-13T13:24:49.366336+00:00"
     },
     "4aa385ad-77da-4b39-851e-013a9643e268": {
       "title": "Mechanical NPI Engineering Lead",
@@ -67,10 +63,6 @@
       "title": "Sales Operations Specialist",
       "first_seen": "2026-11-16T19:29:33.081029+00:00"
     },
-    "f952f781-68e1-44ea-bf47-6b4efe3b0723": {
-      "title": "Senior Buyer / Strategic Sourcing Specialist (Electromechanical Commodities)",
-      "first_seen": "2026-11-16T19:29:33.081029+00:00"
-    },
     "ecb21abd-803d-4cb9-a6a9-9d5869343e2c": {
       "title": "Senior Communication PHY Algorithms Engineer",
       "first_seen": "2026-08-13T13:24:49.366336+00:00"
@@ -82,10 +74,6 @@
     "c52b5124-fe2a-4acf-9ad1-a943598a2df5": {
       "title": "Senior Mechanical Engineer",
       "first_seen": "2026-11-11T19:29:47.798594+00:00"
-    },
-    "67b5b100-6c79-4c61-a159-7fe815339187": {
-      "title": "Senior Organizational Development (OD) Lead",
-      "first_seen": "2026-11-19T11:25:49.432927+00:00"
     },
     "779153a5-5b76-49d3-b1b1-5968224206d0": {
       "title": "Senior Python Automation Developer",
@@ -120,5 +108,5 @@
       "first_seen": "2026-11-08T10:06:45.229763+00:00"
     }
   },
-  "last_board_total": 37
+  "last_board_total": 34
 }

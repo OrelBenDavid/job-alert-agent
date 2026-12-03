@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-02T15:00:58.771145+00:00",
+  "last_success": "2026-12-03T19:27:16.048891+00:00",
   "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
@@ -22,6 +22,10 @@
     "8427429": {
       "title": "Director of Product Management, AI Security",
       "first_seen": "2026-11-29T17:37:54.067480+00:00"
+    },
+    "8438841": {
+      "title": "Director of Product Management - Business Applications",
+      "first_seen": "2026-12-03T19:27:16.048891+00:00"
     },
     "8419108": {
       "title": "Director of Product Marketing, Governance",
@@ -71,6 +75,10 @@
       "title": "Senior Offensive Security Engineer",
       "first_seen": "2026-09-28T13:38:07.480458+00:00"
     },
+    "8169233": {
+      "title": "Senior Product Manager - Business Applications",
+      "first_seen": "2026-12-03T19:27:16.048891+00:00"
+    },
     "8416860": {
       "title": "Senior Product Marketing Manager, Governance",
       "first_seen": "2026-11-25T19:06:15.923169+00:00"
@@ -78,14 +86,6 @@
     "7510102": {
       "title": "Senior Software Engineer - Generative AI",
       "first_seen": "2026-12-02T15:00:58.771145+00:00"
-    },
-    "8401762": {
-      "title": "Senior Talent Acquisition Partner",
-      "first_seen": "2026-11-25T19:06:15.923169+00:00"
-    },
-    "8382400": {
-      "title": "Software Architect, CTO Lab",
-      "first_seen": "2026-11-12T19:47:36.869799+00:00"
     },
     "8344450": {
       "title": "Software Architect, Security",
@@ -104,5 +104,5 @@
       "first_seen": "2026-10-05T14:24:12.460892+00:00"
     }
   },
-  "last_board_total": 85
+  "last_board_total": 86
 }

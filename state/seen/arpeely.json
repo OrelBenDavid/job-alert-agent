@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.702519+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-03T19:27:15.933308+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "69.766": {
@@ -23,6 +23,10 @@
       "title": "Director of Strategy",
       "first_seen": "2026-10-29T18:22:31.172681+00:00"
     },
+    "E0.678": {
+      "title": "Head of Information Security & IT",
+      "first_seen": "2026-12-03T19:27:15.933308+00:00"
+    },
     "50.373": {
       "title": "Product Data Analyst",
       "first_seen": "2026-09-23T21:24:50.321793+00:00"
@@ -44,5 +48,5 @@
       "first_seen": "2026-08-13T11:24:10.788867+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 11
 }

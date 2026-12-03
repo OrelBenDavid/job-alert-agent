@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.798496+00:00",
-  "last_count": 146,
+  "last_success": "2026-12-03T19:27:16.077695+00:00",
+  "last_count": 149,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -30,10 +30,6 @@
     "4445a729-d5ec-4ae4-b1f6-5bea979b4dce": {
       "title": "Algorithm Developer - Vision Algorithms",
       "first_seen": "2026-11-11T19:29:48.282704+00:00"
-    },
-    "2a8920e0-6dc6-48a8-b8b7-2f42f432e637": {
-      "title": "Algorithm Developer for Objects Modeling",
-      "first_seen": "2026-10-19T12:52:15.517986+00:00"
     },
     "331ce77a-8179-444a-924c-189f131afd50": {
       "title": "Algorithm Developer for Radar/Lidar Group",
@@ -75,13 +71,13 @@
       "title": "Autonomous Vehicle System Integrator",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
     },
+    "d2a8b735-bd43-4607-8957-7465f177cc19": {
+      "title": "AV Project Validation Engineer",
+      "first_seen": "2026-12-03T19:27:16.077695+00:00"
+    },
     "73a2fc5d-ed55-4bd5-b421-ba40955d8247": {
       "title": "Backend Team Lead - REM Engineering",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "3598731b-e2b3-4bd2-8bce-7a17aecf7421": {
-      "title": "Business Operations Coordinator",
-      "first_seen": "2026-11-25T19:06:15.947456+00:00"
     },
     "fb6ae5c4-6bcc-46a9-8107-ac537b8a546e": {
       "title": "C++ Embedded Software Team Leader",
@@ -111,6 +107,10 @@
       "title": "Cyber Security Solution Architect",
       "first_seen": "2026-08-16T18:39:15.555736+00:00"
     },
+    "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
+      "title": "Data Operations Engineer",
+      "first_seen": "2026-12-03T19:27:16.077695+00:00"
+    },
     "e0c886ae-e178-4c78-b59c-4a20a70a1048": {
       "title": "Data Science Product Lead - Algorithms Division",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
@@ -138,6 +138,10 @@
     "01a16cde-2ce4-4c80-a6df-fe56bc223816": {
       "title": "Deep Learning Algorithm Engineer | Learned-Policy Group",
       "first_seen": "2026-11-22T11:00:37.007643+00:00"
+    },
+    "e91cf083-32b9-4cfa-8573-2dcbf698cb55": {
+      "title": "Deep Learning R&D Team Lead - Lidar/Radar Team",
+      "first_seen": "2026-12-03T19:27:16.077695+00:00"
     },
     "e8c3725e-4403-4982-a458-587c6fa25b8f": {
       "title": "Deep Learning Researcher",
@@ -495,6 +499,10 @@
       "title": "Senior System Architect",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
+    "b62913b8-da97-4467-85ff-7d495ef44cf4": {
+      "title": "Senior Technical Program Manager",
+      "first_seen": "2026-12-03T19:27:16.077695+00:00"
+    },
     "72b82d00-3d08-499b-84ca-c90b12db479d": {
       "title": "Senior Technical Project Manager (Autonomous Driving)",
       "first_seen": "2026-11-30T22:19:42.465181+00:00"
@@ -531,10 +539,6 @@
       "title": "Solution Architect for Embedded Autonomous Vehicle System",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "76cc4d7b-72d2-43dd-87c9-3ae595bbaf46": {
-      "title": "System Integration Engineer",
-      "first_seen": "2026-08-26T09:51:33.846604+00:00"
-    },
     "a1fbc8e5-2ec7-4a30-b699-dc940e22e259": {
       "title": "System Integration Engineer - Temporary Position",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
@@ -546,6 +550,14 @@
     "072a02e8-0ac6-47e8-b36d-a7c50b896ca6": {
       "title": "Talent Sourcer",
       "first_seen": "2026-11-26T16:44:07.724783+00:00"
+    },
+    "41982764-a50f-4bf3-8edf-b4c97b989f42": {
+      "title": "Talent Sourcer",
+      "first_seen": "2026-12-03T19:27:16.077695+00:00"
+    },
+    "6eee8461-c4ee-4bef-bdba-d5126a7241d6": {
+      "title": "Talent Sourcer",
+      "first_seen": "2026-12-03T19:27:16.077695+00:00"
     },
     "1beaa9a2-6edd-468a-a719-d2f320c7ee70": {
       "title": "Technical PM",
@@ -588,5 +600,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 174
+  "last_board_total": 175
 }

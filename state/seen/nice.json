@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-02T15:00:58.824314+00:00",
+  "last_success": "2026-12-03T19:27:16.103349+00:00",
   "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
-    "5049440101": {
-      "title": "AI Product Owner",
-      "first_seen": "2026-12-01T15:43:02.800526+00:00"
-    },
     "5056262101": {
       "title": "Application Security Lead",
       "first_seen": "2026-12-02T15:00:58.824314+00:00"
@@ -27,10 +23,6 @@
       "title": "Finance Applications Analyst",
       "first_seen": "2026-11-26T16:44:07.746811+00:00"
     },
-    "5010848101": {
-      "title": "FP&A Analyst",
-      "first_seen": "2026-10-29T18:22:32.218001+00:00"
-    },
     "5056883101": {
       "title": "Global Tax Manager- temporary",
       "first_seen": "2026-12-02T15:00:58.824314+00:00"
@@ -38,6 +30,14 @@
     "5009701101": {
       "title": "Manager, International Compensation & Benefits",
       "first_seen": "2026-10-20T14:14:49.869075+00:00"
+    },
+    "5058120101": {
+      "title": "Senior Data Scientist",
+      "first_seen": "2026-12-03T19:27:16.103349+00:00"
+    },
+    "5010848101": {
+      "title": "Senior FP&A Analyst",
+      "first_seen": "2026-10-29T18:22:32.218001+00:00"
     },
     "5043955101": {
       "title": "Senior Product Manager",
@@ -56,5 +56,5 @@
       "first_seen": "2026-11-12T19:47:37.709085+00:00"
     }
   },
-  "last_board_total": 145
+  "last_board_total": 132
 }

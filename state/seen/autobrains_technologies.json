@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-02T15:00:58.705109+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-03T19:27:15.935741+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
+    "3C.27F": {
+      "title": "Applied AI Scientist (Ph.D) - On Site",
+      "first_seen": "2026-12-03T19:27:15.935741+00:00"
+    },
     "D8.57C": {
       "title": "Legal Counsel, Commercial & Compliance",
       "first_seen": "2026-11-22T11:00:36.894896+00:00"
@@ -12,5 +16,5 @@
       "first_seen": "2026-11-24T02:06:09.867648+00:00"
     }
   },
-  "last_board_total": 4
+  "last_board_total": 6
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.786384+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-03T19:27:16.070234+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "A0.576": {
@@ -38,11 +38,7 @@
     "37.57E": {
       "title": "Senior Business Analyst",
       "first_seen": "2026-11-18T20:20:40.903303+00:00"
-    },
-    "D5.27E": {
-      "title": "Senior data platform engineer",
-      "first_seen": "2026-09-08T16:30:33.555120+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 11
 }

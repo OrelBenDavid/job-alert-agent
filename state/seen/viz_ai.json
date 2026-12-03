@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.926443+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-03T19:27:16.190536+00:00",
+  "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
     "b91dbb83-7901-4927-909f-514e8c0e23f6": {
@@ -26,7 +26,15 @@
     "c242f990-a0f5-4374-b603-84d39fce1bf9": {
       "title": "Senior Manager, Clinical AI",
       "first_seen": "2026-11-24T13:30:12.737345+00:00"
+    },
+    "ee6bc914-3bd2-43aa-9445-1fc853085719": {
+      "title": "Bookkeeper & Payroll Controller",
+      "first_seen": "2026-12-03T19:27:16.190536+00:00"
+    },
+    "8f9bf673-48d1-4122-9808-3a150a90fb53": {
+      "title": "Bookkeeper & Payroll Controller",
+      "first_seen": "2026-12-03T19:27:16.190536+00:00"
     }
   },
-  "last_board_total": 20
+  "last_board_total": 22
 }

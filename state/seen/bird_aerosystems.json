@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-02T15:00:58.709078+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-03T19:27:15.946990+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
     "51.05B": {
@@ -23,10 +23,6 @@
       "title": "Junior System Engineer",
       "first_seen": "2026-10-19T12:52:14.704795+00:00"
     },
-    "5B.A52": {
-      "title": "Planner",
-      "first_seen": "2026-09-06T10:45:33.728081+00:00"
-    },
     "C0.F51": {
       "title": "Project Manager for Products",
       "first_seen": "2026-09-28T13:38:07.424246+00:00"
@@ -38,10 +34,6 @@
     "A5.863": {
       "title": "Radar Systems Engineer",
       "first_seen": "2026-11-16T19:29:33.048228+00:00"
-    },
-    "4D.549": {
-      "title": "RT SW Developer",
-      "first_seen": "2026-09-08T16:30:33.482649+00:00"
     },
     "AD.76C": {
       "title": "Sales, Marketing & BD Director",
@@ -64,5 +56,5 @@
       "first_seen": "2026-08-19T09:41:24.926419+00:00"
     }
   },
-  "last_board_total": 15
+  "last_board_total": 13
 }
