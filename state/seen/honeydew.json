@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-04T20:39:38.646430+00:00",
-  "last_count": 8,
+  "last_success": "2026-12-05T02:50:38.038022+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "2d6f4777-b6b4-4624-bc38-e51e7f00e736": {
@@ -23,6 +23,10 @@
       "title": "Sr Accountant",
       "first_seen": "2026-10-06T22:35:24.719788+00:00"
     },
+    "f9df31e5-6f40-45ee-965b-29a6b4992d6b": {
+      "title": "Sr React Native Mobile Engineer",
+      "first_seen": "2026-12-05T02:50:38.038022+00:00"
+    },
     "7efaf793-e5ef-44f4-8ed8-4ddafa0bd070": {
       "title": "Care Coordinator",
       "first_seen": "2026-12-04T20:39:38.646430+00:00"
@@ -36,5 +40,5 @@
       "first_seen": "2026-11-03T06:23:30.354104+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 11
 }
