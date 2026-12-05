@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-05T02:50:38.061174+00:00",
-  "last_count": 149,
+  "last_success": "2026-12-05T11:43:36.706699+00:00",
+  "last_count": 150,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -519,6 +519,10 @@
       "title": "SOC Analyst (Student position)",
       "first_seen": "2026-11-02T21:39:34.126367+00:00"
     },
+    "09f38c5b-52ba-4e6a-bfe2-876467756649": {
+      "title": "Software Engineering Student",
+      "first_seen": "2026-12-05T11:43:36.706699+00:00"
+    },
     "999d5e75-7d50-42f1-879b-18035226641f": {
       "title": "Software Group Manager - OS Integration & Automation",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -600,5 +604,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 175
+  "last_board_total": 176
 }
