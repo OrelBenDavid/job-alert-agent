@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T02:13:34.136814+00:00",
-  "last_count": 14,
+  "last_success": "2026-12-06T11:40:57.998903+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "69.E61": {
@@ -27,14 +27,6 @@
       "title": "Mechanical Engineer",
       "first_seen": "2026-12-01T15:43:02.807085+00:00"
     },
-    "3D.B67": {
-      "title": "Operation Quality Team Leader",
-      "first_seen": "2026-08-20T06:56:56.899705+00:00"
-    },
-    "10.67F": {
-      "title": "Operations Project Manager",
-      "first_seen": "2026-12-01T15:43:02.807085+00:00"
-    },
     "58.370": {
       "title": "Program Manager",
       "first_seen": "2026-11-09T15:56:39.539337+00:00"
@@ -47,10 +39,6 @@
       "title": "System Engineer",
       "first_seen": "2026-11-15T16:13:48.238539+00:00"
     },
-    "B1.675": {
-      "title": "V&V Student",
-      "first_seen": "2026-12-03T19:27:16.108203+00:00"
-    },
     "3D.B60": {
       "title": "איש/אשת אחזקה",
       "first_seen": "2026-08-20T06:56:56.899705+00:00"
@@ -60,5 +48,5 @@
       "first_seen": "2026-09-03T11:04:08.083592+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 11
 }

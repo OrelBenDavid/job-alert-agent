@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T02:13:34.170673+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-06T11:40:58.017048+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "4B.57F": {
@@ -35,10 +35,14 @@
       "title": "Sales Representative",
       "first_seen": "2026-09-17T11:28:45.962531+00:00"
     },
+    "D2.676": {
+      "title": "Senior DevSecOps Engineer",
+      "first_seen": "2026-12-06T11:40:58.017048+00:00"
+    },
     "DA.571": {
       "title": "Tech Lead",
       "first_seen": "2026-11-25T08:08:23.504653+00:00"
     }
   },
-  "last_board_total": 24
+  "last_board_total": 25
 }

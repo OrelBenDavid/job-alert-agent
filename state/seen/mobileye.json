@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T02:13:34.124133+00:00",
-  "last_count": 150,
+  "last_success": "2026-12-06T11:40:57.993690+00:00",
+  "last_count": 139,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -14,14 +14,6 @@
     "d85072cf-3d47-4c42-a760-2c691af6093b": {
       "title": "AI Algorithm Engineer - Vision Localization Group",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "b1abd9a9-39f4-466b-b14b-f16013202861": {
-      "title": "AI Implementer",
-      "first_seen": "2026-12-02T15:00:58.798496+00:00"
-    },
-    "e190d4bb-4ef0-4aaa-ab44-b55858a29d14": {
-      "title": "AI Implementer",
-      "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
     "5b373ab2-fb86-4ce5-a393-5d838e28b2c4": {
       "title": "Algo Software Engineer",
@@ -67,10 +59,6 @@
       "title": "ATE & Manufacturing Engineer",
       "first_seen": "2026-10-06T15:50:16.377509+00:00"
     },
-    "a24468db-ec96-48fc-bb2b-fcd576e39ba1": {
-      "title": "Autonomous Vehicle System Integrator",
-      "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
     "d2a8b735-bd43-4607-8957-7465f177cc19": {
       "title": "AV Project Validation Engineer",
       "first_seen": "2026-12-03T19:27:16.077695+00:00"
@@ -94,10 +82,6 @@
     "3846fe0f-fb31-4502-ab36-bcf7d404f973": {
       "title": "Compute HW Platform Manager",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
-    "06289ebe-d521-4dcd-81a8-a1b388367ecd": {
-      "title": "Control Algorithms Engineer",
-      "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
     "89b5d584-1a18-4087-a8ca-46172fdf9c29": {
       "title": "Cyber Security Solution Architect",
@@ -138,6 +122,14 @@
     "01a16cde-2ce4-4c80-a6df-fe56bc223816": {
       "title": "Deep Learning Algorithm Engineer | Learned-Policy Group",
       "first_seen": "2026-11-22T11:00:37.007643+00:00"
+    },
+    "321986fe-7c0c-4373-a33c-5c487cf4ed35": {
+      "title": "Deep Learning Algorithm Team Lead - Object Perception",
+      "first_seen": "2026-12-06T11:40:57.993690+00:00"
+    },
+    "7549de64-64d6-4c80-bdd2-01a6dc8f67f0": {
+      "title": "Deep Learning Algorithm Team Lead - Object Perception",
+      "first_seen": "2026-12-06T11:40:57.993690+00:00"
     },
     "e91cf083-32b9-4cfa-8573-2dcbf698cb55": {
       "title": "Deep Learning R&D Team Lead - Lidar/Radar Team",
@@ -231,10 +223,6 @@
       "title": "Experienced DFT Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "422fa926-abc4-4da0-ba57-57ad102f2754": {
-      "title": "Experienced Formal Verification  Engineer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
     "49084f32-4a0d-4641-a034-c22310218bb1": {
       "title": "Experienced Physical Design Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -319,18 +307,6 @@
       "title": "IT DevOps Team Lead",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
-    "a72f52ff-0e16-48dc-893b-a45e62c4a443": {
-      "title": "IT Procurement and Budget Coordinator",
-      "first_seen": "2026-12-02T15:00:58.798496+00:00"
-    },
-    "ead24f46-ca30-46ff-bd04-2f19489cd7fd": {
-      "title": "IT Procurement and Budget Coordinator",
-      "first_seen": "2026-12-02T15:00:58.798496+00:00"
-    },
-    "d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
-      "title": "IT Support Specialist",
-      "first_seen": "2026-11-22T19:25:28.038491+00:00"
-    },
     "459dcdea-8e2e-4f7c-a25b-efcb348b4c8f": {
       "title": "Linux System Administrator",
       "first_seen": "2026-12-02T15:00:58.798496+00:00"
@@ -346,10 +322,6 @@
     "eb3dfa0f-563f-4734-824f-39c3ae88685e": {
       "title": "Mechanical Test Engineer",
       "first_seen": "2026-10-07T13:08:47.179245+00:00"
-    },
-    "12c753a2-6aea-4528-b700-5c96ec833c35": {
-      "title": "Operations Control Center Operator - Student Position",
-      "first_seen": "2026-11-10T19:36:40.201189+00:00"
     },
     "83eaec09-649e-4ea6-b6c8-ace482eb2f59": {
       "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
@@ -467,10 +439,6 @@
       "title": "Senior Information Systems Engineer",
       "first_seen": "2026-09-29T12:38:07.422231+00:00"
     },
-    "0dc494b2-3b63-49f6-8270-6471ee0627c0": {
-      "title": "Senior Mechanical Engineer",
-      "first_seen": "2026-11-04T14:18:43.080260+00:00"
-    },
     "76620f20-417e-4849-9d6f-51a7876695e3": {
       "title": "Senior Network System Architect",
       "first_seen": "2026-11-10T19:36:40.201189+00:00"
@@ -551,18 +519,6 @@
       "title": "Systems Engineer",
       "first_seen": "2026-11-29T17:37:54.077986+00:00"
     },
-    "072a02e8-0ac6-47e8-b36d-a7c50b896ca6": {
-      "title": "Talent Sourcer",
-      "first_seen": "2026-11-26T16:44:07.724783+00:00"
-    },
-    "41982764-a50f-4bf3-8edf-b4c97b989f42": {
-      "title": "Talent Sourcer",
-      "first_seen": "2026-12-03T19:27:16.077695+00:00"
-    },
-    "6eee8461-c4ee-4bef-bdba-d5126a7241d6": {
-      "title": "Talent Sourcer",
-      "first_seen": "2026-12-03T19:27:16.077695+00:00"
-    },
     "1beaa9a2-6edd-468a-a719-d2f320c7ee70": {
       "title": "Technical PM",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -604,5 +560,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 176
+  "last_board_total": 164
 }

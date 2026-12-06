@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T02:13:34.163824+00:00",
-  "last_count": 19,
+  "last_success": "2026-12-06T11:40:58.010095+00:00",
+  "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
     "8196402003": {
@@ -30,10 +30,6 @@
     "7989880003": {
       "title": "Senior Software Engineer, Detection Platform",
       "first_seen": "2026-09-11T11:05:02.216992+00:00"
-    },
-    "8038687003": {
-      "title": "Senior Software Engineer in Test, Prompt",
-      "first_seen": "2026-10-26T12:44:14.748211+00:00"
     },
     "8044326003": {
       "title": "Senior Software Engineer- Linux & Cloud Workload Security",
@@ -80,5 +76,5 @@
       "first_seen": "2026-09-30T00:18:14.040195+00:00"
     }
   },
-  "last_board_total": 228
+  "last_board_total": 227
 }
