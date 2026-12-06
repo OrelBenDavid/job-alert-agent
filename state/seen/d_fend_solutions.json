@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T11:40:57.971367+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-06T20:18:27.536140+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
     "3e6b46ef-3a45-41fa-bec7-338cb9683b82": {
@@ -55,10 +55,6 @@
       "title": "RF Validation Engineer",
       "first_seen": "2026-12-01T15:43:02.755558+00:00"
     },
-    "98f7f648-e1ed-4eb0-9e3b-c25279afba21": {
-      "title": "Sales Operations Specialist",
-      "first_seen": "2026-11-16T19:29:33.081029+00:00"
-    },
     "ecb21abd-803d-4cb9-a6a9-9d5869343e2c": {
       "title": "Senior Communication PHY Algorithms Engineer",
       "first_seen": "2026-08-13T13:24:49.366336+00:00"
@@ -104,5 +100,5 @@
       "first_seen": "2026-11-08T10:06:45.229763+00:00"
     }
   },
-  "last_board_total": 33
+  "last_board_total": 32
 }

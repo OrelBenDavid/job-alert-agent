@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-06T11:40:57.999069+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-06T20:18:27.571792+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
+    "6277373004": {
+      "title": "Senior Information Security Engineer",
+      "first_seen": "2026-12-06T20:18:27.571792+00:00"
+    },
     "6161068004": {
       "title": "Software Engineering Team Manager",
       "first_seen": "2026-08-26T16:24:36.105361+00:00"
@@ -12,5 +16,5 @@
       "first_seen": "2026-11-04T14:18:43.098411+00:00"
     }
   },
-  "last_board_total": 13
+  "last_board_total": 14
 }

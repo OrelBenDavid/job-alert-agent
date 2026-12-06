@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T11:40:58.020079+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-06T20:18:27.596552+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "8916714002": {
@@ -15,10 +15,6 @@
       "title": "Security Research",
       "first_seen": "2026-10-02T17:47:12.705179+00:00"
     },
-    "8957962002": {
-      "title": "Senior Backend Engineer",
-      "first_seen": "2026-11-25T19:06:16.014001+00:00"
-    },
     "8934498002": {
       "title": "Senior Devops Engineer",
       "first_seen": "2026-11-12T10:52:16.343624+00:00"
@@ -32,5 +28,5 @@
       "first_seen": "2026-11-29T17:37:54.104747+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 11
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T11:40:57.987280+00:00",
-  "last_count": 32,
+  "last_success": "2026-12-06T20:18:27.554291+00:00",
+  "last_count": 33,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -119,18 +119,22 @@
       "title": "Solution Engineer",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
     },
+    "E2.673": {
+      "title": "System Integration & Test Engineer (Hardware & Software)",
+      "first_seen": "2026-12-06T20:18:27.554291+00:00"
+    },
     "D4.576": {
       "title": "System Validation Engineer",
       "first_seen": "2026-11-15T16:13:48.197301+00:00"
     },
-    "E5.27F": {
-      "title": "Technical Program Manager",
-      "first_seen": "2026-09-08T16:30:33.547116+00:00"
+    "38.57B": {
+      "title": "Technical Instructor",
+      "first_seen": "2026-12-06T20:18:27.554291+00:00"
     },
     "6E.579": {
       "title": "Test & Evaluation Lead",
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 62
+  "last_board_total": 63
 }

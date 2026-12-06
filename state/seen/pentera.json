@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-06T11:40:58.001222+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-06T20:18:27.574216+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "20.376": {
@@ -62,7 +62,11 @@
     "EE.47F": {
       "title": "Technical Support - Tier 1",
       "first_seen": "2026-11-09T15:56:39.549895+00:00"
+    },
+    "4F.57F": {
+      "title": "Video and AI Creative Manager",
+      "first_seen": "2026-12-06T20:18:27.574216+00:00"
     }
   },
-  "last_board_total": 28
+  "last_board_total": 29
 }
