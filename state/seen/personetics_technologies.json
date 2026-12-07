@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-07T02:24:28.608530+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-07T13:01:52.924760+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "A0.379": {
@@ -10,10 +10,6 @@
     "C8.575": {
       "title": "Director Content & Corporate Marketing",
       "first_seen": "2026-11-22T01:07:55.036222+00:00"
-    },
-    "4E.B64": {
-      "title": "Product Manager - Engage",
-      "first_seen": "2026-08-13T11:24:34.310930+00:00"
     },
     "DD.C6E": {
       "title": "Senior DevOps Engineer",
@@ -28,5 +24,5 @@
       "first_seen": "2026-08-13T11:24:34.310930+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 7
 }

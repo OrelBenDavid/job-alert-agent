@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-07T02:24:28.593792+00:00",
-  "last_count": 137,
+  "last_success": "2026-12-07T13:01:52.899120+00:00",
+  "last_count": 135,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -143,17 +143,13 @@
       "title": "Director of Release Management",
       "first_seen": "2026-11-18T20:20:40.909411+00:00"
     },
+    "04c8ffeb-012c-4461-88a1-58acc073958b": {
+      "title": "EHS specialist - Safety Officer",
+      "first_seen": "2026-12-07T13:01:52.899120+00:00"
+    },
     "8ff038b2-d755-4a6c-8c52-0da314ad932e": {
       "title": "Electrical Validation Engineer",
       "first_seen": "2026-09-27T11:52:38.206138+00:00"
-    },
-    "7095ceb2-0f4a-4cb1-a7dd-642d2cff9dcd": {
-      "title": "Embedded C++ Software Developer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "fddc1e14-fb29-4181-9228-2a0e12d299bc": {
-      "title": "Embedded Software Application Engineer",
-      "first_seen": "2026-09-28T13:38:07.517226+00:00"
     },
     "2c8dbb83-2f6d-4e2a-a393-770d2a27e679": {
       "title": "Embedded System Engineer - Camera Team",
@@ -343,10 +339,6 @@
       "title": "Production Worker",
       "first_seen": "2026-11-24T02:06:09.953477+00:00"
     },
-    "4dac770c-4c62-4424-8150-03b53683baea": {
-      "title": "R&D Lifecycle & Process Management",
-      "first_seen": "2026-11-30T22:19:42.465181+00:00"
-    },
     "f4c63464-9fcc-40ed-b9fd-a21d815cfdd9": {
       "title": "R&D Lifecycle & Process Management",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
@@ -415,13 +407,13 @@
       "title": "Senior Full Stack Developer",
       "first_seen": "2026-11-30T22:19:42.465181+00:00"
     },
+    "4d129447-0cad-4b11-9825-e86b8fe09e47": {
+      "title": "Senior Hardware Engineer – High-Speed",
+      "first_seen": "2026-08-16T12:53:50.849516+00:00"
+    },
     "d623a866-9435-4b6d-aab8-17b835a64509": {
       "title": "Senior Hardware Engineer – Signal Integrity",
       "first_seen": "2026-10-20T14:14:49.862148+00:00"
-    },
-    "4d129447-0cad-4b11-9825-e86b8fe09e47": {
-      "title": "Senior HW Board Design Engineer",
-      "first_seen": "2026-08-16T12:53:50.849516+00:00"
     },
     "6adda8cd-5563-4747-96de-305cd96ee5dd": {
       "title": "Senior IC Test Engineer",
@@ -479,10 +471,6 @@
       "title": "SOC Analyst (Student position)",
       "first_seen": "2026-11-02T21:39:34.126367+00:00"
     },
-    "09f38c5b-52ba-4e6a-bfe2-876467756649": {
-      "title": "Software Engineering Student",
-      "first_seen": "2026-12-05T11:43:36.706699+00:00"
-    },
     "999d5e75-7d50-42f1-879b-18035226641f": {
       "title": "Software Group Manager - OS Integration & Automation",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -510,6 +498,10 @@
     "11c86fe6-fadd-4511-a7bd-3d71c5ef317a": {
       "title": "Systems Engineer",
       "first_seen": "2026-11-29T17:37:54.077986+00:00"
+    },
+    "cf01096c-6ec5-4cb0-8692-f2a1efa65ac3": {
+      "title": "Talent Acquisition Partner - Temporary (1 year)",
+      "first_seen": "2026-12-07T13:01:52.899120+00:00"
     },
     "1beaa9a2-6edd-468a-a719-d2f320c7ee70": {
       "title": "Technical PM",
@@ -552,5 +544,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 160
+  "last_board_total": 159
 }

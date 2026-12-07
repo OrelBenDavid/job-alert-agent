@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-07T02:24:28.580072+00:00",
-  "last_count": 27,
+  "last_success": "2026-12-07T13:01:52.877987+00:00",
+  "last_count": 28,
   "consecutive_failures": 0,
   "jobs": {
     "8391555": {
       "title": "Assistant Controller, Revenues",
       "first_seen": "2026-11-15T16:13:48.189018+00:00"
+    },
+    "8419462": {
+      "title": "Business Development Representative - French & Dutch Speaker",
+      "first_seen": "2026-12-07T13:01:52.877987+00:00"
     },
     "8131718": {
       "title": "Collection Specialist",
@@ -112,5 +116,5 @@
       "first_seen": "2026-10-05T14:24:12.460892+00:00"
     }
   },
-  "last_board_total": 87
+  "last_board_total": 90
 }

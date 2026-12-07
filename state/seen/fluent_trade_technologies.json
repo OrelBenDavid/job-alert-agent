@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-07T02:24:28.565924+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-07T13:01:52.855891+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "C0.372": {
       "title": "Bookkeeper and Payroll Controller",
       "first_seen": "2026-09-24T17:00:04.584151+00:00"
+    },
+    "39.57D": {
+      "title": "CMO",
+      "first_seen": "2026-12-07T13:01:52.855891+00:00"
     },
     "6E.D52": {
       "title": "DBA MySQL",
@@ -28,5 +32,5 @@
       "first_seen": "2026-11-15T16:13:48.158922+00:00"
     }
   },
-  "last_board_total": 21
+  "last_board_total": 22
 }

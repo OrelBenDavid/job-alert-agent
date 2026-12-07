@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-07T02:24:28.547127+00:00",
-  "last_count": 16,
+  "last_success": "2026-12-07T13:01:52.819866+00:00",
+  "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
     "A4.471": {
@@ -30,6 +30,10 @@
     "87.B50": {
       "title": "Edge AI & Sensing Software Senior Team Leader",
       "first_seen": "2026-11-14T22:14:47.135432+00:00"
+    },
+    "23.676": {
+      "title": "Embedded Software Engineer - Linux Kernel & Drivers",
+      "first_seen": "2026-12-07T13:01:52.819866+00:00"
     },
     "EF.47F": {
       "title": "Emulation & CAD Team Leader",
@@ -68,5 +72,5 @@
       "first_seen": "2026-11-30T22:19:42.379866+00:00"
     }
   },
-  "last_board_total": 29
+  "last_board_total": 30
 }

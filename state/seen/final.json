@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-12-07T02:24:28.563798+00:00",
+  "last_success": "2026-12-07T13:01:52.853483+00:00",
   "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "19.57D": {
-      "title": "Junior Infrastructure Engineer – Storage & Virtualization",
+      "title": "Junior Storage & Virtualization Engineer",
       "first_seen": "2026-11-22T19:25:27.975759+00:00"
     },
     "78.370": {
