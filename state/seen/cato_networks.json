@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-06T20:18:27.527365+00:00",
+  "last_success": "2026-12-07T02:24:28.545992+00:00",
   "last_count": 42,
   "consecutive_failures": 0,
   "jobs": {
@@ -23,13 +23,13 @@
       "title": "Deal Desk Team Lead",
       "first_seen": "2026-12-01T15:43:02.741580+00:00"
     },
-    "5041536101": {
-      "title": "DevOps Engineer",
-      "first_seen": "2026-11-19T20:25:30.203432+00:00"
-    },
     "5042127101": {
       "title": "DevOps Engineer",
       "first_seen": "2026-11-25T19:06:15.862342+00:00"
+    },
+    "5041536101": {
+      "title": "DevOps Engineer",
+      "first_seen": "2026-11-19T20:25:30.203432+00:00"
     },
     "4853323101": {
       "title": "Full Stack Developer",
@@ -172,5 +172,5 @@
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     }
   },
-  "last_board_total": 120
+  "last_board_total": 119
 }

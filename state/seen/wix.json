@@ -1,7 +1,7 @@
 {
   "last_success": "2026-12-06T20:18:27.515578+00:00",
   "last_count": 39,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "jobs": {
     "https://careers.wix.com/position/oracle-d4b491b5-e4c2-56b6-ae19-3ae1695ba2a8-T1796290300-744000164995139": {
       "title": "Data Engineer - Premium Services",
