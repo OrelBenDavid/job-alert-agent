@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-08T04:11:45.458785+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-08T18:02:21.999916+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "4677810006": {
       "title": "Senior Cyber Defense Engineer",
       "first_seen": "2026-09-15T16:48:16.834425+00:00"
+    },
+    "4699279006": {
+      "title": "Senior Data Scientist - AI Research & Reliability",
+      "first_seen": "2026-12-08T18:02:21.999916+00:00"
     },
     "4732213006": {
       "title": "Senior Detection & Response Engineer",
@@ -24,5 +28,5 @@
       "first_seen": "2026-11-11T19:29:47.817810+00:00"
     }
   },
-  "last_board_total": 76
+  "last_board_total": 77
 }

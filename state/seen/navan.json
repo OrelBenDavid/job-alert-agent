@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-08T04:11:45.476883+00:00",
+  "last_success": "2026-12-08T18:02:22.045145+00:00",
   "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,13 +11,17 @@
       "title": "Business Travel Consultant II",
       "first_seen": "2026-11-02T21:39:34.143948+00:00"
     },
+    "8446470": {
+      "title": "Legal Counsel, Product and Regulatory",
+      "first_seen": "2026-12-08T18:02:22.045145+00:00"
+    },
     "8239274": {
       "title": "Manager, Travel Services",
       "first_seen": "2026-09-30T09:34:02.705577+00:00"
     },
-    "8080389": {
-      "title": "Senior Full-Stack AI Engineer, Ava",
-      "first_seen": "2026-12-03T19:27:16.088162+00:00"
+    "8160539": {
+      "title": "Senior Product Manager - AVA Channels",
+      "first_seen": "2026-12-08T18:02:22.045145+00:00"
     },
     "8314104": {
       "title": "Senior Product Manager, Traveler Support & Trip Management",
@@ -39,14 +43,10 @@
       "title": "Staff Full-Stack Engineer, Ava",
       "first_seen": "2026-12-03T19:27:16.088162+00:00"
     },
-    "8314105": {
-      "title": "Staff Full Stack Engineer - Edge",
-      "first_seen": "2026-11-09T15:56:39.513620+00:00"
-    },
     "8386989": {
       "title": "Workplace Operations Coordinator",
       "first_seen": "2026-11-19T20:25:30.285804+00:00"
     }
   },
-  "last_board_total": 236
+  "last_board_total": 234
 }

@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-08T04:11:45.446110+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-08T18:02:21.980219+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
+    "dc67c44e-423c-4d47-9405-e8ec95ac4868": {
+      "title": "AI Marketing Operations Manager",
+      "first_seen": "2026-12-08T18:02:21.980219+00:00"
+    },
     "89a45913-8214-4647-9210-04f243901401": {
       "title": "Communications Project Manager - Maternity Leave Replacement",
       "first_seen": "2026-11-26T16:44:07.656732+00:00"
@@ -40,5 +44,5 @@
       "first_seen": "2026-08-13T11:24:19.151984+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 10
 }

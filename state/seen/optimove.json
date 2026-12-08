@@ -1,12 +1,16 @@
 {
-  "last_success": "2026-12-08T04:11:45.487048+00:00",
-  "last_count": 1,
+  "last_success": "2026-12-08T18:02:22.053574+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "4995175101": {
       "title": "Director, Product Engineering",
       "first_seen": "2026-10-01T12:58:35.321707+00:00"
+    },
+    "5060093101": {
+      "title": "Operational Support Engineer - Student Position",
+      "first_seen": "2026-12-08T18:02:22.053574+00:00"
     }
   },
-  "last_board_total": 3
+  "last_board_total": 4
 }

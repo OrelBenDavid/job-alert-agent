@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-08T04:11:45.501336+00:00",
-  "last_count": 31,
+  "last_success": "2026-12-08T18:02:22.088393+00:00",
+  "last_count": 30,
   "consecutive_failures": 0,
   "jobs": {
     "22.A6A": {
@@ -115,10 +115,6 @@
       "title": "Technical Service Specialist - Tier 1",
       "first_seen": "2026-08-13T11:24:41.058684+00:00"
     },
-    "75.D60": {
-      "title": "Test Technician",
-      "first_seen": "2026-08-13T11:24:41.058684+00:00"
-    },
     "58.E64": {
       "title": "אחזקת מבנה",
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
@@ -128,5 +124,5 @@
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     }
   },
-  "last_board_total": 94
+  "last_board_total": 93
 }

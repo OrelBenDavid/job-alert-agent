@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-08T04:11:45.444357+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-08T18:02:21.971509+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "5549978004": {
@@ -22,10 +22,6 @@
     "6255153004": {
       "title": "DevSecOps",
       "first_seen": "2026-11-11T19:29:47.787489+00:00"
-    },
-    "6227866004": {
-      "title": "Full Stack Engineer",
-      "first_seen": "2026-11-23T12:10:00.570646+00:00"
     },
     "5997770004": {
       "title": "Gen AI Engineer",
@@ -51,18 +47,10 @@
       "title": "Senior Frontend Infrastructure Engineer (Core Team)",
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     },
-    "6092468004": {
-      "title": "Senior Full Stack Engineer",
-      "first_seen": "2026-11-03T16:57:44.518586+00:00"
-    },
     "5970677004": {
       "title": "Senior Mobile Developer",
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
-    },
-    "6227878004": {
-      "title": "Website Product Manager",
-      "first_seen": "2026-10-22T17:01:56.033791+00:00"
     }
   },
-  "last_board_total": 72
+  "last_board_total": 69
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-08T04:11:45.469213+00:00",
-  "last_count": 33,
+  "last_success": "2026-12-08T18:02:22.014148+00:00",
+  "last_count": 34,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -79,10 +79,6 @@
       "title": "SCM Project Lead",
       "first_seen": "2026-12-03T19:27:16.051136+00:00"
     },
-    "7E.476": {
-      "title": "Security Operations Engineer",
-      "first_seen": "2026-11-08T10:06:45.273276+00:00"
-    },
     "EE.578": {
       "title": "Senior DSP Algorithm Engineer",
       "first_seen": "2026-11-28T23:33:33.092135+00:00"
@@ -106,6 +102,14 @@
     "EE.577": {
       "title": "Senior RF Hardware Engineer",
       "first_seen": "2026-11-28T23:33:33.092135+00:00"
+    },
+    "7E.476": {
+      "title": "Senior Security Engineer",
+      "first_seen": "2026-11-08T10:06:45.273276+00:00"
+    },
+    "A3.D68": {
+      "title": "Senior Software Engineer — Base Protection",
+      "first_seen": "2026-12-08T18:02:22.014148+00:00"
     },
     "D6.762": {
       "title": "Senior System Engineer",
@@ -136,5 +140,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 63
+  "last_board_total": 64
 }

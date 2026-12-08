@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-08T04:11:45.468990+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-08T18:02:22.013608+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "DD.075": {
@@ -30,6 +30,10 @@
     "2F.570": {
       "title": "DevOps Team Leader",
       "first_seen": "2026-11-29T17:37:54.069931+00:00"
+    },
+    "25.571": {
+      "title": "Education Account Manager",
+      "first_seen": "2026-12-08T18:02:22.013608+00:00"
     },
     "F7.370": {
       "title": "Finance Operations Lead",
@@ -84,5 +88,5 @@
       "first_seen": "2026-11-15T16:13:48.190583+00:00"
     }
   },
-  "last_board_total": 36
+  "last_board_total": 38
 }
