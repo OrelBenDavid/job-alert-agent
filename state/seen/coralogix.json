@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-07T13:01:52.834350+00:00",
+  "last_success": "2026-12-08T04:11:45.444677+00:00",
   "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,13 +11,13 @@
       "title": "Backend Engineer - Alerting",
       "first_seen": "2026-10-07T13:08:46.723122+00:00"
     },
-    "3C.47E": {
-      "title": "Senior Engineering Manager, Infrastructure Platform",
-      "first_seen": "2026-11-04T05:56:59.022152+00:00"
-    },
     "E0.475": {
       "title": "Senior Mobile SDK Engineer",
       "first_seen": "2026-10-14T17:00:25.286540+00:00"
+    },
+    "43.67B": {
+      "title": "Senior PMO",
+      "first_seen": "2026-12-08T04:11:45.444677+00:00"
     },
     "85.F67": {
       "title": "Senior Product Manager",
@@ -40,5 +40,5 @@
       "first_seen": "2026-10-11T12:36:12.387858+00:00"
     }
   },
-  "last_board_total": 58
+  "last_board_total": 57
 }

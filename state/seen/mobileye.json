@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-07T13:01:52.899120+00:00",
-  "last_count": 135,
+  "last_success": "2026-12-08T04:11:45.475341+00:00",
+  "last_count": 130,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -58,10 +58,6 @@
     "b2d82205-1d0a-4fbd-be32-1e77efa22c76": {
       "title": "ATE & Manufacturing Engineer",
       "first_seen": "2026-10-06T15:50:16.377509+00:00"
-    },
-    "d2a8b735-bd43-4607-8957-7465f177cc19": {
-      "title": "AV Project Validation Engineer",
-      "first_seen": "2026-12-03T19:27:16.077695+00:00"
     },
     "73a2fc5d-ed55-4bd5-b421-ba40955d8247": {
       "title": "Backend Team Lead - REM Engineering",
@@ -223,14 +219,6 @@
       "title": "Experienced Physical Design Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "cc9a6ced-6cfb-4e88-9d1c-44a491fe4aa2": {
-      "title": "Experienced Python Developer- Temporary Position",
-      "first_seen": "2026-11-30T22:19:42.465181+00:00"
-    },
-    "a26d63ee-55ae-4e81-b7c7-a600e723e8d2": {
-      "title": "Experienced Python Infrastructure Developer - Farm Infrastructure",
-      "first_seen": "2026-11-29T23:56:04.504048+00:00"
-    },
     "791a4827-bd3e-4942-9e72-b00176e0334c": {
       "title": "Experienced SoC Verification Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -323,10 +311,6 @@
       "title": "Physical Design Expert",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "08dcd65b-5888-4972-98fb-a4759692a056": {
-      "title": "Product Execution Manager",
-      "first_seen": "2026-10-22T17:01:56.097307+00:00"
-    },
     "e30e12dd-f44c-48db-93bf-82835f5cde3d": {
       "title": "Product Execution Manager",
       "first_seen": "2026-10-19T12:52:15.517986+00:00"
@@ -402,10 +386,6 @@
     "46bc20f4-a59e-41a5-996a-a56761167d8e": {
       "title": "Senior Embedded System Architect",
       "first_seen": "2026-09-23T11:20:30.688096+00:00"
-    },
-    "050c9118-b8bd-42c7-9a5d-bf0ef7e6a196": {
-      "title": "Senior Full Stack Developer",
-      "first_seen": "2026-11-30T22:19:42.465181+00:00"
     },
     "4d129447-0cad-4b11-9825-e86b8fe09e47": {
       "title": "Senior Hardware Engineer – High-Speed",
@@ -544,5 +524,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 159
+  "last_board_total": 154
 }

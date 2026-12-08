@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-07T13:01:52.870189+00:00",
+  "last_success": "2026-12-08T04:11:45.460289+00:00",
   "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
@@ -35,13 +35,13 @@
       "title": "Senior Field Marketing Manager, Events",
       "first_seen": "2026-12-02T15:00:58.756102+00:00"
     },
-    "5249763007": {
-      "title": "Senior Outbound Product Manager",
-      "first_seen": "2026-09-25T21:26:32.080090+00:00"
-    },
     "5249776007": {
       "title": "Senior Outbound Product Manager",
       "first_seen": "2026-09-28T21:11:02.398097+00:00"
+    },
+    "5249763007": {
+      "title": "Senior Outbound Product Manager",
+      "first_seen": "2026-09-25T21:26:32.080090+00:00"
     },
     "5313594007": {
       "title": "Staff Product Marketing Manager - AppSec",
@@ -56,5 +56,5 @@
       "first_seen": "2026-10-08T00:54:45.476320+00:00"
     }
   },
-  "last_board_total": 67
+  "last_board_total": 63
 }

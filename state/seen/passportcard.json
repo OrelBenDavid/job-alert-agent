@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-07T13:01:52.923140+00:00",
-  "last_count": 14,
+  "last_success": "2026-12-08T04:11:45.489164+00:00",
+  "last_count": 15,
   "consecutive_failures": 0,
   "jobs": {
     "32.371": {
@@ -26,6 +26,10 @@
     "DE.27D": {
       "title": "Solutions Architect",
       "first_seen": "2026-09-24T11:33:41.922853+00:00"
+    },
+    "5A.571": {
+      "title": "אנליסט/ית ביקורת נתונים | משרת ג'וניור (1-2 שנות ניסיון)  החלפת חל\"ד",
+      "first_seen": "2026-12-08T04:11:45.489164+00:00"
     },
     "56.274": {
       "title": "מנהל/ת צוות שירות לקוחות - PassportCard Relocation",
@@ -60,5 +64,5 @@
       "first_seen": "2026-08-20T06:56:56.899705+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 15
 }
