@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-08T18:02:22.082675+00:00",
+  "last_success": "2026-12-09T05:28:45.906983+00:00",
   "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
@@ -43,13 +43,13 @@
       "title": "Staff Backend Engineer, Prompt",
       "first_seen": "2026-11-22T19:25:28.095350+00:00"
     },
-    "8206876003": {
-      "title": "Staff Data Scientist",
-      "first_seen": "2026-11-18T11:28:43.483787+00:00"
-    },
     "8038775003": {
       "title": "Staff Data Scientist",
       "first_seen": "2026-10-28T12:37:13.886463+00:00"
+    },
+    "8206876003": {
+      "title": "Staff Data Scientist",
+      "first_seen": "2026-11-18T11:28:43.483787+00:00"
     },
     "7959696003": {
       "title": "Staff Product Manager – EDR",

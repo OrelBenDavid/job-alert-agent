@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-08T18:02:22.130824+00:00",
-  "last_count": 14,
+  "last_success": "2026-12-09T05:28:45.933766+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
     "8129327": {
@@ -51,14 +51,10 @@
       "title": "Software Engineering Manager",
       "first_seen": "2026-08-18T19:28:38.383070+00:00"
     },
-    "8072236": {
-      "title": "Sr. Manager, Revenue Operations",
-      "first_seen": "2026-10-15T21:14:39.993992+00:00"
-    },
     "8360716": {
       "title": "Staff Software Engineer, Job Seeker Apps",
       "first_seen": "2026-11-10T01:25:33.137742+00:00"
     }
   },
-  "last_board_total": 47
+  "last_board_total": 45
 }
