@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.811249+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-09T20:32:20.286084+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "38.377": {
@@ -15,10 +15,6 @@
       "title": "Data Scientist (Core R&D)",
       "first_seen": "2026-11-26T16:44:07.620786+00:00"
     },
-    "9B.477": {
-      "title": "Partnerships Manager (Academy) - Temp",
-      "first_seen": "2026-11-23T12:10:00.558521+00:00"
-    },
     "3A.E5D": {
       "title": "Senior Back-End JavaScript Developer - IL",
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
@@ -28,5 +24,5 @@
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
     }
   },
-  "last_board_total": 18
+  "last_board_total": 16
 }

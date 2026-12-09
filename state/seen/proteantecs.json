@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.895084+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-09T20:32:20.421461+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "C0.662": {
@@ -35,6 +35,10 @@
       "title": "Senior ML Algorithm Engineer",
       "first_seen": "2026-08-18T19:28:34.673082+00:00"
     },
+    "04.67C": {
+      "title": "Senior Post Silicon Application Engineer",
+      "first_seen": "2026-12-09T20:32:20.421461+00:00"
+    },
     "12.D6E": {
       "title": "Senior Product Engineer",
       "first_seen": "2026-08-18T19:28:34.673082+00:00"
@@ -44,5 +48,5 @@
       "first_seen": "2026-11-23T12:10:00.651906+00:00"
     }
   },
-  "last_board_total": 22
+  "last_board_total": 23
 }

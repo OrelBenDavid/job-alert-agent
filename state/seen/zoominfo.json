@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.934142+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-09T20:32:20.468273+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "8561605002": {
@@ -30,7 +30,15 @@
     "8948637002": {
       "title": "Senior Field Marketing Manager",
       "first_seen": "2026-11-24T02:06:10.027817+00:00"
+    },
+    "8979156002": {
+      "title": "Senior Software Engineer",
+      "first_seen": "2026-12-09T20:32:20.468273+00:00"
+    },
+    "8948645002": {
+      "title": "Web Designer: AI-Native (Mid or Senior)",
+      "first_seen": "2026-12-09T20:32:20.468273+00:00"
     }
   },
-  "last_board_total": 88
+  "last_board_total": 86
 }

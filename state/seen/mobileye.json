@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.872582+00:00",
-  "last_count": 135,
+  "last_success": "2026-12-09T20:32:20.374765+00:00",
+  "last_count": 141,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -43,6 +43,10 @@
       "title": "Algorithm Engineer Senior Technical Expert - Objects Perception",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
+    "ce22c16f-c334-44d8-b90d-42605528f676": {
+      "title": "Algorithm Engineer Senior Technical Expert - Objects Perception",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
     "0b514132-2134-473a-bc28-9a7d55ebf0e7": {
       "title": "Algorithm Group Manager - Close Range 3D Perception",
       "first_seen": "2026-11-16T19:29:33.143551+00:00"
@@ -75,13 +79,13 @@
       "title": "C++ Software Engineer",
       "first_seen": "2026-11-24T23:49:58.136821+00:00"
     },
-    "81fb47f0-20eb-4195-be9d-c311dad5ddfa": {
-      "title": "Cloud Full Stack Developer",
-      "first_seen": "2026-12-08T18:02:22.036040+00:00"
-    },
     "3846fe0f-fb31-4502-ab36-bcf7d404f973": {
       "title": "Compute HW Platform Manager",
       "first_seen": "2026-10-22T11:36:45.523068+00:00"
+    },
+    "06289ebe-d521-4dcd-81a8-a1b388367ecd": {
+      "title": "Control Algorithms Engineer",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "89b5d584-1a18-4087-a8ca-46172fdf9c29": {
       "title": "Cyber Security Solution Architect",
@@ -118,10 +122,6 @@
     "eb428a41-16a8-43b4-9ef9-6eea2153c974": {
       "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
       "first_seen": "2026-12-02T15:00:58.798496+00:00"
-    },
-    "01a16cde-2ce4-4c80-a6df-fe56bc223816": {
-      "title": "Deep Learning Algorithm Engineer | Learned-Policy Group",
-      "first_seen": "2026-11-22T11:00:37.007643+00:00"
     },
     "321986fe-7c0c-4373-a33c-5c487cf4ed35": {
       "title": "Deep Learning Algorithm Team Lead - Object Perception",
@@ -303,9 +303,21 @@
       "title": "IT DevOps Team Lead",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
+    "dcc325d9-39cb-4c8d-bd60-7accbd60e891": {
+      "title": "IT Procurement and Budget Coordinator",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
+    "d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
+      "title": "IT Support Specialist",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
     "459dcdea-8e2e-4f7c-a25b-efcb348b4c8f": {
       "title": "Linux System Administrator",
       "first_seen": "2026-12-02T15:00:58.798496+00:00"
+    },
+    "01a16cde-2ce4-4c80-a6df-fe56bc223816": {
+      "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
+      "first_seen": "2026-11-22T11:00:37.007643+00:00"
     },
     "1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e": {
       "title": "Machine Learning Software Engineer",
@@ -327,10 +339,6 @@
       "title": "Physical Design Expert",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "b571e504-4e18-4de1-a12f-eaac1392bf8f": {
-      "title": "Production Software Engineer for Algo Objects",
-      "first_seen": "2026-11-08T10:06:45.293864+00:00"
-    },
     "9d4bd6c6-0545-46d9-ae8e-9cac047c5063": {
       "title": "Production Worker",
       "first_seen": "2026-11-24T02:06:09.953477+00:00"
@@ -340,12 +348,16 @@
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
     },
     "998b921e-04c5-4aef-b86d-1c13d518e53c": {
-      "title": "Reinforcement Learning Researcher | Learned-Policy Group",
+      "title": "Reinforcement Learning (RL) Researcher",
       "first_seen": "2026-10-12T10:35:45.180661+00:00"
     },
     "c980d794-a1c8-41c3-ae2c-730e1260831e": {
-      "title": "Reinforcement Learning Researcher | Learned-Policy Group",
+      "title": "Reinforcement Learning Researcher (RL)",
       "first_seen": "2026-12-08T18:02:22.036040+00:00"
+    },
+    "603cb801-760e-4155-be2c-f7f8951d75dc": {
+      "title": "Research Engineer, Applied AI & Multimodal Models",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "18798a36-f350-4166-a3aa-1d863708cfc9": {
       "title": "Safety Architect",
@@ -371,9 +383,21 @@
       "title": "Senior Algorithm Engineer - Objects Perception",
       "first_seen": "2026-08-13T09:40:45.264644+00:00"
     },
+    "8707d776-0c6f-41a1-a47a-63219c78f6a6": {
+      "title": "Senior AV Product Manager",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
     "ee246ef1-c9ae-4a05-ad95-ad37a744db48": {
       "title": "Senior C Software Engineer",
       "first_seen": "2026-09-14T12:31:04.081629+00:00"
+    },
+    "d1b15808-b89c-4b61-b329-438963133015": {
+      "title": "Senior Data & ML Engineer",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
+    "0d17f0b5-29db-4e7e-8688-08f69d91ad0f": {
+      "title": "Senior Data & ML Engineer - 3D Perception Team",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "b88433c6-bee5-47be-a91b-9bd8ebe50d00": {
       "title": "Senior Deep Learning Algorithm Engineer",
@@ -419,6 +443,10 @@
       "title": "Senior Information Systems Engineer",
       "first_seen": "2026-09-29T12:38:07.422231+00:00"
     },
+    "77fd426c-ce10-4ac5-a2ad-7c8714d1e70e": {
+      "title": "Senior Information Systems Engineer",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
     "76620f20-417e-4849-9d6f-51a7876695e3": {
       "title": "Senior Network System Architect",
       "first_seen": "2026-11-10T19:36:40.201189+00:00"
@@ -463,9 +491,9 @@
       "title": "Senior Verification Engineer",
       "first_seen": "2026-08-23T09:01:22.333835+00:00"
     },
-    "fa8e04f5-58b3-49be-87a3-5dcc561fd48c": {
-      "title": "SOC Analyst (Student position)",
-      "first_seen": "2026-11-02T21:39:34.126367+00:00"
+    "2a817378-710e-43df-929b-a53ce94f1daa": {
+      "title": "Software Developer",
+      "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "c57aff9f-88fb-4fa2-b970-60c59a16b58b": {
       "title": "Software Developer",
@@ -494,10 +522,6 @@
     "a1fbc8e5-2ec7-4a30-b699-dc940e22e259": {
       "title": "System Integration Engineer - Temporary Position",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
-    },
-    "11c86fe6-fadd-4511-a7bd-3d71c5ef317a": {
-      "title": "Systems Engineer",
-      "first_seen": "2026-11-29T17:37:54.077986+00:00"
     },
     "cf01096c-6ec5-4cb0-8692-f2a1efa65ac3": {
       "title": "Talent Acquisition Partner - Temporary (1 year)",
@@ -544,5 +568,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 158
+  "last_board_total": 163
 }

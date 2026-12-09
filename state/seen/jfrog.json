@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.852151+00:00",
-  "last_count": 24,
+  "last_success": "2026-12-09T20:32:20.348542+00:00",
+  "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
     "8391555": {
@@ -95,10 +95,14 @@
       "title": "Software Engineer - JFrog Security",
       "first_seen": "2026-11-29T17:37:54.067480+00:00"
     },
+    "8401886": {
+      "title": "Talent Acquisition Coordinator",
+      "first_seen": "2026-12-09T20:32:20.348542+00:00"
+    },
     "8242727": {
       "title": "Technical Success Manager",
       "first_seen": "2026-10-05T14:24:12.460892+00:00"
     }
   },
-  "last_board_total": 86
+  "last_board_total": 88
 }

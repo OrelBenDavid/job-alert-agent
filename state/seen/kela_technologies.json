@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.853815+00:00",
-  "last_count": 34,
+  "last_success": "2026-12-09T20:32:20.350521+00:00",
+  "last_count": 33,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -62,10 +62,6 @@
     "57.867": {
       "title": "Member of Technical Staff",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
-    },
-    "57.47D": {
-      "title": "QA Automation Engineer",
-      "first_seen": "2026-11-25T19:06:15.925212+00:00"
     },
     "B5.F6C": {
       "title": "Resident",
@@ -140,5 +136,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 64
+  "last_board_total": 63
 }

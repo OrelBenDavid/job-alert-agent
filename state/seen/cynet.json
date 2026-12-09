@@ -1,12 +1,20 @@
 {
-  "last_success": "2026-12-09T05:28:45.824514+00:00",
-  "last_count": 1,
+  "last_success": "2026-12-09T20:32:20.308246+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "82.153": {
       "title": "Career at Cynet",
       "first_seen": "2026-08-13T11:24:19.151984+00:00"
+    },
+    "32.26E": {
+      "title": "CyOps Analyst",
+      "first_seen": "2026-12-09T20:32:20.308246+00:00"
+    },
+    "A3.676": {
+      "title": "Senior FP&A Manager (Maternity leave)",
+      "first_seen": "2026-12-09T20:32:20.308246+00:00"
     }
   },
-  "last_board_total": 6
+  "last_board_total": 10
 }

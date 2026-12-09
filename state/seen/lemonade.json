@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.857153+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-09T20:32:20.356618+00:00",
+  "last_count": 26,
   "consecutive_failures": 0,
   "jobs": {
     "9a6153da-639d-413e-b9bf-68ebf5f8c269": {
@@ -102,7 +102,11 @@
     "dbcbf2ec-62b9-4a0c-9a43-1220481adc1b": {
       "title": "Senior Analyst, Insurance Operations",
       "first_seen": "2026-12-04T10:35:13.518932+00:00"
+    },
+    "453c5143-121a-4b51-864c-50f4cf01e5eb": {
+      "title": "Chief Information Security Officer",
+      "first_seen": "2026-12-09T20:32:20.356618+00:00"
     }
   },
-  "last_board_total": 44
+  "last_board_total": 46
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.826517+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-09T20:32:20.313070+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "4536691009": {
@@ -14,6 +14,10 @@
     "4518628009": {
       "title": "Senior Software Engineer, AI Infrastructure",
       "first_seen": "2026-11-24T02:06:09.894179+00:00"
+    },
+    "4544384009": {
+      "title": "User Acquisition Manager - Paid Social",
+      "first_seen": "2026-12-09T20:32:20.313070+00:00"
     }
   },
   "last_board_total": 9

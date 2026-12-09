@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T05:28:45.875029+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-09T20:32:20.387775+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "F9.569": {
@@ -10,6 +10,10 @@
     "43.571": {
       "title": "Configuration Management Specialist",
       "first_seen": "2026-11-11T19:29:48.286898+00:00"
+    },
+    "17.671": {
+      "title": "Hardware Engineering Manager",
+      "first_seen": "2026-12-09T20:32:20.387775+00:00"
     },
     "6D.174": {
       "title": "Information Security and Cyber Specialist",
@@ -40,5 +44,5 @@
       "first_seen": "2026-08-13T11:24:34.268453+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 10
 }

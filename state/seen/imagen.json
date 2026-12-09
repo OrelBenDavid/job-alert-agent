@@ -1,14 +1,10 @@
 {
-  "last_success": "2026-12-09T05:28:45.847110+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-09T20:32:20.340780+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "C9.062": {
       "title": "Deep Learning Algorithm Engineer",
-      "first_seen": "2026-08-19T09:41:24.995837+00:00"
-    },
-    "C0.D6F": {
-      "title": "Product Design Group Lead",
       "first_seen": "2026-08-19T09:41:24.995837+00:00"
     },
     "B6.47E": {
@@ -16,5 +12,5 @@
       "first_seen": "2026-10-26T12:44:14.691373+00:00"
     }
   },
-  "last_board_total": 3
+  "last_board_total": 2
 }

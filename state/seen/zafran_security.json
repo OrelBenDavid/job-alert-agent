@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-09T05:28:45.932730+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-09T20:32:20.466536+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
+    "a932c185-0028-4f45-9e9f-4f8eb297be0c": {
+      "title": "Backend Team Lead- Core Team",
+      "first_seen": "2026-12-09T20:32:20.466536+00:00"
+    },
     "656516a7-d4f7-4ff3-86b8-89461acc2dde": {
       "title": "Backend Developer",
       "first_seen": "2026-08-13T13:25:04.863516+00:00"
@@ -44,5 +48,5 @@
       "first_seen": "2026-11-02T21:39:34.237738+00:00"
     }
   },
-  "last_board_total": 27
+  "last_board_total": 28
 }
