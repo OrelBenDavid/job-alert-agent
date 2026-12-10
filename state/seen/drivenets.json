@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-09T20:32:20.315423+00:00",
-  "last_count": 47,
+  "last_success": "2026-12-10T09:21:57.739633+00:00",
+  "last_count": 48,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -82,6 +82,10 @@
     "FE.572": {
       "title": "Program Manager",
       "first_seen": "2026-11-30T22:19:42.396116+00:00"
+    },
+    "A7.677": {
+      "title": "Project Delivery Manager - AI Infrastructure Deployments",
+      "first_seen": "2026-12-10T09:21:57.739633+00:00"
     },
     "2C.F69": {
       "title": "QA / E2E engineer",
@@ -192,5 +196,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 59
+  "last_board_total": 60
 }

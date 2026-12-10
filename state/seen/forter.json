@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-09T20:32:20.324556+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-10T09:21:57.748112+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
-    "8905280002": {
-      "title": "Accounts Payable Specialist",
-      "first_seen": "2026-10-23T11:26:00.164948+00:00"
-    },
     "8909332002": {
       "title": "Decision Analyst",
       "first_seen": "2026-11-01T13:07:06.218830+00:00"
@@ -32,5 +28,5 @@
       "first_seen": "2026-12-08T04:11:45.452111+00:00"
     }
   },
-  "last_board_total": 22
+  "last_board_total": 21
 }
