@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-11T05:43:31.155447+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-11T23:13:21.261079+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "2d6f4777-b6b4-4624-bc38-e51e7f00e736": {
@@ -38,7 +38,11 @@
     "1fea537a-71d6-41c4-b770-10f9bed419ae": {
       "title": "Engineering Manager",
       "first_seen": "2026-11-03T06:23:30.354104+00:00"
+    },
+    "521c4ef8-97de-49cc-bfcd-4fe8fd54ebde": {
+      "title": "Director of Provider Operations",
+      "first_seen": "2026-12-11T23:13:21.261079+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 12
 }
