@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-10T09:21:57.779911+00:00",
-  "last_count": 141,
+  "last_success": "2026-12-11T05:43:31.182202+00:00",
+  "last_count": 146,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -59,6 +59,10 @@
       "title": "Algorithm Researcher – Autonomous Driving (CTO Group)",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
+    "a74942f9-c906-4a98-84ed-7ddb35b8acab": {
+      "title": "Algorithm Validation Software Engineer",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
+    },
     "d7f78946-7b47-439b-92b7-a18eb2545982": {
       "title": "ASIC Design CAD Engineer",
       "first_seen": "2026-11-02T21:39:34.126367+00:00"
@@ -66,6 +70,10 @@
     "b2d82205-1d0a-4fbd-be32-1e77efa22c76": {
       "title": "ATE & Manufacturing Engineer",
       "first_seen": "2026-10-06T15:50:16.377509+00:00"
+    },
+    "2be0574b-0014-42fb-9402-83fc79c9dfd8": {
+      "title": "AVE Project Manager - AV Everywhere (Temporary Position)",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
     },
     "73a2fc5d-ed55-4bd5-b421-ba40955d8247": {
       "title": "Backend Team Lead - REM Engineering",
@@ -78,6 +86,10 @@
     "9495066e-ebcc-49ed-bac5-0480be15753f": {
       "title": "C++ Software Engineer",
       "first_seen": "2026-11-24T23:49:58.136821+00:00"
+    },
+    "81fb47f0-20eb-4195-be9d-c311dad5ddfa": {
+      "title": "Cloud Full Stack Developer",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
     },
     "3846fe0f-fb31-4502-ab36-bcf7d404f973": {
       "title": "Compute HW Platform Manager",
@@ -95,6 +107,10 @@
       "title": "Cyber Security Solution Architect",
       "first_seen": "2026-08-16T18:39:15.555736+00:00"
     },
+    "07c5bebe-b37c-4ae9-bcd3-bbe727b75a6c": {
+      "title": "Data Engineering Developer",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
+    },
     "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
       "title": "Data Operations Engineer",
       "first_seen": "2026-12-03T19:27:16.077695+00:00"
@@ -106,6 +122,10 @@
     "c359a528-8058-4393-818b-52e162418a58": {
       "title": "Deep Learning Algorithm Developer",
       "first_seen": "2026-11-23T12:10:00.631587+00:00"
+    },
+    "df0e4aa1-62ca-4774-b443-cc806a8d28ab": {
+      "title": "Deep Learning Algorithm Developer - Ground Truth",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
     },
     "be730214-2c22-4acf-aff9-422fb6823f3e": {
       "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
@@ -303,10 +323,6 @@
       "title": "IT DevOps Team Lead",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
-    "dcc325d9-39cb-4c8d-bd60-7accbd60e891": {
-      "title": "IT Procurement and Budget Coordinator",
-      "first_seen": "2026-12-09T20:32:20.374765+00:00"
-    },
     "d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
       "title": "IT Support Specialist",
       "first_seen": "2026-12-09T20:32:20.374765+00:00"
@@ -356,7 +372,7 @@
       "first_seen": "2026-12-08T18:02:22.036040+00:00"
     },
     "603cb801-760e-4155-be2c-f7f8951d75dc": {
-      "title": "Research Engineer, Applied AI & Multimodal Models",
+      "title": "Research Engineer, Model Interpretability & Multimodal AI",
       "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "18798a36-f350-4166-a3aa-1d863708cfc9": {
@@ -479,6 +495,10 @@
       "title": "Senior Technical Program Manager",
       "first_seen": "2026-12-03T19:27:16.077695+00:00"
     },
+    "7195c18e-befd-4bad-a615-d819554664e3": {
+      "title": "Senior Technical Project Manager – Tools & Automation",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
+    },
     "72b82d00-3d08-499b-84ca-c90b12db479d": {
       "title": "Senior Technical Project Manager (Autonomous Driving)",
       "first_seen": "2026-11-30T22:19:42.465181+00:00"
@@ -523,9 +543,9 @@
       "title": "System Integration Engineer - Temporary Position",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
     },
-    "cf01096c-6ec5-4cb0-8692-f2a1efa65ac3": {
-      "title": "Talent Acquisition Partner - Temporary (1 year)",
-      "first_seen": "2026-12-07T13:01:52.899120+00:00"
+    "41982764-a50f-4bf3-8edf-b4c97b989f42": {
+      "title": "Talent Sourcer",
+      "first_seen": "2026-12-11T05:43:31.182202+00:00"
     },
     "1beaa9a2-6edd-468a-a719-d2f320c7ee70": {
       "title": "Technical PM",
@@ -568,5 +588,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 163
+  "last_board_total": 169
 }

@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-10T09:21:57.796893+00:00",
+  "last_success": "2026-12-11T05:43:31.206238+00:00",
   "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
@@ -10,10 +10,6 @@
     "3C.179": {
       "title": "Cloud Product Manager",
       "first_seen": "2026-08-27T14:03:31.450585+00:00"
-    },
-    "55.27B": {
-      "title": "Lead AI Transformation Engineer",
-      "first_seen": "2026-09-07T19:05:45.477549+00:00"
     },
     "8C.C66": {
       "title": "Penetration Tester & Security Researcher",
@@ -27,9 +23,13 @@
       "title": "Sales Development Representative IBERIA",
       "first_seen": "2026-11-08T00:22:28.160789+00:00"
     },
-    "A3.57B": {
-      "title": "Sales Development Representative – UAE",
-      "first_seen": "2026-11-12T10:52:16.303289+00:00"
+    "E7.678": {
+      "title": "SDR DACH",
+      "first_seen": "2026-12-11T05:43:31.206238+00:00"
+    },
+    "E7.67C": {
+      "title": "SDR France",
+      "first_seen": "2026-12-11T05:43:31.206238+00:00"
     },
     "20.377": {
       "title": "Security Research Team Lead",
@@ -72,5 +72,5 @@
       "first_seen": "2026-12-06T20:18:27.574216+00:00"
     }
   },
-  "last_board_total": 33
+  "last_board_total": 35
 }

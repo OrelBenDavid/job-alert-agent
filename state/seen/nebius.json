@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-10T09:21:57.784338+00:00",
-  "last_count": 65,
+  "last_success": "2026-12-11T05:43:31.193535+00:00",
+  "last_count": 63,
   "consecutive_failures": 0,
   "jobs": {
     "4965522101": {
@@ -38,6 +38,10 @@
     "4930968101": {
       "title": "DFIR Lead",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
+    },
+    "5072105101": {
+      "title": "Director of Data",
+      "first_seen": "2026-12-11T05:43:31.193535+00:00"
     },
     "5032014101": {
       "title": "Director, Power Procurement",
@@ -111,14 +115,6 @@
       "title": "Security Analyst - Tier 3",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
     },
-    "4826557101": {
-      "title": "Security Architect",
-      "first_seen": "2026-08-18T19:28:34.654195+00:00"
-    },
-    "4827753101": {
-      "title": "Security Architect Manager (Corporate & Cloud Security)",
-      "first_seen": "2026-08-26T09:51:33.853611+00:00"
-    },
     "4997919101": {
       "title": "Security Compliance Coordinator",
       "first_seen": "2026-11-26T16:44:07.734741+00:00"
@@ -142,10 +138,6 @@
     "4537282101": {
       "title": "Senior Application Security Engineer",
       "first_seen": "2026-11-28T17:28:03.910679+00:00"
-    },
-    "4990886101": {
-      "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
-      "first_seen": "2026-09-30T22:09:48.653631+00:00"
     },
     "4930028101": {
       "title": "Senior Backend Engineer",
@@ -251,18 +243,18 @@
       "title": "Technical Project Manager (Managed Kubernetes)",
       "first_seen": "2026-11-30T22:19:42.484929+00:00"
     },
-    "4913573101": {
-      "title": "Transportation Logistics Specialist",
-      "first_seen": "2026-10-21T17:02:52.811980+00:00"
-    },
     "4995853101": {
       "title": "Transportation Logistics Specialist",
       "first_seen": "2026-10-16T16:30:21.568679+00:00"
+    },
+    "4913573101": {
+      "title": "Transportation Logistics Specialist",
+      "first_seen": "2026-10-21T17:02:52.811980+00:00"
     },
     "4794078101": {
       "title": "Warehouse Logistics Specialist",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
     }
   },
-  "last_board_total": 337
+  "last_board_total": 333
 }

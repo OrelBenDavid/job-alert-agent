@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-10T09:21:57.725553+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-11T05:43:31.116290+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "A4.471": {
@@ -14,10 +14,6 @@
     "36.F64": {
       "title": "AI NPU VLSI Team Leader",
       "first_seen": "2026-08-13T11:24:10.823521+00:00"
-    },
-    "5E.570": {
-      "title": "AI software Graduate Developer",
-      "first_seen": "2026-12-09T20:32:20.290217+00:00"
     },
     "3D.17E": {
       "title": "C++ Software Engineer - AI & DSP Processor Simulators",
@@ -72,5 +68,5 @@
       "first_seen": "2026-11-30T22:19:42.379866+00:00"
     }
   },
-  "last_board_total": 30
+  "last_board_total": 29
 }

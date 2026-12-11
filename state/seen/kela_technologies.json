@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-10T09:21:57.765214+00:00",
-  "last_count": 33,
+  "last_success": "2026-12-11T05:43:31.163545+00:00",
+  "last_count": 34,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -66,6 +66,10 @@
     "B5.F6C": {
       "title": "Resident",
       "first_seen": "2026-09-22T16:46:15.944615+00:00"
+    },
+    "B6.07B": {
+      "title": "Robotics Software Engineer",
+      "first_seen": "2026-12-11T05:43:31.163545+00:00"
     },
     "4A.270": {
       "title": "Sales",
@@ -136,5 +140,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 63
+  "last_board_total": 64
 }

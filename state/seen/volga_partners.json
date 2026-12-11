@@ -1,7 +1,12 @@
 {
-  "last_success": "2026-12-10T09:21:57.833954+00:00",
-  "last_count": 0,
+  "last_success": "2026-12-11T05:43:31.261292+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
-  "jobs": {},
-  "last_board_total": 86
+  "jobs": {
+    "400A16DD7E": {
+      "title": "AI Language Specialist | Hebrew L2 Expertise",
+      "first_seen": "2026-12-11T05:43:31.261292+00:00"
+    }
+  },
+  "last_board_total": 92
 }

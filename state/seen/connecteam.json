@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-10T09:21:57.730289+00:00",
-  "last_count": 12,
+  "last_success": "2026-12-11T05:43:31.120933+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
+    "6288464004": {
+      "title": "Account Executive - SMB",
+      "first_seen": "2026-12-11T05:43:31.120933+00:00"
+    },
     "5549978004": {
       "title": "AI Developer",
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
@@ -52,5 +56,5 @@
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     }
   },
-  "last_board_total": 70
+  "last_board_total": 79
 }

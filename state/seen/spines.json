@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-10T09:21:57.820171+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-11T05:43:31.244241+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "4B.57F": {
@@ -23,10 +23,6 @@
       "title": "PPC Campaign Manager",
       "first_seen": "2026-12-03T19:27:16.168633+00:00"
     },
-    "4C.17F": {
-      "title": "Product Manager",
-      "first_seen": "2026-08-27T14:03:31.474067+00:00"
-    },
     "17.478": {
       "title": "Recruitment Specialist",
       "first_seen": "2026-10-26T12:44:14.757238+00:00"
@@ -44,5 +40,5 @@
       "first_seen": "2026-11-25T08:08:23.504653+00:00"
     }
   },
-  "last_board_total": 25
+  "last_board_total": 24
 }

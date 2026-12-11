@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-10T09:21:57.810704+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-11T05:43:31.228056+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
+    "5323330007": {
+      "title": "Cyber Analyst (Entry Level)",
+      "first_seen": "2026-12-11T05:43:31.228056+00:00"
+    },
     "5309341007": {
       "title": "Frontend Engineer",
       "first_seen": "2026-11-25T19:06:15.990674+00:00"
@@ -12,5 +16,5 @@
       "first_seen": "2026-11-02T21:39:34.189769+00:00"
     }
   },
-  "last_board_total": 15
+  "last_board_total": 16
 }
