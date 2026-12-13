@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-13T05:54:12.308594+00:00",
+  "last_success": "2026-12-13T21:15:46.077733+00:00",
   "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
+    "D8.674": {
+      "title": "AI & Threats Engineering",
+      "first_seen": "2026-12-13T21:15:46.077733+00:00"
+    },
     "9F.472": {
       "title": "AI Product Manager",
       "first_seen": "2026-11-10T10:57:45.488710+00:00"
@@ -46,10 +50,6 @@
     "E3.571": {
       "title": "Mid Enterprise- Account Executive- Israeli Market",
       "first_seen": "2026-11-12T19:47:37.776974+00:00"
-    },
-    "C0.67C": {
-      "title": "Office Manager",
-      "first_seen": "2026-12-02T15:00:58.918005+00:00"
     },
     "52.375": {
       "title": "Pre-Sales Engineer- TLV",

@@ -1,7 +1,12 @@
 {
-  "last_success": "2026-12-13T05:54:12.033228+00:00",
-  "last_count": 0,
+  "last_success": "2026-12-13T21:15:46.029064+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
-  "jobs": {},
-  "last_board_total": 2
+  "jobs": {
+    "B7.671": {
+      "title": "Field Application Engineer (FAE) - Israel",
+      "first_seen": "2026-12-13T21:15:46.029064+00:00"
+    }
+  },
+  "last_board_total": 3
 }

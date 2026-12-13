@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T05:54:11.984584+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-13T21:15:46.005910+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "b82a7907-b582-4f22-9ba0-9a2506a26e15": {
@@ -19,10 +19,14 @@
       "title": "Lead Product Manager, Growth",
       "first_seen": "2026-11-24T23:49:58.098895+00:00"
     },
+    "3a2485a8-ca0c-4eb4-beed-f180aed53c31": {
+      "title": "Partnerships Operations",
+      "first_seen": "2026-12-13T21:15:46.005910+00:00"
+    },
     "a3d26afd-4a4f-4f74-9b54-2f7fcf7ee04b": {
       "title": "Staff Backend Engineer - Accounts",
       "first_seen": "2026-11-25T19:06:15.870695+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 14
 }

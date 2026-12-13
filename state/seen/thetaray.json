@@ -1,16 +1,8 @@
 {
-  "last_success": "2026-12-13T05:54:12.301463+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-13T21:15:46.072249+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
-    "3F.475": {
-      "title": "BI & Data Analyst Student",
-      "first_seen": "2026-11-09T15:56:39.585032+00:00"
-    },
-    "65.575": {
-      "title": "Senior BI & Business Systems Analyst",
-      "first_seen": "2026-11-16T19:29:33.230521+00:00"
-    },
     "A5.479": {
       "title": "Senior Global Bookkeeper",
       "first_seen": "2026-10-22T17:01:56.155354+00:00"
@@ -20,5 +12,5 @@
       "first_seen": "2026-10-22T17:01:56.155354+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 12
 }

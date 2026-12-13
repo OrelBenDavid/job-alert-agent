@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-13T05:54:12.163115+00:00",
+  "last_success": "2026-12-13T21:15:46.056550+00:00",
   "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,9 +11,9 @@
       "title": "Director Content & Corporate Marketing",
       "first_seen": "2026-11-22T01:07:55.036222+00:00"
     },
-    "DD.C6E": {
-      "title": "Senior DevOps Engineer",
-      "first_seen": "2026-08-13T11:24:34.310930+00:00"
+    "31.674": {
+      "title": "Product Manager",
+      "first_seen": "2026-12-13T21:15:46.056550+00:00"
     },
     "A2.D66": {
       "title": "Software Architect",

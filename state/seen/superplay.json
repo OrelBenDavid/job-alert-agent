@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-13T05:54:12.275542+00:00",
+  "last_success": "2026-12-13T21:15:46.070173+00:00",
   "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
@@ -35,6 +35,10 @@
       "title": "Monetization Graphic Designer",
       "first_seen": "2026-12-01T15:43:02.828332+00:00"
     },
+    "6E.578": {
+      "title": "Office Manager",
+      "first_seen": "2026-12-13T21:15:46.070173+00:00"
+    },
     "04.47A": {
       "title": "Product Manager",
       "first_seen": "2026-10-20T14:14:49.902223+00:00"
@@ -46,10 +50,6 @@
     "DB.47E": {
       "title": "Senior Technical Artist",
       "first_seen": "2026-11-04T14:18:43.155978+00:00"
-    },
-    "85.079": {
-      "title": "VIP Account Manager - (Temporary for 9 months)",
-      "first_seen": "2026-08-16T09:35:33.190901+00:00"
     }
   },
   "last_board_total": 19

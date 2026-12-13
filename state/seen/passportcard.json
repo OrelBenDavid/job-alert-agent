@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-13T05:54:12.160762+00:00",
+  "last_success": "2026-12-13T21:15:46.055856+00:00",
   "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,10 +11,6 @@
       "title": "Help Desk",
       "first_seen": "2026-09-20T11:08:28.458905+00:00"
     },
-    "69.A45": {
-      "title": "Internal Auditor",
-      "first_seen": "2026-08-23T09:01:23.825516+00:00"
-    },
     "DE.279": {
       "title": "Marketing Automation Specialist",
       "first_seen": "2026-09-22T11:24:08.054314+00:00"
@@ -22,6 +18,10 @@
     "A2.A27": {
       "title": "NOC Engineer",
       "first_seen": "2026-11-10T10:57:45.450333+00:00"
+    },
+    "69.A45": {
+      "title": "מבקר/ת פנים בכיר/ה",
+      "first_seen": "2026-08-23T09:01:23.825516+00:00"
     },
     "52.B27": {
       "title": "נציג/ת שירות ומכירה לנתב\"ג",

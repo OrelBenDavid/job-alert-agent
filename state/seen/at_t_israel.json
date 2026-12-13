@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-13T05:54:11.964514+00:00",
+  "last_success": "2026-12-13T21:15:45.993953+00:00",
   "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
@@ -23,13 +23,13 @@
       "title": "Production Operations Manager",
       "first_seen": "2026-10-15T16:47:46.871423+00:00"
     },
+    "08.674": {
+      "title": "S. Product Manager – Software Quality & Testing",
+      "first_seen": "2026-12-11T05:43:31.100662+00:00"
+    },
     "D9.377": {
       "title": "Senior Cybersecurity Product Manager",
       "first_seen": "2026-10-19T12:52:14.699495+00:00"
-    },
-    "08.674": {
-      "title": "Senior Product Manager – Software Quality & Testing",
-      "first_seen": "2026-12-11T05:43:31.100662+00:00"
     },
     "BF.F66": {
       "title": "Senior Product Manager- B2C",

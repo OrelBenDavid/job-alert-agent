@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T05:54:11.995030+00:00",
-  "last_count": 26,
+  "last_success": "2026-12-13T21:15:46.013520+00:00",
+  "last_count": 28,
   "consecutive_failures": 0,
   "jobs": {
     "3e6b46ef-3a45-41fa-bec7-338cb9683b82": {
@@ -39,6 +39,10 @@
       "title": "Operations Finance Controller",
       "first_seen": "2026-09-06T10:45:33.752118+00:00"
     },
+    "9077cc3f-67f8-48ee-8419-397baa821dcc": {
+      "title": "Pre-Sales Engineer",
+      "first_seen": "2026-12-13T21:15:46.013520+00:00"
+    },
     "ad96d5f9-f12e-4b56-a3da-73f50e71a99c": {
       "title": "Professional Services Engineer – Integrated Solutions",
       "first_seen": "2026-08-13T13:24:49.366336+00:00"
@@ -70,6 +74,10 @@
     "c52b5124-fe2a-4acf-9ad1-a943598a2df5": {
       "title": "Senior Mechanical Engineer",
       "first_seen": "2026-11-11T19:29:47.798594+00:00"
+    },
+    "5043e292-b53d-4017-af0f-577195ffb9a1": {
+      "title": "Senior ML & AI Engineer",
+      "first_seen": "2026-12-13T21:15:46.013520+00:00"
     },
     "779153a5-5b76-49d3-b1b1-5968224206d0": {
       "title": "Senior Python Automation Developer",
@@ -108,5 +116,5 @@
       "first_seen": "2026-11-08T10:06:45.229763+00:00"
     }
   },
-  "last_board_total": 35
+  "last_board_total": 37
 }

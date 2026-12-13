@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-12-13T05:54:12.025235+00:00",
-  "last_count": 26,
+  "last_success": "2026-12-13T21:15:46.026698+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
     "838c6d60-72d9-4577-a7aa-44498b7e14ef": {
-      "title": "Salesforce Business Analyst (Q2C Domain)",
+      "title": "Salesforce Business Analyst (maternity leave)",
       "first_seen": "2026-12-09T20:32:20.333796+00:00"
     },
     "46e7a06d-700d-4720-8550-5434bd8c35db": {
@@ -35,13 +35,13 @@
       "title": "Sales Manager IL & CEE",
       "first_seen": "2026-11-02T21:39:34.078849+00:00"
     },
-    "c098aa21-3aea-4877-91db-8ee28b3b3958": {
-      "title": "Sales Engineering Manager – Israel & CEE",
-      "first_seen": "2026-12-11T05:43:31.154489+00:00"
-    },
     "efc9a66e-b067-40c9-a504-4a94f282b3ca": {
       "title": "VP Revenue Marketing",
       "first_seen": "2026-10-21T21:31:27.227137+00:00"
+    },
+    "c098aa21-3aea-4877-91db-8ee28b3b3958": {
+      "title": "Sales Engineering Manager – Israel & CEE",
+      "first_seen": "2026-12-11T05:43:31.154489+00:00"
     },
     "ec18133d-9feb-4128-9d7a-05874672cf5f": {
       "title": "Senior Director Product Marketing",
@@ -79,10 +79,6 @@
       "title": "Engineering Team Lead",
       "first_seen": "2026-11-30T22:19:42.427555+00:00"
     },
-    "2cd41bc9-25d9-4a47-99e2-0779ce93df42": {
-      "title": "Senior Backend Engineer - Platform Group",
-      "first_seen": "2026-11-17T15:51:27.206220+00:00"
-    },
     "7f8b464c-f0b0-43a7-8092-f10515206edd": {
       "title": "AI Platform Product Manager",
       "first_seen": "2026-08-13T12:03:53.803704+00:00"
@@ -102,11 +98,7 @@
     "54598811-7807-4f0e-bfdd-0c0e7ed4d253": {
       "title": "Technical Program Manager",
       "first_seen": "2026-11-17T15:51:27.206220+00:00"
-    },
-    "295c2faa-bf71-4700-8c1e-6bf7a6eac8a6": {
-      "title": "Senior AI Ops Engineer",
-      "first_seen": "2026-09-07T23:25:18.849113+00:00"
     }
   },
-  "last_board_total": 109
+  "last_board_total": 107
 }
