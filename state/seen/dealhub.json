@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-13T21:15:46.014697+00:00",
+  "last_success": "2026-12-14T13:43:31.255169+00:00",
   "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
@@ -43,9 +43,9 @@
       "title": "HRBP & Senior Talent Acquisition",
       "first_seen": "2026-11-09T15:56:38.597394+00:00"
     },
-    "9C.474": {
+    "69.675": {
       "title": "IT Junior",
-      "first_seen": "2026-11-04T21:13:28.651282+00:00"
+      "first_seen": "2026-12-14T13:43:31.255169+00:00"
     },
     "43.67E": {
       "title": "Onboarding Manager",
@@ -92,5 +92,5 @@
       "first_seen": "2026-09-03T16:17:31.985903+00:00"
     }
   },
-  "last_board_total": 31
+  "last_board_total": 29
 }

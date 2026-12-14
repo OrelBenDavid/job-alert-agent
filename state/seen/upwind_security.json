@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.077733+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-14T13:43:31.449427+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
     "D8.674": {
@@ -78,10 +78,6 @@
     "76.27A": {
       "title": "Technical Account Manager",
       "first_seen": "2026-09-09T11:10:07.797861+00:00"
-    },
-    "FA.37B": {
-      "title": "Technical Product Marketing",
-      "first_seen": "2026-10-08T10:21:48.868691+00:00"
     },
     "68.47E": {
       "title": "Technical Support Engineer",

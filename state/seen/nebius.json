@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-13T21:15:46.049508+00:00",
-  "last_count": 61,
+  "last_success": "2026-12-14T13:43:31.343288+00:00",
+  "last_count": 63,
   "consecutive_failures": 0,
   "jobs": {
     "4965522101": {
       "title": "Application Integration Developer",
       "first_seen": "2026-09-07T19:05:45.460222+00:00"
+    },
+    "5015048101": {
+      "title": "Country Lead, DC Facility Operations (Israel)",
+      "first_seen": "2026-12-14T13:43:31.343288+00:00"
     },
     "4995080101": {
       "title": "Data Center Design Lead, EMEA",
@@ -59,6 +63,10 @@
       "title": "Forward Deployed Engineer, Physical AI Infrastructure",
       "first_seen": "2026-09-17T16:47:40.588797+00:00"
     },
+    "5014789101": {
+      "title": "Head of Electrical Engineering EMEA",
+      "first_seen": "2026-12-14T13:43:31.343288+00:00"
+    },
     "4952091101": {
       "title": "Head of ML Solutions Architecture - Token Factory",
       "first_seen": "2026-08-19T15:39:40.401816+00:00"
@@ -103,6 +111,10 @@
       "title": "Regional Data Center Security Manager",
       "first_seen": "2026-11-30T22:19:42.484929+00:00"
     },
+    "5037066101": {
+      "title": "Regional Operational Excellence Manager EMEA",
+      "first_seen": "2026-12-14T13:43:31.343288+00:00"
+    },
     "4942986101": {
       "title": "Security Analyst - Tier 3",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
@@ -131,17 +143,13 @@
       "title": "Senior Backend Engineer",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
     },
-    "5054481101": {
-      "title": "Senior Business and Data Analyst",
-      "first_seen": "2026-12-13T21:15:46.049508+00:00"
+    "5000504101": {
+      "title": "Senior Customer AI Engineer - Token Factory",
+      "first_seen": "2026-10-09T18:17:00.437800+00:00"
     },
     "5009601101": {
       "title": "Senior Customer AI Engineer - Token Factory",
       "first_seen": "2026-10-30T09:51:47.480406+00:00"
-    },
-    "5000504101": {
-      "title": "Senior Customer AI Engineer - Token Factory",
-      "first_seen": "2026-10-09T18:17:00.437800+00:00"
     },
     "4724503101": {
       "title": "Senior Data Engineer",
@@ -235,18 +243,18 @@
       "title": "Technical Project Manager (Managed Kubernetes)",
       "first_seen": "2026-11-30T22:19:42.484929+00:00"
     },
-    "4995853101": {
-      "title": "Transportation Logistics Specialist",
-      "first_seen": "2026-10-16T16:30:21.568679+00:00"
-    },
     "4913573101": {
       "title": "Transportation Logistics Specialist",
       "first_seen": "2026-10-21T17:02:52.811980+00:00"
+    },
+    "4995853101": {
+      "title": "Transportation Logistics Specialist",
+      "first_seen": "2026-10-16T16:30:21.568679+00:00"
     },
     "4794078101": {
       "title": "Warehouse Logistics Specialist",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
     }
   },
-  "last_board_total": 330
+  "last_board_total": 332
 }

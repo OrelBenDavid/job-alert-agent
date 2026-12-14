@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.020546+00:00",
-  "last_count": 16,
+  "last_success": "2026-12-14T13:43:31.268621+00:00",
+  "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
     "4A.27B": {
@@ -59,6 +59,10 @@
       "title": "Product Operations",
       "first_seen": "2026-12-11T05:43:31.138270+00:00"
     },
+    "25.57A": {
+      "title": "Program Manager",
+      "first_seen": "2026-12-14T13:43:31.268621+00:00"
+    },
     "93.D6E": {
       "title": "Senior DevOps Engineer",
       "first_seen": "2026-08-13T11:24:25.510473+00:00"
@@ -66,7 +70,11 @@
     "93.D6E-9D.50A": {
       "title": "Senior DevOps Engineer",
       "first_seen": "2026-09-07T12:15:49.246797+00:00"
+    },
+    "69.670": {
+      "title": "Senior Software AI Engineer",
+      "first_seen": "2026-12-14T13:43:31.268621+00:00"
     }
   },
-  "last_board_total": 41
+  "last_board_total": 43
 }

@@ -1,16 +1,12 @@
 {
-  "last_success": "2026-12-13T21:15:46.073789+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-14T13:43:31.447532+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
   "jobs": {
     "28.375": {
       "title": "CISO & Head of IT",
       "first_seen": "2026-10-12T10:35:45.226515+00:00"
-    },
-    "F7.67C": {
-      "title": "Technical Production Engineer",
-      "first_seen": "2026-12-13T21:15:46.073789+00:00"
     }
   },
-  "last_board_total": 2
+  "last_board_total": 1
 }

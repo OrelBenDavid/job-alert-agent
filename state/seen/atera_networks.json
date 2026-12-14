@@ -1,7 +1,12 @@
 {
-  "last_success": "2026-12-13T21:15:45.994136+00:00",
-  "last_count": 0,
+  "last_success": "2026-12-14T13:43:31.208889+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
-  "jobs": {},
-  "last_board_total": 1
+  "jobs": {
+    "59.677": {
+      "title": "RevOps and Strategy Analyst",
+      "first_seen": "2026-12-14T13:43:31.208889+00:00"
+    }
+  },
+  "last_board_total": 2
 }

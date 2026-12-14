@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-13T21:15:45.992585+00:00",
+  "last_success": "2026-12-14T13:43:31.198155+00:00",
   "last_count": 23,
   "consecutive_failures": 0,
   "jobs": {
@@ -18,6 +18,10 @@
     "8944605002": {
       "title": "Business Applications System Analyst- Maternity Leave Cover",
       "first_seen": "2026-11-16T19:29:33.034545+00:00"
+    },
+    "8984917002": {
+      "title": "Cloud Security Engineer",
+      "first_seen": "2026-12-14T13:43:31.198155+00:00"
     },
     "8805502002": {
       "title": "Commission Analyst",
@@ -47,6 +51,10 @@
       "title": "Security Architect",
       "first_seen": "2026-11-11T10:40:02.357589+00:00"
     },
+    "8899639002": {
+      "title": "Senior Backend Software Engineer - 2943",
+      "first_seen": "2026-12-14T13:43:31.198155+00:00"
+    },
     "8693284002": {
       "title": "Senior Data Engineer",
       "first_seen": "2026-10-01T12:58:35.223548+00:00"
@@ -67,17 +75,9 @@
       "title": "Senior PR&D Program Manager",
       "first_seen": "2026-09-30T09:34:02.251844+00:00"
     },
-    "8929686002": {
-      "title": "Senior Pricing Specialist",
-      "first_seen": "2026-11-04T14:18:42.981413+00:00"
-    },
     "8938973002": {
       "title": "Senior Product Manager",
       "first_seen": "2026-11-12T19:47:36.812045+00:00"
-    },
-    "8970450002": {
-      "title": "Senior Product Marketing Manager",
-      "first_seen": "2026-12-03T19:27:15.930970+00:00"
     },
     "8852064002": {
       "title": "Senior Software Engineer",
@@ -96,5 +96,5 @@
       "first_seen": "2026-10-05T21:57:14.670358+00:00"
     }
   },
-  "last_board_total": 44
+  "last_board_total": 45
 }

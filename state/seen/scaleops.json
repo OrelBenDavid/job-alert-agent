@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.063395+00:00",
-  "last_count": 34,
+  "last_success": "2026-12-14T13:43:31.417827+00:00",
+  "last_count": 36,
   "consecutive_failures": 0,
   "jobs": {
     "4919302101": {
@@ -31,6 +31,10 @@
       "title": "Bookkeeper",
       "first_seen": "2026-09-02T11:06:52.092783+00:00"
     },
+    "5054464101": {
+      "title": "CFO",
+      "first_seen": "2026-12-14T13:43:31.417827+00:00"
+    },
     "5010692101": {
       "title": "Data Engineer",
       "first_seen": "2026-11-01T13:07:06.586718+00:00"
@@ -58,6 +62,10 @@
     "5033187101": {
       "title": "Full Stack Engineer",
       "first_seen": "2026-11-11T10:40:02.501240+00:00"
+    },
+    "5078047101": {
+      "title": "GPU Sales Engineer - ROW",
+      "first_seen": "2026-12-14T13:43:31.417827+00:00"
     },
     "5047442101": {
       "title": "Head of Communications",
@@ -140,5 +148,5 @@
       "first_seen": "2026-09-08T21:02:17.585638+00:00"
     }
   },
-  "last_board_total": 56
+  "last_board_total": 59
 }

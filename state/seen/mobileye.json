@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.045257+00:00",
-  "last_count": 136,
+  "last_success": "2026-12-14T13:43:31.323130+00:00",
+  "last_count": 140,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -22,10 +22,6 @@
     "5b373ab2-fb86-4ce5-a393-5d838e28b2c4": {
       "title": "Algo Software Engineer",
       "first_seen": "2026-12-01T15:43:02.791047+00:00"
-    },
-    "4445a729-d5ec-4ae4-b1f6-5bea979b4dce": {
-      "title": "Algorithm Developer - Vision Algorithms",
-      "first_seen": "2026-11-11T19:29:48.282704+00:00"
     },
     "331ce77a-8179-444a-924c-189f131afd50": {
       "title": "Algorithm Developer for Radar/Lidar Group",
@@ -115,6 +111,10 @@
       "title": "Deep Learning Algorithm Developer",
       "first_seen": "2026-11-23T12:10:00.631587+00:00"
     },
+    "9b31145e-cb92-4a5d-90e5-a31b40ea20bf": {
+      "title": "Deep Learning Algorithm Developer - Ground Truth",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
+    },
     "df0e4aa1-62ca-4774-b443-cc806a8d28ab": {
       "title": "Deep Learning Algorithm Developer - Ground Truth",
       "first_seen": "2026-12-11T05:43:31.182202+00:00"
@@ -166,6 +166,10 @@
     "8ff038b2-d755-4a6c-8c52-0da314ad932e": {
       "title": "Electrical Validation Engineer",
       "first_seen": "2026-09-27T11:52:38.206138+00:00"
+    },
+    "a41a5d95-0bfa-4e5d-a6b8-5345016439bc": {
+      "title": "Embedded Real-Time Software Engineer",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
     },
     "2c8dbb83-2f6d-4e2a-a393-770d2a27e679": {
       "title": "Embedded System Engineer - Camera Team",
@@ -243,6 +247,10 @@
       "title": "Experienced Physical Design Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
+    "a26d63ee-55ae-4e81-b7c7-a600e723e8d2": {
+      "title": "Experienced Python Infrastructure Developer - Farm Infrastructure",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
+    },
     "791a4827-bd3e-4942-9e72-b00176e0334c": {
       "title": "Experienced SoC Verification Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -262,10 +270,6 @@
     "fec448b2-aa0a-47c3-ab5d-69f039d5839c": {
       "title": "Experienced Software Integrator",
       "first_seen": "2026-12-08T18:02:22.036040+00:00"
-    },
-    "a7d5dc9d-6f9f-4572-8932-71f57cc6c7db": {
-      "title": "Experienced Technical Project Manager",
-      "first_seen": "2026-11-04T21:13:28.707222+00:00"
     },
     "628faaf0-a7df-4043-b720-e2fd3acb89b4": {
       "title": "Experienced Validation Engineer",
@@ -306,6 +310,14 @@
     "d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
       "title": "IT Support Specialist",
       "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    },
+    "19f2bd7b-2a34-416f-8e04-cdee78e84d55": {
+      "title": "Junior DFT Engineer",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
+    },
+    "618a3df6-c072-4688-b518-bd9bef588a88": {
+      "title": "Junior DFT Engineer",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
     },
     "459dcdea-8e2e-4f7c-a25b-efcb348b4c8f": {
       "title": "Linux System Administrator",
@@ -379,9 +391,13 @@
       "title": "Senior Algorithm Engineer - Objects Perception",
       "first_seen": "2026-08-13T09:40:45.264644+00:00"
     },
-    "8707d776-0c6f-41a1-a47a-63219c78f6a6": {
-      "title": "Senior AV Product Manager",
-      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    "d05cdebd-2ff7-4029-8e61-616de8135b91": {
+      "title": "Senior Algorithm Engineer – ML Inference and Data Systems",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
+    },
+    "3e606a90-02b2-4449-959d-e9a12ce7cd53": {
+      "title": "Senior Backend Python Developer",
+      "first_seen": "2026-12-14T13:43:31.323130+00:00"
     },
     "ee246ef1-c9ae-4a05-ad95-ad37a744db48": {
       "title": "Senior C Software Engineer",
@@ -548,5 +564,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 162
+  "last_board_total": 166
 }

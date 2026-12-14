@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-13T21:15:46.052788+00:00",
+  "last_success": "2026-12-14T13:43:31.387500+00:00",
   "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "B4.277": {
       "title": "Application Security Engineer",
       "first_seen": "2026-11-02T21:39:34.156593+00:00"
+    },
+    "69.677": {
+      "title": "CISO",
+      "first_seen": "2026-12-14T13:43:31.387500+00:00"
     },
     "D8.572": {
       "title": "Core Backend Engineering Team Leader",
@@ -42,10 +46,6 @@
     "E9.E44": {
       "title": "Securities Front Office",
       "first_seen": "2026-10-28T12:37:13.854652+00:00"
-    },
-    "63.560": {
-      "title": "Senior AI Engineer",
-      "first_seen": "2026-11-03T16:57:45.052211+00:00"
     },
     "72.150": {
       "title": "בנקאי/ת פרטי/ת",

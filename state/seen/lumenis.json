@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.041581+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-14T13:43:31.300153+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "2E.C6E": {
@@ -43,6 +43,10 @@
       "title": "Strategic Partnerships  Manager",
       "first_seen": "2026-11-18T20:20:40.902882+00:00"
     },
+    "29.676": {
+      "title": "Supplier & Operation Quality Engineer",
+      "first_seen": "2026-12-14T13:43:31.300153+00:00"
+    },
     "17.57F": {
       "title": "Supplier Quality Specialist -Temporary",
       "first_seen": "2026-11-18T11:28:43.423240+00:00"
@@ -56,5 +60,5 @@
       "first_seen": "2026-12-02T15:00:58.781027+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 15
 }

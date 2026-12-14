@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.056214+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-14T13:43:31.401001+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "20.376": {
@@ -63,14 +63,10 @@
       "title": "Tech Lead, AI Autonomous Attacker",
       "first_seen": "2026-11-03T16:57:45.061560+00:00"
     },
-    "EE.47F": {
-      "title": "Technical Support - Tier 1",
-      "first_seen": "2026-11-09T15:56:39.549895+00:00"
-    },
     "4F.57F": {
       "title": "Video and AI Creative Manager",
       "first_seen": "2026-12-06T20:18:27.574216+00:00"
     }
   },
-  "last_board_total": 35
+  "last_board_total": 34
 }

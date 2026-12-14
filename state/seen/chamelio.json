@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-13T21:15:46.004220+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-14T13:43:31.229287+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "27adea8d-067a-47b9-b72b-2ac1e9f82af8": {
@@ -27,22 +27,10 @@
       "title": "Technical Integration & Implementation Engineer",
       "first_seen": "2026-10-22T11:36:42.343591+00:00"
     },
-    "b77f93a2-6df4-426f-b35d-f26b2398c17d": {
-      "title": "Senior Security Engineer",
-      "first_seen": "2026-11-01T19:29:19.127451+00:00"
-    },
-    "33a00ca8-5cff-4c29-b675-d9b725244ed2": {
-      "title": "Senior DevSecOps Engineer",
-      "first_seen": "2026-11-15T22:42:31.042384+00:00"
-    },
-    "bffcf439-e56b-4c4e-b35e-5508f3cf5a38": {
-      "title": "Senior Security Operations Engineer",
-      "first_seen": "2026-11-15T22:42:31.042384+00:00"
-    },
     "301a34e9-b79e-41ac-8f1f-d72381592196": {
       "title": "Office Admin & Operations Manager",
       "first_seen": "2026-11-16T19:29:33.063148+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 14
 }
