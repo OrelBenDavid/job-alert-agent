@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-14T13:43:31.198155+00:00",
+  "last_success": "2026-12-15T11:56:50.291133+00:00",
   "last_count": 23,
   "consecutive_failures": 0,
   "jobs": {
-    "8926348002": {
-      "title": "Account Executive- Russian Speaker",
-      "first_seen": "2026-11-01T19:29:19.113531+00:00"
-    },
     "8394076002": {
       "title": "Application Security Engineer",
       "first_seen": "2026-08-18T19:28:22.746067+00:00"
@@ -75,6 +71,10 @@
       "title": "Senior PR&D Program Manager",
       "first_seen": "2026-09-30T09:34:02.251844+00:00"
     },
+    "8985231002": {
+      "title": "Senior Product Manager",
+      "first_seen": "2026-12-15T11:56:50.291133+00:00"
+    },
     "8938973002": {
       "title": "Senior Product Manager",
       "first_seen": "2026-11-12T19:47:36.812045+00:00"
@@ -96,5 +96,5 @@
       "first_seen": "2026-10-05T21:57:14.670358+00:00"
     }
   },
-  "last_board_total": 45
+  "last_board_total": 47
 }

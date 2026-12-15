@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.472241+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-15T11:56:51.200364+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "8561605002": {
@@ -31,6 +31,10 @@
       "title": "Senior Field Marketing Manager",
       "first_seen": "2026-11-24T02:06:10.027817+00:00"
     },
+    "8980962002": {
+      "title": "Senior Manager, Demand Generation",
+      "first_seen": "2026-12-15T11:56:51.200364+00:00"
+    },
     "8979156002": {
       "title": "Senior Software Engineer",
       "first_seen": "2026-12-09T20:32:20.468273+00:00"
@@ -40,5 +44,5 @@
       "first_seen": "2026-12-09T20:32:20.468273+00:00"
     }
   },
-  "last_board_total": 84
+  "last_board_total": 83
 }

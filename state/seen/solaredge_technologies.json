@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.427562+00:00",
-  "last_count": 30,
+  "last_success": "2026-12-15T11:56:51.139726+00:00",
+  "last_count": 28,
   "consecutive_failures": 0,
   "jobs": {
     "22.A6A": {
@@ -38,10 +38,6 @@
     "CE.E63": {
       "title": "Hardware Team Leader – Mixed-Signal Design",
       "first_seen": "2026-08-13T11:24:41.058684+00:00"
-    },
-    "96.47A": {
-      "title": "HR Business Partner – Global G&A",
-      "first_seen": "2026-11-12T10:52:16.330346+00:00"
     },
     "4E.575": {
       "title": "Junior Battery Data Analyst",
@@ -107,10 +103,6 @@
       "title": "Subsidiaries Assistant Controller",
       "first_seen": "2026-11-26T16:44:07.804235+00:00"
     },
-    "20.D6B": {
-      "title": "Technical Hardware Project Manager",
-      "first_seen": "2026-12-11T05:43:31.239916+00:00"
-    },
     "7B.761": {
       "title": "Technical Service Specialist - Tier 1",
       "first_seen": "2026-08-13T11:24:41.058684+00:00"
@@ -124,5 +116,5 @@
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     }
   },
-  "last_board_total": 92
+  "last_board_total": 90
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.335438+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-15T11:56:51.079281+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "8314100": {
@@ -10,6 +10,10 @@
     "8330532": {
       "title": "Business Travel Consultant II",
       "first_seen": "2026-11-02T21:39:34.143948+00:00"
+    },
+    "8080389": {
+      "title": "Engineering AI Team Lead, Ava",
+      "first_seen": "2026-12-15T11:56:51.079281+00:00"
     },
     "8239274": {
       "title": "Manager, Travel Services",
@@ -40,5 +44,5 @@
       "first_seen": "2026-11-19T20:25:30.285804+00:00"
     }
   },
-  "last_board_total": 223
+  "last_board_total": 222
 }

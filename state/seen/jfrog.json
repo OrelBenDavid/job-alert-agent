@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.290495+00:00",
-  "last_count": 23,
+  "last_success": "2026-12-15T11:56:51.039487+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
     "8391555": {
@@ -94,7 +94,11 @@
     "8242727": {
       "title": "Technical Success Manager",
       "first_seen": "2026-10-05T14:24:12.460892+00:00"
+    },
+    "8474612": {
+      "title": "VP of Professional Services",
+      "first_seen": "2026-12-15T11:56:51.039487+00:00"
     }
   },
-  "last_board_total": 90
+  "last_board_total": 88
 }

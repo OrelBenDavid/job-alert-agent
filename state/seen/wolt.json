@@ -1,15 +1,15 @@
 {
-  "last_success": "2026-12-14T13:43:31.464677+00:00",
+  "last_success": "2026-12-15T11:56:51.195898+00:00",
   "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
+    "7865639": {
+      "title": "Enterprise Advertising Sales - Retail Media",
+      "first_seen": "2026-09-17T11:28:45.975440+00:00"
+    },
     "8201361": {
       "title": "Enterprise Sales Manager - Wolt Benefits",
       "first_seen": "2026-12-01T15:43:02.840980+00:00"
-    },
-    "7865639": {
-      "title": "Enterprise Sales - Retail Media",
-      "first_seen": "2026-09-17T11:28:45.975440+00:00"
     },
     "8443185": {
       "title": "Legal Counsel",
@@ -40,5 +40,5 @@
       "first_seen": "2026-10-26T20:24:20.719839+00:00"
     }
   },
-  "last_board_total": 195
+  "last_board_total": 201
 }

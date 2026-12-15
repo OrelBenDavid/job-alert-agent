@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.409634+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-15T11:56:51.108446+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "65.57C": {
@@ -15,10 +15,14 @@
       "title": "Revenue Assurance Analyst",
       "first_seen": "2026-12-08T04:11:45.494637+00:00"
     },
+    "C8.67B": {
+      "title": "SecOps Specialist",
+      "first_seen": "2026-12-15T11:56:51.108446+00:00"
+    },
     "26.F63": {
       "title": "Tax Manager",
       "first_seen": "2026-08-13T11:24:41.029739+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 11
 }

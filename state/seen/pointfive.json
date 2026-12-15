@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.405538+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-15T11:56:51.103133+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "2062e5c3-e123-40f4-b283-977773e08fbc": {
@@ -22,7 +22,11 @@
     "a24e482d-6e8c-4bf2-8f81-cefc63dccbcf": {
       "title": "Senior Product Manager",
       "first_seen": "2026-10-05T14:24:12.523999+00:00"
+    },
+    "07abd93b-3fa6-4d6c-a8c5-573ae48e485a": {
+      "title": "Solution Architect",
+      "first_seen": "2026-12-15T11:56:51.103133+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 9
 }

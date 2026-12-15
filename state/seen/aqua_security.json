@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-14T13:43:31.206622+00:00",
+  "last_success": "2026-12-15T11:56:50.293304+00:00",
   "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
@@ -16,5 +16,5 @@
       "first_seen": "2026-08-13T11:24:10.785353+00:00"
     }
   },
-  "last_board_total": 6
+  "last_board_total": 5
 }

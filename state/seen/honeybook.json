@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.283153+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-15T11:56:51.029030+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "5b41fb85-7d2a-4186-a26a-94f9afb66973": {
@@ -26,7 +26,11 @@
     "63d5decc-6ba8-414b-8bc7-db5adbfc09e9": {
       "title": "Senior Data Engineer (Temporary)",
       "first_seen": "2026-12-13T05:54:12.025842+00:00"
+    },
+    "2dc100e9-e4c7-4556-815d-5b3625a6b072": {
+      "title": "Creative Manager (Creators & UGC)",
+      "first_seen": "2026-12-15T11:56:51.029030+00:00"
     }
   },
-  "last_board_total": 6
+  "last_board_total": 7
 }

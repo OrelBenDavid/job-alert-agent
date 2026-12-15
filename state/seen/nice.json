@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-14T13:43:31.349770+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-15T11:56:51.084893+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "5049440101": {
@@ -19,14 +19,6 @@
       "title": "Data Scientist",
       "first_seen": "2026-12-02T15:00:58.824314+00:00"
     },
-    "5077664101": {
-      "title": "Devops Engineer",
-      "first_seen": "2026-12-14T13:43:31.349770+00:00"
-    },
-    "5077870101": {
-      "title": "DevSecOps Engineer",
-      "first_seen": "2026-12-14T13:43:31.349770+00:00"
-    },
     "4969705101": {
       "title": "Director of Engineering",
       "first_seen": "2026-11-29T17:37:54.084143+00:00"
@@ -42,6 +34,10 @@
     "5009701101": {
       "title": "Manager, International Compensation & Benefits",
       "first_seen": "2026-10-20T14:14:49.869075+00:00"
+    },
+    "5009477101": {
+      "title": "R&D Director",
+      "first_seen": "2026-12-15T11:56:51.084893+00:00"
     },
     "5058120101": {
       "title": "Senior Data Scientist",
@@ -64,5 +60,5 @@
       "first_seen": "2026-11-12T19:47:37.709085+00:00"
     }
   },
-  "last_board_total": 156
+  "last_board_total": 159
 }

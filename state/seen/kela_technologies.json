@@ -1,23 +1,19 @@
 {
-  "last_success": "2026-12-14T13:43:31.292456+00:00",
-  "last_count": 32,
+  "last_success": "2026-12-15T11:56:51.041989+00:00",
+  "last_count": 29,
   "consecutive_failures": 0,
   "jobs": {
-    "53.764": {
-      "title": "3D Algorithm Developer",
-      "first_seen": "2026-08-20T06:56:54.012511+00:00"
-    },
     "3E.577": {
       "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
       "first_seen": "2026-11-30T22:19:42.443442+00:00"
     },
+    "BF.476": {
+      "title": "Brand Designer",
+      "first_seen": "2026-11-18T11:28:43.413361+00:00"
+    },
     "8D.968": {
       "title": "Buyer",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
-    },
-    "EE.57A": {
-      "title": "Control Algorithms Engineer",
-      "first_seen": "2026-11-28T23:33:33.092135+00:00"
     },
     "2D.37A": {
       "title": "Data / ML Platform Engineer",
@@ -45,10 +41,6 @@
     },
     "D6.765": {
       "title": "Lead Flight Control Engineer - Tactical Munitions",
-      "first_seen": "2026-08-20T06:56:54.012511+00:00"
-    },
-    "A0.866": {
-      "title": "Machine Learning Developer",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
     },
     "4F.472": {
@@ -91,10 +83,6 @@
       "title": "Senior Legal Counsel – Compliance and Regulation",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
     },
-    "BF.476": {
-      "title": "Senior Marketing Designer",
-      "first_seen": "2026-11-18T11:28:43.413361+00:00"
-    },
     "EE.577": {
       "title": "Senior RF Hardware Engineer",
       "first_seen": "2026-11-28T23:33:33.092135+00:00"
@@ -132,5 +120,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 62
+  "last_board_total": 59
 }
