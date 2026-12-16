@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.002411+00:00",
-  "last_count": 50,
+  "last_success": "2026-12-16T16:59:41.128983+00:00",
+  "last_count": 49,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -119,10 +119,6 @@
       "title": "Senior Full Stack Developer",
       "first_seen": "2026-12-16T05:51:24.002411+00:00"
     },
-    "4A.67B": {
-      "title": "Senior Full Stack Developer",
-      "first_seen": "2026-12-16T05:51:24.002411+00:00"
-    },
     "F9.C6B": {
       "title": "Senior Network & Security Engineer",
       "first_seen": "2026-08-13T11:24:19.177817+00:00"
@@ -204,5 +200,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 63
+  "last_board_total": 62
 }

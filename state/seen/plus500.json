@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.087919+00:00",
-  "last_count": 16,
+  "last_success": "2026-12-16T16:59:41.184070+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "09.371": {
@@ -31,12 +31,8 @@
       "title": "Experienced Backend Software Engineer (TLV)",
       "first_seen": "2026-08-13T11:24:34.318859+00:00"
     },
-    "03.460": {
-      "title": "Financial Controller (Haifa)",
-      "first_seen": "2026-08-13T11:24:34.318859+00:00"
-    },
     "FF.05E": {
-      "title": "Financial Controller (TLV)",
+      "title": "Financial Controller",
       "first_seen": "2026-08-13T11:24:34.318859+00:00"
     },
     "1B.968": {
@@ -52,11 +48,7 @@
       "first_seen": "2026-08-13T11:24:34.318859+00:00"
     },
     "03.E67": {
-      "title": "Subsidiaries Controller (Haifa)",
-      "first_seen": "2026-08-13T11:24:34.318859+00:00"
-    },
-    "53.E65": {
-      "title": "Subsidiaries Controller (TLV)",
+      "title": "Subsidiaries Controller",
       "first_seen": "2026-08-13T11:24:34.318859+00:00"
     },
     "13.17F": {
@@ -68,5 +60,5 @@
       "first_seen": "2026-08-13T11:24:34.318859+00:00"
     }
   },
-  "last_board_total": 16
+  "last_board_total": 14
 }

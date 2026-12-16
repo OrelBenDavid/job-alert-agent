@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.136418+00:00",
-  "last_count": 19,
+  "last_success": "2026-12-16T16:59:41.217153+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "8986373002": {
@@ -31,6 +31,10 @@
       "title": "Senior Algorithms Researcher",
       "first_seen": "2026-11-26T16:44:07.842448+00:00"
     },
+    "8987956002": {
+      "title": "Senior Android Engineer",
+      "first_seen": "2026-12-16T16:59:41.217153+00:00"
+    },
     "8968531002": {
       "title": "Senior Backend Engineer",
       "first_seen": "2026-12-03T19:27:16.186210+00:00"
@@ -46,6 +50,10 @@
     "8356511002": {
       "title": "Senior DevOps Engineer",
       "first_seen": "2026-08-18T19:28:38.367077+00:00"
+    },
+    "8987957002": {
+      "title": "Senior iOS Engineer",
+      "first_seen": "2026-12-16T16:59:41.217153+00:00"
     },
     "8966775002": {
       "title": "Senior Optimization Researcher",
@@ -80,5 +88,5 @@
       "first_seen": "2026-12-02T15:00:58.920786+00:00"
     }
   },
-  "last_board_total": 180
+  "last_board_total": 184
 }

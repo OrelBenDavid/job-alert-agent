@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.048426+00:00",
-  "last_count": 14,
+  "last_success": "2026-12-16T16:59:41.157070+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
     "2E.C6E": {
@@ -10,10 +10,6 @@
     "D2.D6D": {
       "title": "Clinical Manager",
       "first_seen": "2026-08-13T11:24:34.268453+00:00"
-    },
-    "66.374": {
-      "title": "Data Insights & Analytics Lead",
-      "first_seen": "2026-09-30T17:56:23.230677+00:00"
     },
     "6C.477": {
       "title": "Director of operations",
@@ -60,5 +56,5 @@
       "first_seen": "2026-12-02T15:00:58.781027+00:00"
     }
   },
-  "last_board_total": 15
+  "last_board_total": 14
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.061627+00:00",
-  "last_count": 138,
+  "last_success": "2026-12-16T16:59:41.161371+00:00",
+  "last_count": 141,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -91,9 +91,17 @@
       "title": "Cyber Security Solution Architect",
       "first_seen": "2026-08-16T18:39:15.555736+00:00"
     },
+    "1e12a744-eebb-45a4-b4e0-22555c82e0c2": {
+      "title": "Data & ML Engineer",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
+    },
     "07c5bebe-b37c-4ae9-bcd3-bbe727b75a6c": {
       "title": "Data Engineering Developer",
       "first_seen": "2026-12-11T05:43:31.182202+00:00"
+    },
+    "9ef5fd2f-54b4-4ddd-b7ac-2139d91abd88": {
+      "title": "Data Engineering Team Leader",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
       "title": "Data Operations Engineer",
@@ -283,18 +291,6 @@
       "title": "Hardware Team Lead",
       "first_seen": "2026-10-01T12:58:35.309410+00:00"
     },
-    "913ec43a-f4de-4470-ac27-907240164fea": {
-      "title": "IC Package Layout Engineer",
-      "first_seen": "2026-11-17T15:51:27.233615+00:00"
-    },
-    "a1aa0e47-f672-4998-b371-8fa0009d5527": {
-      "title": "IC Package Layout Engineer",
-      "first_seen": "2026-11-17T15:51:27.233615+00:00"
-    },
-    "f405d1be-1fde-4d92-8710-96d8ed0cc620": {
-      "title": "IC Package Layout Engineer",
-      "first_seen": "2026-10-11T12:36:12.433855+00:00"
-    },
     "0fda07a5-aa04-431b-9eb1-a1f92f1c6884": {
       "title": "IT & Multimedia Support Specialist",
       "first_seen": "2026-11-25T08:08:23.452705+00:00"
@@ -331,10 +327,6 @@
       "title": "Machine Learning Software Engineer",
       "first_seen": "2026-11-17T15:51:27.233615+00:00"
     },
-    "eb3dfa0f-563f-4734-824f-39c3ae88685e": {
-      "title": "Mechanical Test Engineer",
-      "first_seen": "2026-10-07T13:08:47.179245+00:00"
-    },
     "83eaec09-649e-4ea6-b6c8-ace482eb2f59": {
       "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
       "first_seen": "2026-11-04T14:18:43.080260+00:00"
@@ -358,6 +350,14 @@
     "c980d794-a1c8-41c3-ae2c-730e1260831e": {
       "title": "Reinforcement Learning Researcher (RL)",
       "first_seen": "2026-12-08T18:02:22.036040+00:00"
+    },
+    "65414a97-b739-474c-bbea-8785f6534f2a": {
+      "title": "Reliability Testing Expert Engineer",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
+    },
+    "603cb801-760e-4155-be2c-f7f8951d75dc": {
+      "title": "Research Engineer, Model Interpretability & Multimodal AI",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "18798a36-f350-4166-a3aa-1d863708cfc9": {
       "title": "Safety Architect",
@@ -386,6 +386,10 @@
     "d05cdebd-2ff7-4029-8e61-616de8135b91": {
       "title": "Senior Algorithm Engineer – ML Inference and Data Systems",
       "first_seen": "2026-12-14T13:43:31.323130+00:00"
+    },
+    "a2369d4c-e0ef-41e7-bf8a-db12cc46c79e": {
+      "title": "Senior Backend Engineer",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "3e606a90-02b2-4449-959d-e9a12ce7cd53": {
       "title": "Senior Backend Python Developer",
@@ -447,6 +451,10 @@
       "title": "Senior Information Systems Engineer",
       "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
+    "8bb5bf21-568d-4398-b4e6-3393fac9c34b": {
+      "title": "Senior Logic Design Engineer (SoC AI Accelerators)",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
+    },
     "76620f20-417e-4849-9d6f-51a7876695e3": {
       "title": "Senior Network System Architect",
       "first_seen": "2026-11-10T19:36:40.201189+00:00"
@@ -471,9 +479,9 @@
       "title": "Senior System Architect",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "b62913b8-da97-4467-85ff-7d495ef44cf4": {
+    "36a398ae-4046-422d-a951-dffdf02a106f": {
       "title": "Senior Technical Program Manager",
-      "first_seen": "2026-12-03T19:27:16.077695+00:00"
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "72b82d00-3d08-499b-84ca-c90b12db479d": {
       "title": "Senior Technical Project Manager (Autonomous Driving)",
@@ -494,6 +502,14 @@
     "c57aff9f-88fb-4fa2-b970-60c59a16b58b": {
       "title": "Software Developer",
       "first_seen": "2026-12-08T18:02:22.036040+00:00"
+    },
+    "759d73fc-b558-427e-821a-6858137efee7": {
+      "title": "Software Developer (Development Infrastructure) - Temporary Position",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
+    },
+    "020c7ce6-e22e-4999-ad1d-5c4816334ddd": {
+      "title": "Software Engineer - AI & Algorithm Validation",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "999d5e75-7d50-42f1-879b-18035226641f": {
       "title": "Software Group Manager - OS Integration & Automation",
@@ -531,10 +547,6 @@
       "title": "Technical Program Manager",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
     },
-    "abad479b-d0e5-45b9-b217-ad596fc6aedb": {
-      "title": "Technical Program Manager",
-      "first_seen": "2026-11-29T17:37:54.077986+00:00"
-    },
     "a0f7bc46-fd68-481a-a646-46c2a943e031": {
       "title": "Technical Project Manager - EPGSW",
       "first_seen": "2026-10-07T13:08:47.179245+00:00"
@@ -556,5 +568,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 165
+  "last_board_total": 167
 }

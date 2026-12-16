@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.025392+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-16T16:59:41.140086+00:00",
+  "last_count": 23,
   "consecutive_failures": 0,
   "jobs": {
     "838c6d60-72d9-4577-a7aa-44498b7e14ef": {
@@ -31,6 +31,10 @@
       "title": "Finops Lead",
       "first_seen": "2026-11-08T17:52:13.211118+00:00"
     },
+    "ec18133d-9feb-4128-9d7a-05874672cf5f": {
+      "title": "Senior Director Product Marketing",
+      "first_seen": "2026-11-18T20:20:40.883767+00:00"
+    },
     "52776098-6c07-4ff5-8d95-dcc5d29f54f2": {
       "title": "Revenue Operations Business Partner, Marketing",
       "first_seen": "2026-12-16T05:51:24.025392+00:00"
@@ -46,10 +50,6 @@
     "c098aa21-3aea-4877-91db-8ee28b3b3958": {
       "title": "Sales Engineering Manager – Israel & CEE",
       "first_seen": "2026-12-11T05:43:31.154489+00:00"
-    },
-    "ec18133d-9feb-4128-9d7a-05874672cf5f": {
-      "title": "Senior Director Product Marketing",
-      "first_seen": "2026-11-18T20:20:40.883767+00:00"
     },
     "7f3694df-83a4-43e3-a133-8b3dba499054": {
       "title": "Global Brand Marketing Lead",
@@ -75,9 +75,9 @@
       "title": "Senior Account Executive",
       "first_seen": "2026-09-18T11:01:52.076268+00:00"
     },
-    "15060fa3-7b16-4f70-8e1f-0190a1e6005b": {
-      "title": "Head of Talent, Performance & Capability (Maternity Leave)",
-      "first_seen": "2026-09-22T11:24:08.001040+00:00"
+    "ab1200c3-0dcc-4d54-b58c-136461dbe586": {
+      "title": "Backend Tech Lead – AI Platform",
+      "first_seen": "2026-08-13T12:03:53.803704+00:00"
     },
     "7f8b464c-f0b0-43a7-8092-f10515206edd": {
       "title": "AI Platform Product Manager",
@@ -87,22 +87,14 @@
       "title": "Senior Backend Engineer",
       "first_seen": "2026-10-12T10:35:45.152916+00:00"
     },
-    "54598811-7807-4f0e-bfdd-0c0e7ed4d253": {
-      "title": "Technical Program Manager",
-      "first_seen": "2026-11-17T15:51:27.206220+00:00"
-    },
     "6232065a-200e-4026-8e83-928afd455252": {
       "title": "Engineering Team Lead",
       "first_seen": "2026-11-30T22:19:42.427555+00:00"
-    },
-    "ab1200c3-0dcc-4d54-b58c-136461dbe586": {
-      "title": "Backend Tech Lead – AI Platform",
-      "first_seen": "2026-08-13T12:03:53.803704+00:00"
     },
     "8e6d5b58-8017-46b6-8115-c9123f766a1f": {
       "title": "Staff Engineer - Data Platform",
       "first_seen": "2026-09-08T11:05:09.147673+00:00"
     }
   },
-  "last_board_total": 111
+  "last_board_total": 107
 }

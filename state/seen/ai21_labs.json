@@ -1,12 +1,16 @@
 {
-  "last_success": "2026-12-16T05:51:23.953118+00:00",
-  "last_count": 1,
+  "last_success": "2026-12-16T16:59:41.092106+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
+    "CD.671": {
+      "title": "AI Platform Engineer",
+      "first_seen": "2026-12-16T16:59:41.092106+00:00"
+    },
     "CC.372": {
       "title": "Deep Learning Engineer",
       "first_seen": "2026-10-15T11:17:05.735923+00:00"
     }
   },
-  "last_board_total": 2
+  "last_board_total": 3
 }

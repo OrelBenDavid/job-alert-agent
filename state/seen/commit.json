@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-16T05:51:23.984114+00:00",
+  "last_success": "2026-12-16T16:59:41.122695+00:00",
   "last_count": 48,
   "consecutive_failures": 0,
   "jobs": {
@@ -131,6 +131,10 @@
       "title": "Senior Automation Engineer",
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
     },
+    "E8.67E": {
+      "title": "Senior Collection Specialist",
+      "first_seen": "2026-12-13T21:15:46.006506+00:00"
+    },
     "63.D6E": {
       "title": "Senior Full Stack Developer",
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
@@ -190,10 +194,6 @@
     "9C.372": {
       "title": "ראש צוות מעבדת שילובים",
       "first_seen": "2026-10-12T21:12:11.505587+00:00"
-    },
-    "E8.67E": {
-      "title": "רכז/ת גבייה בכיר/ה",
-      "first_seen": "2026-12-13T21:15:46.006506+00:00"
     }
   },
   "last_board_total": 123

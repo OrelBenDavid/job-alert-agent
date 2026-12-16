@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T05:51:24.066862+00:00",
-  "last_count": 60,
+  "last_success": "2026-12-16T16:59:41.172009+00:00",
+  "last_count": 56,
   "consecutive_failures": 0,
   "jobs": {
     "4965522101": {
@@ -63,17 +63,9 @@
       "title": "Head of Electrical Engineering EMEA",
       "first_seen": "2026-12-14T13:43:31.343288+00:00"
     },
-    "4952091101": {
-      "title": "Head of ML Solutions Architecture - Token Factory",
-      "first_seen": "2026-08-19T15:39:40.401816+00:00"
-    },
     "5029513101": {
       "title": "Legal Counsel — Cyber Security, Technology Safety & Physical Security",
       "first_seen": "2026-12-08T18:02:22.046141+00:00"
-    },
-    "5057203101": {
-      "title": "Manager, ML Solutions Architecture - Token Factory",
-      "first_seen": "2026-12-02T15:00:58.817931+00:00"
     },
     "4968213101": {
       "title": "Microsoft 365 Engineer",
@@ -102,10 +94,6 @@
     "4937238101": {
       "title": "Project Development Manager- Data Centers, EMEA",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
-    },
-    "5049556101": {
-      "title": "Regional Data Center Security Manager",
-      "first_seen": "2026-11-30T22:19:42.484929+00:00"
     },
     "5037066101": {
       "title": "Regional Operational Excellence Manager EMEA",
@@ -158,10 +146,6 @@
     "5048246101": {
       "title": "Senior Infrastructure (Cloud) Security Engineer",
       "first_seen": "2026-11-25T19:06:15.959785+00:00"
-    },
-    "5024849101": {
-      "title": "Senior / Lead Program Manager",
-      "first_seen": "2026-11-11T10:40:02.464155+00:00"
     },
     "4986448101": {
       "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
@@ -244,5 +228,5 @@
       "first_seen": "2026-10-21T17:02:52.811980+00:00"
     }
   },
-  "last_board_total": 331
+  "last_board_total": 326
 }

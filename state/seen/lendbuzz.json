@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-16T05:51:24.045018+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-16T16:59:41.150561+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
+    "b0647f81-fd2f-4678-b4eb-ede6adfc2c83": {
+      "title": "AI Productivity Engineer",
+      "first_seen": "2026-12-16T16:59:41.150561+00:00"
+    },
     "39015135-c274-4048-9a67-5cbd59a60a58": {
       "title": "Collections Recovery Coordinator",
       "first_seen": "2026-10-22T21:26:51.531003+00:00"
@@ -24,5 +28,5 @@
       "first_seen": "2026-11-04T21:13:28.695968+00:00"
     }
   },
-  "last_board_total": 53
+  "last_board_total": 54
 }

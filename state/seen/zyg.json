@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-16T05:51:24.147442+00:00",
+  "last_success": "2026-12-16T16:59:41.234654+00:00",
   "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,6 +11,10 @@
       "title": "Assistant Controller",
       "first_seen": "2026-11-26T16:44:07.853001+00:00"
     },
+    "0A.674": {
+      "title": "Brand Operations Specialist",
+      "first_seen": "2026-12-15T11:56:51.200985+00:00"
+    },
     "C4.57A": {
       "title": "Creative Strategist",
       "first_seen": "2026-12-06T11:40:58.029918+00:00"
@@ -18,10 +22,6 @@
     "1A.279": {
       "title": "Creative Strategist- New Brands",
       "first_seen": "2026-12-08T04:11:45.513602+00:00"
-    },
-    "0A.674": {
-      "title": "Customer Operations Manager",
-      "first_seen": "2026-12-15T11:56:51.200985+00:00"
     },
     "F5.D60": {
       "title": "DevOps Engineer",
