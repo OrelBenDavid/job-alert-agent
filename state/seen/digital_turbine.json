@@ -1,7 +1,7 @@
 {
   "last_success": "2026-12-15T11:56:50.341093+00:00",
   "last_count": 6,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "jobs": {
     "JR101148": {
       "title": "Workplace Specialist (Part-Time)",

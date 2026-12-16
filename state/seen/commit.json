@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-15T11:56:50.327981+00:00",
-  "last_count": 47,
+  "last_success": "2026-12-16T05:51:23.984114+00:00",
+  "last_count": 48,
   "consecutive_failures": 0,
   "jobs": {
     "17.574": {
@@ -115,9 +115,13 @@
       "title": "R&D Director",
       "first_seen": "2026-11-02T10:52:35.644776+00:00"
     },
-    "37.579": {
-      "title": "Security Operations Engineer",
-      "first_seen": "2026-11-18T20:20:40.853221+00:00"
+    "5A.67A": {
+      "title": "Security Engineer",
+      "first_seen": "2026-12-16T05:51:23.984114+00:00"
+    },
+    "5A.67A-03.608": {
+      "title": "Security Engineer",
+      "first_seen": "2026-12-16T05:51:23.984114+00:00"
     },
     "E7.37F": {
       "title": "Senior AI Product Manager",
@@ -192,5 +196,5 @@
       "first_seen": "2026-12-13T21:15:46.006506+00:00"
     }
   },
-  "last_board_total": 122
+  "last_board_total": 123
 }

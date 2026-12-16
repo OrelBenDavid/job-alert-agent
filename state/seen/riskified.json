@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-15T11:56:51.119111+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-16T05:51:24.101612+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
     "8961954002": {
@@ -51,6 +51,10 @@
       "title": "Payments Product Manager",
       "first_seen": "2026-10-19T20:31:01.104251+00:00"
     },
+    "8975998002": {
+      "title": "Product Enablement Manager, (Maternity leave cover, 9 months)",
+      "first_seen": "2026-12-16T05:51:24.101612+00:00"
+    },
     "8878437002": {
       "title": "Product Marketing Manager",
       "first_seen": "2026-10-13T16:52:25.883223+00:00"
@@ -58,6 +62,10 @@
     "8882899002": {
       "title": "Product Sales Specialist",
       "first_seen": "2026-10-14T04:36:53.845335+00:00"
+    },
+    "8986435002": {
+      "title": "Revenue Enablement Manager EMEA + APAC",
+      "first_seen": "2026-12-16T05:51:24.101612+00:00"
     },
     "8962309002": {
       "title": "Sales Engineer",
@@ -84,5 +92,5 @@
       "first_seen": "2026-11-08T17:52:13.268735+00:00"
     }
   },
-  "last_board_total": 50
+  "last_board_total": 53
 }

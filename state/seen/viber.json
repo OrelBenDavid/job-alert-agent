@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-15T11:56:51.187836+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-16T05:51:24.136880+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "E5.47B": {
@@ -14,15 +14,7 @@
     "B5.71E": {
       "title": "Didn't find anything that suits you?",
       "first_seen": "2026-08-13T11:24:49.426826+00:00"
-    },
-    "D8.670": {
-      "title": "HR Business Partner- Maternity Leave Cover",
-      "first_seen": "2026-12-13T21:15:46.082567+00:00"
-    },
-    "A2.27A": {
-      "title": "SVP, Product Marketing",
-      "first_seen": "2026-10-06T15:50:16.489694+00:00"
     }
   },
-  "last_board_total": 18
+  "last_board_total": 15
 }
