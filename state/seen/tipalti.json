@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T16:59:41.209279+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-16T23:56:00.216578+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "6234229004": {
@@ -15,10 +15,14 @@
       "title": "Senior Application Security Engineer",
       "first_seen": "2026-11-16T19:29:33.231500+00:00"
     },
+    "6253969004": {
+      "title": "Senior Bookkeeper",
+      "first_seen": "2026-12-16T23:56:00.216578+00:00"
+    },
     "6192855004": {
       "title": "Senior Product Security Engineer",
       "first_seen": "2026-09-27T16:51:09.814255+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 10
 }
