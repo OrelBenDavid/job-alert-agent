@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-16T23:56:00.158680+00:00",
-  "last_count": 28,
+  "last_success": "2026-12-17T05:37:32.266447+00:00",
+  "last_count": 30,
   "consecutive_failures": 0,
   "jobs": {
     "9a6153da-639d-413e-b9bf-68ebf5f8c269": {
@@ -75,6 +75,10 @@
       "title": "Senior Backend Engineer, GenAI",
       "first_seen": "2026-08-18T22:29:25.511367+00:00"
     },
+    "52253821-0da3-4eab-9df2-a31060170219": {
+      "title": "Actuarial Associate, Car",
+      "first_seen": "2026-12-17T05:37:32.266447+00:00"
+    },
     "e65d37ac-b4be-4709-b631-d6be8516984d": {
       "title": "IT Manager, AI Ops",
       "first_seen": "2026-08-18T22:29:25.511367+00:00"
@@ -114,7 +118,11 @@
     "453c5143-121a-4b51-864c-50f4cf01e5eb": {
       "title": "Chief Information Security Officer",
       "first_seen": "2026-12-09T20:32:20.356618+00:00"
+    },
+    "c86bf388-0d08-4b8f-b8ec-dd324e125345": {
+      "title": "Actuary, Car",
+      "first_seen": "2026-12-17T05:37:32.266447+00:00"
     }
   },
-  "last_board_total": 50
+  "last_board_total": 53
 }
