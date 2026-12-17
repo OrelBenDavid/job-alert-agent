@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.884861+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-17T12:47:34.841392+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "7865639": {
@@ -31,10 +31,6 @@
       "title": "Trust and Safety Associate",
       "first_seen": "2026-09-03T20:54:14.844821+00:00"
     },
-    "7443195": {
-      "title": "אחראי/ת משמרת אשדוד (Shift Supervisor, Ashdod)",
-      "first_seen": "2026-09-14T12:31:04.140327+00:00"
-    },
     "6739407": {
       "title": "מלקטים - וולט מרקט - כפר סבא",
       "first_seen": "2026-08-23T18:39:51.236643+00:00"
@@ -44,5 +40,5 @@
       "first_seen": "2026-10-26T20:24:20.719839+00:00"
     }
   },
-  "last_board_total": 203
+  "last_board_total": 198
 }

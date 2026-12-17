@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.883597+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-17T12:47:34.839129+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "05.57A": {
@@ -18,7 +18,11 @@
     "05.578": {
       "title": "Senior Product Manager",
       "first_seen": "2026-11-17T15:51:27.317967+00:00"
+    },
+    "F0.779": {
+      "title": "Talent Acquisition Specialist",
+      "first_seen": "2026-12-17T12:47:34.839129+00:00"
     }
   },
-  "last_board_total": 6
+  "last_board_total": 7
 }

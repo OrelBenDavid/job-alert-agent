@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.249359+00:00",
-  "last_count": 49,
+  "last_success": "2026-12-17T12:47:34.674288+00:00",
+  "last_count": 50,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -42,6 +42,10 @@
     "80.375": {
       "title": "Logistics Specialist",
       "first_seen": "2026-11-23T12:10:00.581542+00:00"
+    },
+    "01.77B": {
+      "title": "Network Engineer",
+      "first_seen": "2026-12-17T12:47:34.674288+00:00"
     },
     "3D.27D": {
       "title": "NPI & System Product Engineer",
@@ -200,5 +204,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 62
+  "last_board_total": 63
 }

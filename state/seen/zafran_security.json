@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.885901+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-17T12:47:34.843516+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "a932c185-0028-4f45-9e9f-4f8eb297be0c": {
@@ -14,6 +14,10 @@
     "246ae954-d395-45ab-82c9-28b15d1fb6c4": {
       "title": "Security Researcher",
       "first_seen": "2026-08-20T13:03:14.375787+00:00"
+    },
+    "62b2c435-5ce8-4d7b-9305-9ba07718b800": {
+      "title": "Product Designer",
+      "first_seen": "2026-12-17T12:47:34.843516+00:00"
     },
     "bdafbbaa-5f4b-4918-bdb0-0bc31720f7ce": {
       "title": "Senior Product Manager",
@@ -44,5 +48,5 @@
       "first_seen": "2026-11-02T21:39:34.237738+00:00"
     }
   },
-  "last_board_total": 28
+  "last_board_total": 29
 }

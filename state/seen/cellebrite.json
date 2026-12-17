@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.240028+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-17T12:47:34.657150+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "FE.D18": {
@@ -35,14 +35,10 @@
       "title": "Quality & Configuration Control Expert",
       "first_seen": "2026-11-30T22:19:42.378850+00:00"
     },
-    "43.47E": {
-      "title": "Senior FP&A Analyst - Operations",
-      "first_seen": "2026-10-19T12:52:14.718746+00:00"
-    },
     "53.479": {
       "title": "Senior FP&A Analyst - SaaS",
       "first_seen": "2026-10-19T12:52:14.718746+00:00"
     }
   },
-  "last_board_total": 28
+  "last_board_total": 27
 }

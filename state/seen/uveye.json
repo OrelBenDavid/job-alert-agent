@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-17T05:37:32.880030+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-17T12:47:34.826120+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "D3.C6B": {
       "title": "Engineering Director",
       "first_seen": "2026-08-20T06:56:59.903629+00:00"
+    },
+    "0F.578": {
+      "title": "Mechanical Engineer",
+      "first_seen": "2026-12-17T12:47:34.826120+00:00"
     },
     "27.470": {
       "title": "System Engineer",
@@ -16,5 +20,5 @@
       "first_seen": "2026-10-26T12:44:14.769696+00:00"
     }
   },
-  "last_board_total": 22
+  "last_board_total": 23
 }

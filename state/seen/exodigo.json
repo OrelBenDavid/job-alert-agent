@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-17T05:37:32.251447+00:00",
+  "last_success": "2026-12-17T12:47:34.683008+00:00",
   "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,9 +11,9 @@
       "title": "BIM Modeler",
       "first_seen": "2026-08-13T11:24:19.185292+00:00"
     },
-    "A5.57B": {
-      "title": "Commercial Legal Counsel",
-      "first_seen": "2026-12-01T15:43:02.760866+00:00"
+    "E0.77B": {
+      "title": "Embedded Software Engineer",
+      "first_seen": "2026-12-17T12:47:34.683008+00:00"
     },
     "FE.47C": {
       "title": "Junior BIM Modeler",

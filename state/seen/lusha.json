@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.277933+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-17T12:47:34.723897+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "A0.576": {
@@ -38,7 +38,11 @@
     "37.57E": {
       "title": "Senior Business Analyst",
       "first_seen": "2026-11-18T20:20:40.903303+00:00"
+    },
+    "E0.773": {
+      "title": "SMB AE",
+      "first_seen": "2026-12-17T12:47:34.723897+00:00"
     }
   },
-  "last_board_total": 11
+  "last_board_total": 12
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.859630+00:00",
-  "last_count": 22,
+  "last_success": "2026-12-17T12:47:34.757573+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "6a2da84e-9d36-4c7f-9713-5492dd72c338": {
@@ -22,10 +22,6 @@
     "5c55c6d5-6e4e-4c4a-9be6-f32fd2ab2100": {
       "title": "Integration Engineer",
       "first_seen": "2026-12-14T13:43:31.393326+00:00"
-    },
-    "56786ab6-bdb3-41f2-b749-b77b7c834ef2": {
-      "title": "Junior System Integration Engineer",
-      "first_seen": "2026-12-16T16:59:41.179292+00:00"
     },
     "22903dae-4ee6-4aa5-b22c-eb66ab0565dd": {
       "title": "PHY Algorithms Senior Engineer - AI/ML",
@@ -79,18 +75,18 @@
       "title": "Sr. Principal, DevOps",
       "first_seen": "2026-09-24T17:00:04.645751+00:00"
     },
+    "632ab8ce-087a-44e0-8865-2d7e815e3c69": {
+      "title": "Sr. System Engineer",
+      "first_seen": "2026-10-11T12:36:12.455238+00:00"
+    },
     "3e1bebd2-952f-4724-8ce3-fe95beb5b499": {
       "title": "Stack Technical Lead",
       "first_seen": "2026-12-08T18:02:22.061909+00:00"
-    },
-    "632ab8ce-087a-44e0-8865-2d7e815e3c69": {
-      "title": "System Engineer",
-      "first_seen": "2026-10-11T12:36:12.455238+00:00"
     },
     "d1f8165d-a13b-47d4-b4e4-9c22d12cd6ba": {
       "title": "Technical Lead, Artificial Intelligence",
       "first_seen": "2026-09-15T11:34:07.675531+00:00"
     }
   },
-  "last_board_total": 58
+  "last_board_total": 57
 }

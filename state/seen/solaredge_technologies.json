@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-17T05:37:32.873675+00:00",
-  "last_count": 28,
+  "last_success": "2026-12-17T12:47:34.796979+00:00",
+  "last_count": 30,
   "consecutive_failures": 0,
   "jobs": {
     "22.A6A": {
@@ -71,6 +71,10 @@
       "title": "Senior Backend Engineer",
       "first_seen": "2026-11-22T19:25:28.100238+00:00"
     },
+    "F0.771": {
+      "title": "Senior Debug Engineer",
+      "first_seen": "2026-12-17T12:47:34.796979+00:00"
+    },
     "D2.274": {
       "title": "Senior Electrical Engineer (Licensed Engineer Electrician)",
       "first_seen": "2026-09-02T16:27:20.510482+00:00"
@@ -103,6 +107,10 @@
       "title": "Subsidiaries Assistant Controller",
       "first_seen": "2026-11-26T16:44:07.804235+00:00"
     },
+    "7A.671": {
+      "title": "Technical Service Engineer - Tier 3",
+      "first_seen": "2026-12-17T12:47:34.796979+00:00"
+    },
     "7B.761": {
       "title": "Technical Service Specialist - Tier 1",
       "first_seen": "2026-08-13T11:24:41.058684+00:00"
@@ -116,5 +124,5 @@
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     }
   },
-  "last_board_total": 92
+  "last_board_total": 94
 }
