@@ -1,7 +1,12 @@
 {
-  "last_success": "2026-12-17T12:47:34.728707+00:00",
-  "last_count": 0,
+  "last_success": "2026-12-17T19:38:47.362567+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
-  "jobs": {},
-  "last_board_total": 0
+  "jobs": {
+    "21.77B": {
+      "title": "תפעול Data Center",
+      "first_seen": "2026-12-17T19:38:47.362567+00:00"
+    }
+  },
+  "last_board_total": 1
 }

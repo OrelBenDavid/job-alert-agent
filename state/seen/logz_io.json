@@ -1,23 +1,15 @@
 {
-  "last_success": "2026-12-17T12:47:34.721942+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-17T19:38:47.360133+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "026074c8-736e-45d8-ad07-dbd54357b614": {
       "title": "AI Marketing Operations Lead",
       "first_seen": "2026-12-15T11:56:51.059393+00:00"
     },
-    "dcc4709c-9f4f-4899-9df7-661de5c7b7b0": {
-      "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
-      "first_seen": "2026-12-16T16:59:41.156116+00:00"
-    },
     "2e02efbc-b0c5-49f3-8a76-9fa56ffe7242": {
       "title": "Head Of Business Operations",
       "first_seen": "2026-10-15T11:17:05.836033+00:00"
-    },
-    "bc7e4928-4dc4-40c8-875f-109494c2f080": {
-      "title": "Senior Backend Engineer: Product Application Team",
-      "first_seen": "2026-12-13T21:15:46.040885+00:00"
     }
   },
   "last_board_total": 6
