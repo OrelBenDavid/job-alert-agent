@@ -1,7 +1,7 @@
 {
   "last_success": "2026-12-17T05:37:32.869435+00:00",
   "last_count": 7,
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "jobs": {
     "R323357": {
       "title": "Game Economy Analyst",

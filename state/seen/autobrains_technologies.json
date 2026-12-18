@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-18T09:22:36.618280+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-18T17:37:18.538306+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "3C.27F": {
@@ -10,15 +10,7 @@
     "43.675": {
       "title": "Controller",
       "first_seen": "2026-12-07T13:01:52.803822+00:00"
-    },
-    "D8.57C": {
-      "title": "Legal Counsel, Commercial & Compliance",
-      "first_seen": "2026-11-22T11:00:36.894896+00:00"
-    },
-    "DF.078": {
-      "title": "Senior DevOps Engineer - Solo Role (Site Only)",
-      "first_seen": "2026-11-24T02:06:09.867648+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 4
 }
