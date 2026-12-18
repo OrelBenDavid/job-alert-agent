@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-18T17:37:18.602382+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-18T21:49:34.230319+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "20.376": {
@@ -29,10 +29,6 @@
     },
     "E7.678": {
       "title": "SDR DACH",
-      "first_seen": "2026-12-11T05:43:31.206238+00:00"
-    },
-    "E7.67C": {
-      "title": "SDR France",
       "first_seen": "2026-12-11T05:43:31.206238+00:00"
     },
     "20.377": {
@@ -72,5 +68,5 @@
       "first_seen": "2026-12-06T20:18:27.574216+00:00"
     }
   },
-  "last_board_total": 33
+  "last_board_total": 32
 }
