@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T11:55:31.800967+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-20T17:08:26.634983+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "4B.57F": {
@@ -10,6 +10,10 @@
     "37.473": {
       "title": "Head of Customer Experience & Success",
       "first_seen": "2026-10-26T12:44:14.757238+00:00"
+    },
+    "22.77F": {
+      "title": "Head of Finance",
+      "first_seen": "2026-12-20T17:08:26.634983+00:00"
     },
     "E2.E67": {
       "title": "Head of Marketing",
@@ -40,5 +44,5 @@
       "first_seen": "2026-11-25T08:08:23.504653+00:00"
     }
   },
-  "last_board_total": 24
+  "last_board_total": 25
 }

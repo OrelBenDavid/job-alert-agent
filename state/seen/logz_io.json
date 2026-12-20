@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-20T11:55:31.748705+00:00",
+  "last_success": "2026-12-20T17:08:26.590962+00:00",
   "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
@@ -7,9 +7,9 @@
       "title": "AI Marketing Operations Lead",
       "first_seen": "2026-12-15T11:56:51.059393+00:00"
     },
-    "2e02efbc-b0c5-49f3-8a76-9fa56ffe7242": {
-      "title": "Head Of Business Operations",
-      "first_seen": "2026-10-15T11:17:05.836033+00:00"
+    "d1ec55b4-a338-4c02-b878-830960ca9d41": {
+      "title": "Junior Account Manager",
+      "first_seen": "2026-12-20T17:08:26.590962+00:00"
     }
   },
   "last_board_total": 6

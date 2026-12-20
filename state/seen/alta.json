@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-20T11:55:31.685186+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-20T17:08:26.519250+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "4919386101": {
       "title": "Account Executive",
       "first_seen": "2026-10-06T15:50:15.882200+00:00"
+    },
+    "4921110101": {
+      "title": "AI Engineer",
+      "first_seen": "2026-12-20T17:08:26.519250+00:00"
     },
     "5055293101": {
       "title": "Demand Gen Lead",
@@ -28,5 +32,5 @@
       "first_seen": "2026-08-18T19:28:22.740340+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 9
 }

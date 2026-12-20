@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-20T11:55:31.687452+00:00",
+  "last_success": "2026-12-20T17:08:26.525717+00:00",
   "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
@@ -24,7 +24,7 @@
       "first_seen": "2026-10-29T18:22:31.172681+00:00"
     },
     "E0.678": {
-      "title": "Head of IT",
+      "title": "IT Lead",
       "first_seen": "2026-12-03T19:27:15.933308+00:00"
     },
     "50.373": {

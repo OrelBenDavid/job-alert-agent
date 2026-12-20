@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T11:55:31.817283+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-20T17:08:26.649580+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "D3.C6B": {
@@ -10,6 +10,10 @@
     "0F.578": {
       "title": "Mechanical Engineer",
       "first_seen": "2026-12-17T12:47:34.826120+00:00"
+    },
+    "8E.47F": {
+      "title": "R&D Integration Engineer",
+      "first_seen": "2026-12-20T17:08:26.649580+00:00"
     },
     "27.470": {
       "title": "System Engineer",
@@ -24,5 +28,5 @@
       "first_seen": "2026-12-20T11:55:31.817283+00:00"
     }
   },
-  "last_board_total": 24
+  "last_board_total": 25
 }

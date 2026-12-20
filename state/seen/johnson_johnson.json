@@ -1,8 +1,20 @@
 {
-  "last_success": "2026-12-15T11:56:51.040832+00:00",
+  "last_success": "2026-12-20T17:08:26.585510+00:00",
   "last_count": 20,
-  "consecutive_failures": 16,
+  "consecutive_failures": 0,
   "jobs": {
+    "R-116788": {
+      "title": "Immunology Team Manager",
+      "first_seen": "2026-12-20T17:08:26.585510+00:00"
+    },
+    "R-115476": {
+      "title": "Supply Chain & Operations Project Manager- Temp position",
+      "first_seen": "2026-12-20T17:08:26.585510+00:00"
+    },
+    "R-093278": {
+      "title": "Quality Engineer",
+      "first_seen": "2026-10-22T11:36:42.425048+00:00"
+    },
     "R-115187": {
       "title": "Medical Science Liaison",
       "first_seen": "2026-12-13T05:54:12.038357+00:00"
@@ -17,10 +29,6 @@
     },
     "R-111941": {
       "title": "NPD Quality Engineer",
-      "first_seen": "2026-11-25T08:08:23.235475+00:00"
-    },
-    "R-111642": {
-      "title": "Customer Service Representative- Temp position",
       "first_seen": "2026-11-25T08:08:23.235475+00:00"
     },
     "R-112573": {
@@ -59,10 +67,6 @@
       "title": "Hardware Analog Engineer",
       "first_seen": "2026-10-22T11:36:42.425048+00:00"
     },
-    "R-093278": {
-      "title": "Quality Engineer",
-      "first_seen": "2026-10-22T11:36:42.425048+00:00"
-    },
     "R-080950": {
       "title": "Embedded Software Engineer",
       "first_seen": "2026-09-30T09:34:02.304459+00:00"
@@ -78,10 +82,6 @@
     "R-100261": {
       "title": "Clinical Support",
       "first_seen": "2026-09-23T11:20:30.197202+00:00"
-    },
-    "R-091480": {
-      "title": "Logic Designer and FPGA Tech Lead",
-      "first_seen": "2026-08-23T09:01:19.830908+00:00"
     }
   },
   "last_board_total": 21

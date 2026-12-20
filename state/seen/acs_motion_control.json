@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-20T11:55:31.682325+00:00",
+  "last_success": "2026-12-20T17:08:26.510936+00:00",
   "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
@@ -11,9 +11,9 @@
       "title": "Electronics Technician in Production",
       "first_seen": "2026-11-26T16:44:07.594441+00:00"
     },
-    "44.C62": {
-      "title": "QC Inspector",
-      "first_seen": "2026-10-28T12:37:13.725725+00:00"
+    "1E.D3D": {
+      "title": "Quality Assurance Engineer",
+      "first_seen": "2026-12-20T17:08:26.510936+00:00"
     },
     "5C.558": {
       "title": "R&D Analog and Power Hardware Engineer",

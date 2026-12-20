@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T11:55:31.831555+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-20T17:08:26.660371+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "7865639": {
@@ -23,6 +23,10 @@
       "title": "Operations Associate, Trust and Safety",
       "first_seen": "2026-12-14T13:43:31.464677+00:00"
     },
+    "8495124": {
+      "title": "Restaurant Development Manager - North",
+      "first_seen": "2026-12-20T17:08:26.660371+00:00"
+    },
     "7218515": {
       "title": "Store Manager",
       "first_seen": "2026-08-18T19:28:38.367077+00:00"
@@ -40,5 +44,5 @@
       "first_seen": "2026-10-26T20:24:20.719839+00:00"
     }
   },
-  "last_board_total": 183
+  "last_board_total": 184
 }

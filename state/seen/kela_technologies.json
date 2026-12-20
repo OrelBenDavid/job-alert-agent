@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T11:55:31.731647+00:00",
-  "last_count": 32,
+  "last_success": "2026-12-20T17:08:26.586395+00:00",
+  "last_count": 33,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -22,6 +22,10 @@
     "EE.57A": {
       "title": "Control Algorithms Engineer",
       "first_seen": "2026-12-20T11:55:31.731647+00:00"
+    },
+    "B5.F61": {
+      "title": "Country Manager",
+      "first_seen": "2026-12-20T17:08:26.586395+00:00"
     },
     "2D.37A": {
       "title": "Data / ML Platform Engineer",
@@ -132,5 +136,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 62
+  "last_board_total": 63
 }
