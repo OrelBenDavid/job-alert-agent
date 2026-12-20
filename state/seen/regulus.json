@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T04:40:29.562540+00:00",
-  "last_count": 19,
+  "last_success": "2026-12-20T11:55:31.782150+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "3B.473": {
@@ -26,6 +26,14 @@
     "0A.573": {
       "title": "FPGA Design Engineer",
       "first_seen": "2026-11-24T23:49:58.157296+00:00"
+    },
+    "E1.773": {
+      "title": "Hardware Manager",
+      "first_seen": "2026-12-20T11:55:31.782150+00:00"
+    },
+    "F0.77C": {
+      "title": "IT Manager",
+      "first_seen": "2026-12-20T11:55:31.782150+00:00"
     },
     "85.472": {
       "title": "Marketing Communications Manager",
@@ -80,5 +88,5 @@
       "first_seen": "2026-11-04T14:18:43.123162+00:00"
     }
   },
-  "last_board_total": 19
+  "last_board_total": 21
 }

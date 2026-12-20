@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-12-20T04:40:29.539816+00:00",
+  "last_success": "2026-12-20T11:55:31.754117+00:00",
   "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "8916613002": {
-      "title": "Bookkeeper",
+      "title": "Bookkeeper – Global Finance Team",
       "first_seen": "2026-10-26T20:24:20.633299+00:00"
     },
     "8915138002": {

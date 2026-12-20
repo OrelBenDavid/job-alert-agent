@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-20T04:40:29.489357+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-20T11:55:31.689790+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
+    "8207992003": {
+      "title": "Principal Product Manager",
+      "first_seen": "2026-12-20T11:55:31.689790+00:00"
+    },
     "7886132003": {
       "title": "Product Security Architect- 9-month temp position",
       "first_seen": "2026-08-18T09:42:00.300627+00:00"
@@ -20,5 +24,5 @@
       "first_seen": "2026-11-09T15:56:38.572612+00:00"
     }
   },
-  "last_board_total": 19
+  "last_board_total": 20
 }

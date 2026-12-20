@@ -1,16 +1,12 @@
 {
-  "last_success": "2026-12-20T04:40:29.519267+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-20T11:55:31.719823+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
   "jobs": {
-    "B4.47B": {
-      "title": "Global HR Manager - Maternity Leave Cover",
-      "first_seen": "2026-10-21T11:36:48.018266+00:00"
-    },
     "1E.673": {
       "title": "People & Office Operations Manager",
       "first_seen": "2026-12-16T23:56:00.142200+00:00"
     }
   },
-  "last_board_total": 3
+  "last_board_total": 2
 }

@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-20T04:40:29.522636+00:00",
-  "last_count": 23,
+  "last_success": "2026-12-20T11:55:31.722471+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
+    "bd3d7074-8de2-4c3e-bf1d-fdc6af78fa66": {
+      "title": "Procurement Buyer, Marketing & G&A",
+      "first_seen": "2026-12-20T11:55:31.722471+00:00"
+    },
     "838c6d60-72d9-4577-a7aa-44498b7e14ef": {
       "title": "Salesforce Business Analyst (maternity leave)",
       "first_seen": "2026-12-09T20:32:20.333796+00:00"
@@ -96,5 +100,5 @@
       "first_seen": "2026-09-08T11:05:09.147673+00:00"
     }
   },
-  "last_board_total": 103
+  "last_board_total": 104
 }

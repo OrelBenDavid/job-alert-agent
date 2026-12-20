@@ -1,7 +1,7 @@
 {
-  "last_success": "2026-12-19T16:53:08.344408+00:00",
-  "last_count": 6,
-  "consecutive_failures": 2,
+  "last_success": "2026-12-20T11:55:31.706504+00:00",
+  "last_count": 5,
+  "consecutive_failures": 0,
   "jobs": {
     "JR101148": {
       "title": "Workplace Specialist (Part-Time)",
@@ -22,11 +22,7 @@
     "JR101086": {
       "title": "Senior Software Engineer",
       "first_seen": "2026-09-27T11:52:38.157905+00:00"
-    },
-    "JR101042": {
-      "title": "Senior Mobile Engineer (Android / iOS, On-Device & SDK)",
-      "first_seen": "2026-08-18T22:29:25.507356+00:00"
     }
   },
-  "last_board_total": 32
+  "last_board_total": 29
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T04:40:29.503612+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-20T11:55:31.703889+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
     "AF.66B": {
@@ -67,10 +67,6 @@
       "title": "Senior Full Stack Engineer - AI Team",
       "first_seen": "2026-12-17T12:47:34.668437+00:00"
     },
-    "6A.37A": {
-      "title": "Senior Full Stack Engineer - Identity (Oasis Security)",
-      "first_seen": "2026-10-11T19:27:32.652006+00:00"
-    },
     "75.47D": {
       "title": "Senior Full Stack Engineer - Infrastructure",
       "first_seen": "2026-10-22T11:36:42.362986+00:00"
@@ -104,5 +100,5 @@
       "first_seen": "2026-08-20T06:56:44.562111+00:00"
     }
   },
-  "last_board_total": 235
+  "last_board_total": 234
 }

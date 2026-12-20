@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T04:40:29.540851+00:00",
-  "last_count": 139,
+  "last_success": "2026-12-20T11:55:31.755238+00:00",
+  "last_count": 137,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -162,10 +162,6 @@
     "f8acdfa6-bd0d-4a64-a3e1-709d62e4c554": {
       "title": "Director of Release Management",
       "first_seen": "2026-11-18T20:20:40.909411+00:00"
-    },
-    "04c8ffeb-012c-4461-88a1-58acc073958b": {
-      "title": "EHS specialist - Safety Officer",
-      "first_seen": "2026-12-07T13:01:52.899120+00:00"
     },
     "8ff038b2-d755-4a6c-8c52-0da314ad932e": {
       "title": "Electrical Validation Engineer",
@@ -463,10 +459,6 @@
       "title": "Senior Network System Architect",
       "first_seen": "2026-11-10T19:36:40.201189+00:00"
     },
-    "16bfb65e-79eb-4a25-b803-0a24f40489b8": {
-      "title": "Senior Python Developer for Map Management",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
     "b5f72105-89cb-49a4-ac8a-2422a6142db1": {
       "title": "Senior Signal Processing Algorithm Developer",
       "first_seen": "2026-11-26T16:44:07.724783+00:00"
@@ -560,5 +552,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 155
+  "last_board_total": 154
 }

@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-20T04:40:29.561319+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-20T11:55:31.780861+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
-    "0B.475": {
-      "title": "PLC programmer",
-      "first_seen": "2026-11-03T16:57:45.075500+00:00"
-    },
     "9D.740": {
       "title": "Senior Backend Developer",
       "first_seen": "2026-10-12T10:35:45.207131+00:00"
@@ -15,14 +11,10 @@
       "title": "Senior Backend Developer",
       "first_seen": "2026-10-08T18:46:43.528735+00:00"
     },
-    "94.479": {
-      "title": "Senior Linux user space application developer (Freelancer)",
-      "first_seen": "2026-10-21T11:36:48.102141+00:00"
-    },
     "98.E61": {
       "title": "Senior Manufacturing & NPI Engineer (Prototype to Low-Volume)",
       "first_seen": "2026-08-20T06:56:56.899705+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 8
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T04:40:29.577767+00:00",
-  "last_count": 35,
+  "last_success": "2026-12-20T11:55:31.804527+00:00",
+  "last_count": 36,
   "consecutive_failures": 0,
   "jobs": {
     "C4.471": {
@@ -115,6 +115,10 @@
       "title": "Team8 Stealth Cyber Startup-Operations & Employee Experience Manager",
       "first_seen": "2026-11-29T17:37:54.103134+00:00"
     },
+    "F0.676": {
+      "title": "Team8 – Partnerships & Ecosystem Manager",
+      "first_seen": "2026-12-20T11:55:31.804527+00:00"
+    },
     "2C.F66": {
       "title": "Team8- Bookkeeper",
       "first_seen": "2026-08-13T11:24:41.070265+00:00"
@@ -144,5 +148,5 @@
       "first_seen": "2026-12-17T12:47:34.809395+00:00"
     }
   },
-  "last_board_total": 46
+  "last_board_total": 47
 }

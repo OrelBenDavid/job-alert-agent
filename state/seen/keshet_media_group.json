@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-20T04:40:29.530146+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-20T11:55:31.738256+00:00",
+  "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
+    "D1.77D": {
+      "title": "QA Engineer - Quality Ownership",
+      "first_seen": "2026-12-20T11:55:31.738256+00:00"
+    },
     "A1.478": {
       "title": "Senior Java Developer",
       "first_seen": "2026-10-25T11:10:18.605421+00:00"
@@ -55,6 +59,10 @@
       "title": "עורכ.ת משנה למדור סלבס",
       "first_seen": "2026-12-09T20:32:20.351102+00:00"
     },
+    "F1.77B": {
+      "title": "עורכ.ת תוכן טלגרם",
+      "first_seen": "2026-12-20T11:55:31.738256+00:00"
+    },
     "47.755": {
       "title": "עורכ.ת תוכן ל-V1",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
@@ -64,5 +72,5 @@
       "first_seen": "2026-12-08T18:02:22.015839+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 19
 }

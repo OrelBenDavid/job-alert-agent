@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T04:40:29.588542+00:00",
-  "last_count": 30,
+  "last_success": "2026-12-20T11:55:31.831209+00:00",
+  "last_count": 29,
   "consecutive_failures": 0,
   "jobs": {
     "4621534006": {
@@ -14,10 +14,6 @@
     "4615162006": {
       "title": "Backend Engineer",
       "first_seen": "2026-08-23T09:01:23.865955+00:00"
-    },
-    "4621708006": {
-      "title": "Brand Designer Lead",
-      "first_seen": "2026-11-19T20:25:30.357328+00:00"
     },
     "4650468006": {
       "title": "CTO Operations Engineer",
@@ -124,5 +120,5 @@
       "first_seen": "2026-12-16T16:59:41.220802+00:00"
     }
   },
-  "last_board_total": 84
+  "last_board_total": 83
 }

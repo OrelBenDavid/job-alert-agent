@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-20T04:40:29.571424+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-20T11:55:31.791158+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
+    "02.77B": {
+      "title": "AI Engineer",
+      "first_seen": "2026-12-20T11:55:31.791158+00:00"
+    },
     "73.27E": {
       "title": "AI Engineer Tech Lead - Innovation unit",
       "first_seen": "2026-09-03T11:04:08.100405+00:00"
@@ -20,5 +24,5 @@
       "first_seen": "2026-10-05T14:24:12.543071+00:00"
     }
   },
-  "last_board_total": 31
+  "last_board_total": 32
 }

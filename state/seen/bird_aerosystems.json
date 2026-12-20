@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T04:40:29.491343+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-20T11:55:31.692228+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "51.05B": {
@@ -14,10 +14,6 @@
     "B6.861": {
       "title": "EO System Engineer",
       "first_seen": "2026-08-19T09:41:24.926419+00:00"
-    },
-    "A0.47D": {
-      "title": "Junior System Engineer",
-      "first_seen": "2026-10-19T12:52:14.704795+00:00"
     },
     "C0.F51": {
       "title": "Project Manager for Products",
@@ -56,5 +52,5 @@
       "first_seen": "2026-08-19T09:41:24.926419+00:00"
     }
   },
-  "last_board_total": 13
+  "last_board_total": 12
 }
