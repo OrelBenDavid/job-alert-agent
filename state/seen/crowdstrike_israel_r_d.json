@@ -1,7 +1,7 @@
 {
   "last_success": "2026-12-19T21:07:34.742085+00:00",
   "last_count": 7,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "jobs": {
     "R31318": {
       "title": "Senior Engineer - Data",
