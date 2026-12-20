@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-20T17:08:26.621784+00:00",
-  "last_count": 21,
+  "last_success": "2026-12-20T21:24:35.379636+00:00",
+  "last_count": 20,
   "consecutive_failures": 0,
   "jobs": {
     "8961954002": {
@@ -10,10 +10,6 @@
     "8961781002": {
       "title": "Commercial Channel Partnership Manager",
       "first_seen": "2026-11-25T19:06:15.987368+00:00"
-    },
-    "8966741002": {
-      "title": "Data Engineer",
-      "first_seen": "2026-12-06T20:18:27.579544+00:00"
     },
     "8944496002": {
       "title": "Data Scientist",
@@ -88,5 +84,5 @@
       "first_seen": "2026-11-08T17:52:13.268735+00:00"
     }
   },
-  "last_board_total": 52
+  "last_board_total": 51
 }
