@@ -1,16 +1,12 @@
 {
-  "last_success": "2026-12-21T14:52:11.837436+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-21T22:28:39.839995+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
   "jobs": {
-    "8B.56F": {
-      "title": "Senior Product Manager",
-      "first_seen": "2026-09-02T16:27:20.382630+00:00"
-    },
     "24.56B": {
       "title": "Senior Software Engineer",
       "first_seen": "2026-08-20T06:56:44.530449+00:00"
     }
   },
-  "last_board_total": 5
+  "last_board_total": 4
 }

@@ -1,7 +1,7 @@
 {
   "last_success": "2026-12-21T05:09:24.203049+00:00",
   "last_count": 3,
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "jobs": {
     "DE.E6E": {
       "title": "Senior Software Engineer",

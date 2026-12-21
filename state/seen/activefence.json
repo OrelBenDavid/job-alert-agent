@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-21T14:52:11.839406+00:00",
-  "last_count": 18,
+  "last_success": "2026-12-21T22:28:39.841516+00:00",
+  "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
     "28.577": {
@@ -63,10 +63,6 @@
       "title": "Senior Data Product Manager, AI",
       "first_seen": "2026-12-21T14:52:11.839406+00:00"
     },
-    "29.476": {
-      "title": "Senior Full-Stack Engineer",
-      "first_seen": "2026-10-29T09:45:42.057215+00:00"
-    },
     "FF.478": {
       "title": "Senior GenAI Analyst",
       "first_seen": "2026-11-10T19:36:40.077977+00:00"
@@ -76,5 +72,5 @@
       "first_seen": "2026-10-19T20:31:00.982571+00:00"
     }
   },
-  "last_board_total": 38
+  "last_board_total": 37
 }

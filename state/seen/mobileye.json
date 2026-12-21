@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-21T14:52:11.922291+00:00",
-  "last_count": 116,
+  "last_success": "2026-12-21T22:28:39.894420+00:00",
+  "last_count": 112,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -134,10 +134,6 @@
     "e91cf083-32b9-4cfa-8573-2dcbf698cb55": {
       "title": "Deep Learning R&D Team Lead - Lidar/Radar Team",
       "first_seen": "2026-12-03T19:27:16.077695+00:00"
-    },
-    "e8c3725e-4403-4982-a458-587c6fa25b8f": {
-      "title": "Deep Learning Researcher",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
     "7e5223a3-ffe2-4d05-8ae7-07b26e48c049": {
       "title": "Director of Release Management",
@@ -323,17 +319,9 @@
       "title": "Senior Backend Engineer",
       "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
-    "3e606a90-02b2-4449-959d-e9a12ce7cd53": {
-      "title": "Senior Backend Python Developer",
-      "first_seen": "2026-12-14T13:43:31.323130+00:00"
-    },
     "ee246ef1-c9ae-4a05-ad95-ad37a744db48": {
       "title": "Senior C Software Engineer",
       "first_seen": "2026-09-14T12:31:04.081629+00:00"
-    },
-    "d1b15808-b89c-4b61-b329-438963133015": {
-      "title": "Senior Data & ML Engineer",
-      "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "0d17f0b5-29db-4e7e-8688-08f69d91ad0f": {
       "title": "Senior Data & ML Engineer - 3D Perception Team",
@@ -350,10 +338,6 @@
     "ae850c97-bb95-431d-ad86-591855ac5f63": {
       "title": "Senior Deep Learning Algorithm Engineer – Sensing Group",
       "first_seen": "2026-12-02T15:00:58.798496+00:00"
-    },
-    "aed812a3-0f66-4ec1-baf9-a0bbb4e9c8d2": {
-      "title": "Senior Deep Learning Researcher",
-      "first_seen": "2026-10-11T12:36:12.433855+00:00"
     },
     "4d129447-0cad-4b11-9825-e86b8fe09e47": {
       "title": "Senior Hardware Engineer – High-Speed",
@@ -468,5 +452,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 133
+  "last_board_total": 129
 }
