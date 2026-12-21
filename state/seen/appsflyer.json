@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-20T21:24:35.300203+00:00",
+  "last_success": "2026-12-21T05:09:24.160400+00:00",
   "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
@@ -67,13 +67,13 @@
       "title": "Senior PR&D Program Manager",
       "first_seen": "2026-09-30T09:34:02.251844+00:00"
     },
-    "8985231002": {
-      "title": "Senior Product Manager",
-      "first_seen": "2026-12-15T11:56:50.291133+00:00"
-    },
     "8938973002": {
       "title": "Senior Product Manager",
       "first_seen": "2026-11-12T19:47:36.812045+00:00"
+    },
+    "8985231002": {
+      "title": "Senior Product Manager",
+      "first_seen": "2026-12-15T11:56:50.291133+00:00"
     },
     "8852064002": {
       "title": "Senior Software Engineer",
@@ -88,5 +88,5 @@
       "first_seen": "2026-10-05T21:57:14.670358+00:00"
     }
   },
-  "last_board_total": 50
+  "last_board_total": 46
 }
