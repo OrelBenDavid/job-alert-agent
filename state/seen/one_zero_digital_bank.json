@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-21T05:09:24.219783+00:00",
-  "last_count": 16,
+  "last_success": "2026-12-21T14:52:11.939292+00:00",
+  "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
     "B4.277": {
       "title": "Application Security Engineer",
       "first_seen": "2026-11-02T21:39:34.156593+00:00"
+    },
+    "62.77F": {
+      "title": "Backend Developer – Credit Decision Systems",
+      "first_seen": "2026-12-21T14:52:11.939292+00:00"
     },
     "69.677": {
       "title": "CISO",
@@ -68,5 +72,5 @@
       "first_seen": "2026-11-09T15:56:39.536111+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 18
 }

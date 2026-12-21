@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-21T05:09:24.194587+00:00",
+  "last_success": "2026-12-21T14:52:11.894276+00:00",
   "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
@@ -91,14 +91,14 @@
       "title": "AI Platform Product Manager",
       "first_seen": "2026-08-13T12:03:53.803704+00:00"
     },
-    "3ad5440b-6e7a-4a06-a4ec-3555a90716d1": {
-      "title": "Senior Backend Engineer",
-      "first_seen": "2026-10-12T10:35:45.152916+00:00"
-    },
     "8e6d5b58-8017-46b6-8115-c9123f766a1f": {
       "title": "Staff Engineer - Data Platform",
       "first_seen": "2026-09-08T11:05:09.147673+00:00"
+    },
+    "3ad5440b-6e7a-4a06-a4ec-3555a90716d1": {
+      "title": "Senior Backend Engineer",
+      "first_seen": "2026-10-12T10:35:45.152916+00:00"
     }
   },
-  "last_board_total": 104
+  "last_board_total": 103
 }

@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-21T05:09:24.242194+00:00",
+  "last_success": "2026-12-21T14:52:11.972439+00:00",
   "last_count": 32,
   "consecutive_failures": 0,
   "jobs": {
     "22.A6A": {
       "title": "Analog Chip Designer",
       "first_seen": "2026-11-22T11:00:37.060908+00:00"
+    },
+    "F1.770": {
+      "title": "Analog Chip Designer - Student Position",
+      "first_seen": "2026-12-21T14:52:11.972439+00:00"
     },
     "A7.37B": {
       "title": "ATE Engineer",
@@ -75,10 +79,6 @@
       "title": "Programmer SMT & AOI",
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     },
-    "18.572": {
-      "title": "Revenue Assistant Controller",
-      "first_seen": "2026-11-19T20:25:30.332160+00:00"
-    },
     "D8.578": {
       "title": "Senior Backend Engineer",
       "first_seen": "2026-11-22T19:25:28.100238+00:00"
@@ -132,5 +132,5 @@
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     }
   },
-  "last_board_total": 94
+  "last_board_total": 96
 }

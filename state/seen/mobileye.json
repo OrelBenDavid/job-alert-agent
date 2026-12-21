@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-12-21T05:09:24.211535+00:00",
-  "last_count": 123,
+  "last_success": "2026-12-21T14:52:11.922291+00:00",
+  "last_count": 116,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
       "title": "3D Deep Learning Algorithm Developer",
       "first_seen": "2026-11-22T19:25:28.038491+00:00"
-    },
-    "3598731b-e2b3-4bd2-8bce-7a17aecf7421": {
-      "title": "Administrative Assistant for AVV",
-      "first_seen": "2026-12-08T18:02:22.036040+00:00"
     },
     "0786ba33-80e3-4c34-a25f-44b4c5d49723": {
       "title": "AI Algorithm Engineer - Vision Localization Group",
@@ -91,10 +87,6 @@
       "title": "Data Engineering Developer",
       "first_seen": "2026-12-11T05:43:31.182202+00:00"
     },
-    "9ef5fd2f-54b4-4ddd-b7ac-2139d91abd88": {
-      "title": "Data Engineering Team Leader",
-      "first_seen": "2026-12-16T16:59:41.161371+00:00"
-    },
     "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
       "title": "Data Operations Engineer",
       "first_seen": "2026-12-03T19:27:16.077695+00:00"
@@ -167,14 +159,6 @@
       "title": "Execution Manager for 3D Perception",
       "first_seen": "2026-12-17T12:47:34.734574+00:00"
     },
-    "461ba53a-1ea9-4dac-a213-0a34c3b77d6e": {
-      "title": "Execution Program Manager",
-      "first_seen": "2026-11-17T15:51:27.233615+00:00"
-    },
-    "8d09a950-7497-409c-a7d2-4a72458435de": {
-      "title": "Execution Program Manager",
-      "first_seen": "2026-10-20T14:14:49.862148+00:00"
-    },
     "b6db859a-bb49-4e66-ac3d-d111eeb03bd1": {
       "title": "Execution Program Manager",
       "first_seen": "2026-11-08T17:52:13.236717+00:00"
@@ -246,10 +230,6 @@
     "15ecbd22-fd82-431c-93ff-2ece2caf808e": {
       "title": "Experienced Verification Engineer",
       "first_seen": "2026-08-23T09:01:22.333835+00:00"
-    },
-    "58a5fc1c-dc5c-4ac3-958e-f814eb8a5271": {
-      "title": "Hardware Lab Technician",
-      "first_seen": "2026-11-12T10:52:16.271512+00:00"
     },
     "290558a5-2d4b-459d-9739-28cd904b7d6c": {
       "title": "Hardware Team Lead",
@@ -338,10 +318,6 @@
     "14e467d6-6412-479d-a827-fb9184522869": {
       "title": "Senior Algorithm Engineer - Objects Perception",
       "first_seen": "2026-08-13T09:40:45.264644+00:00"
-    },
-    "d05cdebd-2ff7-4029-8e61-616de8135b91": {
-      "title": "Senior Algorithm Engineer – ML Inference and Data Systems",
-      "first_seen": "2026-12-14T13:43:31.323130+00:00"
     },
     "a2369d4c-e0ef-41e7-bf8a-db12cc46c79e": {
       "title": "Senior Backend Engineer",
@@ -435,6 +411,10 @@
       "title": "Senior Verification Engineer",
       "first_seen": "2026-08-23T09:01:22.333835+00:00"
     },
+    "5340f213-feba-4edf-ae92-46d53b86867e": {
+      "title": "Signal Integrity Engineer",
+      "first_seen": "2026-12-21T14:52:11.922291+00:00"
+    },
     "2a817378-710e-43df-929b-a53ce94f1daa": {
       "title": "Software Developer",
       "first_seen": "2026-12-09T20:32:20.374765+00:00"
@@ -457,14 +437,6 @@
     },
     "fdee723f-1dac-49df-a209-6765d40d3beb": {
       "title": "Software Group Manager - OS Integration & Automation",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "a1fbc8e5-2ec7-4a30-b699-dc940e22e259": {
-      "title": "System Integration Engineer - Temporary Position",
-      "first_seen": "2026-11-19T11:25:49.487584+00:00"
-    },
-    "1beaa9a2-6edd-468a-a719-d2f320c7ee70": {
-      "title": "Technical PM",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
     "476f6623-79ac-4aa5-9e63-a49375e16df6": {
@@ -496,5 +468,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 139
+  "last_board_total": 133
 }

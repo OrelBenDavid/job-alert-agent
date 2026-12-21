@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-21T05:09:24.206445+00:00",
+  "last_success": "2026-12-21T14:52:11.915307+00:00",
   "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
@@ -16,7 +16,7 @@
       "first_seen": "2026-11-08T17:52:13.229751+00:00"
     },
     "B3.57B": {
-      "title": "Finance manager",
+      "title": "Finance Manager",
       "first_seen": "2026-11-12T10:52:16.264307+00:00"
     },
     "D2.472": {

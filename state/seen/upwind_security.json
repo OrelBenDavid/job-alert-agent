@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-21T05:09:24.250547+00:00",
-  "last_count": 23,
+  "last_success": "2026-12-21T14:52:11.996179+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "D8.674": {
@@ -26,10 +26,6 @@
     "14.078": {
       "title": "Cloud Security Researcher",
       "first_seen": "2026-08-20T06:56:59.899617+00:00"
-    },
-    "99.67D": {
-      "title": "Corporate Security Engineer",
-      "first_seen": "2026-12-20T11:55:31.808875+00:00"
     },
     "CA.266": {
       "title": "Customer Success Manager",
@@ -58,10 +54,6 @@
     "6D.176": {
       "title": "Product Marketing Manager",
       "first_seen": "2026-08-30T11:45:37.362583+00:00"
-    },
-    "5C.D67": {
-      "title": "Research Software Engineer",
-      "first_seen": "2026-10-13T22:34:33.238386+00:00"
     },
     "CB.472": {
       "title": "Senior Backend Software Engineer",
@@ -96,5 +88,5 @@
       "first_seen": "2026-12-08T04:11:45.505846+00:00"
     }
   },
-  "last_board_total": 90
+  "last_board_total": 87
 }

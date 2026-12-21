@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-21T05:09:24.170025+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-21T14:52:11.861443+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "D7.37B": {
@@ -10,10 +10,6 @@
     "D4.570": {
       "title": "Director of IT & Business Systems",
       "first_seen": "2026-11-17T15:51:27.161461+00:00"
-    },
-    "2D.471": {
-      "title": "Director of Testing",
-      "first_seen": "2026-11-05T17:16:52.290642+00:00"
     },
     "F8.57B": {
       "title": "Embedded Software Engineer",
@@ -32,5 +28,5 @@
       "first_seen": "2026-10-21T11:36:47.974677+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 8
 }

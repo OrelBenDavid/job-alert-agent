@@ -1,12 +1,7 @@
 {
-  "last_success": "2026-12-21T05:09:24.183423+00:00",
-  "last_count": 1,
+  "last_success": "2026-12-21T14:52:11.879548+00:00",
+  "last_count": 0,
   "consecutive_failures": 0,
-  "jobs": {
-    "4741941101": {
-      "title": "Mechanical Design Engineer Leader",
-      "first_seen": "2026-08-18T19:28:22.774266+00:00"
-    }
-  },
-  "last_board_total": 3
+  "jobs": {},
+  "last_board_total": 2
 }

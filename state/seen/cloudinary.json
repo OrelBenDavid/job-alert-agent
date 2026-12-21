@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-12-21T05:09:24.173818+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-21T14:52:11.866119+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "b82a7907-b582-4f22-9ba0-9a2506a26e15": {
       "title": "Account Manager - (Digital Accounts EMEA)",
       "first_seen": "2026-11-26T16:44:07.650305+00:00"
-    },
-    "a24bff9c-0b9e-4084-9be9-fc9de916b9b3": {
-      "title": "Customer Success Manager, Enterprise Accounts",
-      "first_seen": "2026-11-24T23:49:58.098895+00:00"
     },
     "4452a5b7-5eb5-4bad-b73c-84d1da420f43": {
       "title": "Deal Desk Lead",
@@ -32,5 +28,5 @@
       "first_seen": "2026-11-25T19:06:15.870695+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 16
 }

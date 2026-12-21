@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-21T05:09:24.203942+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-21T14:52:11.908362+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "b0647f81-fd2f-4678-b4eb-ede6adfc2c83": {
@@ -15,10 +15,14 @@
       "title": "Platform Engineering Team Lead",
       "first_seen": "2026-11-22T19:25:28.029035+00:00"
     },
+    "4fee3813-cfe2-4eda-8c09-84ac47998198": {
+      "title": "SecOps Engineer",
+      "first_seen": "2026-12-21T14:52:11.908362+00:00"
+    },
     "80ca3378-de0c-4007-badf-5f040a713300": {
       "title": "Senior Cloud Engineer",
       "first_seen": "2026-08-18T19:28:26.407768+00:00"
     }
   },
-  "last_board_total": 52
+  "last_board_total": 53
 }
