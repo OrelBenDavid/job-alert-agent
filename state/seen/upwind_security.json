@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-21T22:28:39.934120+00:00",
-  "last_count": 21,
+  "last_success": "2026-12-22T06:26:23.045950+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
     "D8.674": {
@@ -38,6 +38,10 @@
     "CA.042": {
       "title": "Frontend Software Engineer",
       "first_seen": "2026-08-20T06:56:59.899617+00:00"
+    },
+    "1F.574": {
+      "title": "Junior Software Engineer, Platforms",
+      "first_seen": "2026-12-22T06:26:23.045950+00:00"
     },
     "E3.571": {
       "title": "Mid Enterprise- Account Executive- Israeli Market",
@@ -88,5 +92,5 @@
       "first_seen": "2026-12-08T04:11:45.505846+00:00"
     }
   },
-  "last_board_total": 87
+  "last_board_total": 88
 }
