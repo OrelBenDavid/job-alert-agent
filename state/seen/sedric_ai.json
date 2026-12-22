@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-22T06:26:23.036548+00:00",
+  "last_success": "2026-12-22T16:36:49.021439+00:00",
   "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
@@ -7,13 +7,13 @@
       "title": "AI Engineering Tech Lead – Hands-on",
       "first_seen": "2026-08-25T18:50:07.844799+00:00"
     },
-    "15.579": {
-      "title": "Product Manager",
-      "first_seen": "2026-11-16T19:29:33.206682+00:00"
-    },
     "EC.077": {
       "title": "Senior Backend Software Engineer",
       "first_seen": "2026-11-17T15:51:27.291158+00:00"
+    },
+    "15.579": {
+      "title": "Senior Product Manager",
+      "first_seen": "2026-11-16T19:29:33.206682+00:00"
     }
   },
   "last_board_total": 4

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:23.008942+00:00",
-  "last_count": 33,
+  "last_success": "2026-12-22T16:36:48.450038+00:00",
+  "last_count": 30,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -71,14 +71,6 @@
       "title": "Resident",
       "first_seen": "2026-09-22T16:46:15.944615+00:00"
     },
-    "B6.07B": {
-      "title": "Robotics Software Engineer",
-      "first_seen": "2026-12-11T05:43:31.163545+00:00"
-    },
-    "4A.270": {
-      "title": "Sales",
-      "first_seen": "2026-11-18T20:20:40.896656+00:00"
-    },
     "8D.967": {
       "title": "SCM Project Lead",
       "first_seen": "2026-12-03T19:27:16.051136+00:00"
@@ -98,10 +90,6 @@
     "34.F64": {
       "title": "Senior Legal Counsel – Compliance and Regulation",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
-    },
-    "EE.577": {
-      "title": "Senior RF Hardware Engineer",
-      "first_seen": "2026-11-28T23:33:33.092135+00:00"
     },
     "7E.476": {
       "title": "Senior Security Engineer",
@@ -136,5 +124,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 63
+  "last_board_total": 60
 }

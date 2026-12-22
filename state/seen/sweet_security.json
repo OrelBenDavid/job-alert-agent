@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:23.041733+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-22T16:36:49.090767+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "5077665101": {
@@ -14,11 +14,7 @@
     "5085378101": {
       "title": "Security Researcher",
       "first_seen": "2026-12-21T14:52:11.979327+00:00"
-    },
-    "5044458101": {
-      "title": "Technical Customer Success Manager",
-      "first_seen": "2026-11-24T02:06:10.007640+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 8
 }

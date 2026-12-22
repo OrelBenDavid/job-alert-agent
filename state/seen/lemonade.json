@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:23.010823+00:00",
-  "last_count": 31,
+  "last_success": "2026-12-22T16:36:48.453594+00:00",
+  "last_count": 33,
   "consecutive_failures": 0,
   "jobs": {
     "9a6153da-639d-413e-b9bf-68ebf5f8c269": {
@@ -26,6 +26,10 @@
     "3d49f3b5-0c5a-43e1-bd8f-51c2094d4cac": {
       "title": "Product Marketing Leader",
       "first_seen": "2026-08-18T22:29:25.511367+00:00"
+    },
+    "8f753973-7472-47b5-bd90-92810f5d7a52": {
+      "title": "CLX Car Advocate, Appraiser",
+      "first_seen": "2026-12-22T16:36:48.453594+00:00"
     },
     "8fbb803d-fd4d-4472-b8e4-a4af6e0cd037": {
       "title": "Data Warehouse Tech Lead",
@@ -126,7 +130,11 @@
     "07b42610-02a9-4a7d-aaa1-bda10639dc12": {
       "title": "Senior AI Engineer",
       "first_seen": "2026-12-17T19:38:47.358372+00:00"
+    },
+    "fa108583-0063-481c-948a-acec4a035f96": {
+      "title": "Product Director, Bionics",
+      "first_seen": "2026-12-22T16:36:48.453594+00:00"
     }
   },
-  "last_board_total": 55
+  "last_board_total": 57
 }

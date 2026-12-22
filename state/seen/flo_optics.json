@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:22.999230+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-22T16:36:48.418954+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "69.57C": {
@@ -18,7 +18,11 @@
     "A3.577": {
       "title": "Software Engineer",
       "first_seen": "2026-11-12T10:52:16.233098+00:00"
+    },
+    "F5.774": {
+      "title": "מחסנאי/ת",
+      "first_seen": "2026-12-22T16:36:48.418954+00:00"
     }
   },
-  "last_board_total": 5
+  "last_board_total": 6
 }

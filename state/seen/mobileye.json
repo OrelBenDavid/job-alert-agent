@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:23.018393+00:00",
-  "last_count": 112,
+  "last_success": "2026-12-22T16:36:48.564764+00:00",
+  "last_count": 96,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -13,18 +13,6 @@
     },
     "d85072cf-3d47-4c42-a760-2c691af6093b": {
       "title": "AI Algorithm Engineer - Vision Localization Group",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "5b373ab2-fb86-4ce5-a393-5d838e28b2c4": {
-      "title": "Algo Software Engineer",
-      "first_seen": "2026-12-01T15:43:02.791047+00:00"
-    },
-    "331ce77a-8179-444a-924c-189f131afd50": {
-      "title": "Algorithm Developer for Radar/Lidar Group",
-      "first_seen": "2026-11-25T19:06:15.947456+00:00"
-    },
-    "c14fbc4f-8047-421b-968f-a3b5bd2c5146": {
-      "title": "Algorithm Developer for Radar/Lidar Group",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
     "0ea9583a-7cee-48d2-91b7-efaa08725de2": {
@@ -51,10 +39,6 @@
       "title": "Algorithm Researcher – Autonomous Driving (CTO Group)",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "a74942f9-c906-4a98-84ed-7ddb35b8acab": {
-      "title": "Algorithm Validation Software Engineer",
-      "first_seen": "2026-12-11T05:43:31.182202+00:00"
-    },
     "d7f78946-7b47-439b-92b7-a18eb2545982": {
       "title": "ASIC Design CAD Engineer",
       "first_seen": "2026-11-02T21:39:34.126367+00:00"
@@ -71,14 +55,6 @@
       "title": "C++ Embedded Software Team Leader",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
-    "9495066e-ebcc-49ed-bac5-0480be15753f": {
-      "title": "C++ Software Engineer",
-      "first_seen": "2026-11-24T23:49:58.136821+00:00"
-    },
-    "3846fe0f-fb31-4502-ab36-bcf7d404f973": {
-      "title": "Compute HW Platform Manager",
-      "first_seen": "2026-10-22T11:36:45.523068+00:00"
-    },
     "1e12a744-eebb-45a4-b4e0-22555c82e0c2": {
       "title": "Data & ML Engineer",
       "first_seen": "2026-12-16T16:59:41.161371+00:00"
@@ -90,10 +66,6 @@
     "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
       "title": "Data Operations Engineer",
       "first_seen": "2026-12-03T19:27:16.077695+00:00"
-    },
-    "e0c886ae-e178-4c78-b59c-4a20a70a1048": {
-      "title": "Data Science Product Lead - Algorithms Division",
-      "first_seen": "2026-10-22T11:36:45.523068+00:00"
     },
     "c359a528-8058-4393-818b-52e162418a58": {
       "title": "Deep Learning Algorithm Developer",
@@ -131,10 +103,6 @@
       "title": "Deep Learning Algorithm Team Lead - Object Perception",
       "first_seen": "2026-12-06T11:40:57.993690+00:00"
     },
-    "e91cf083-32b9-4cfa-8573-2dcbf698cb55": {
-      "title": "Deep Learning R&D Team Lead - Lidar/Radar Team",
-      "first_seen": "2026-12-03T19:27:16.077695+00:00"
-    },
     "7e5223a3-ffe2-4d05-8ae7-07b26e48c049": {
       "title": "Director of Release Management",
       "first_seen": "2026-11-18T20:20:40.909411+00:00"
@@ -143,10 +111,6 @@
       "title": "Director of Release Management",
       "first_seen": "2026-11-18T20:20:40.909411+00:00"
     },
-    "8ff038b2-d755-4a6c-8c52-0da314ad932e": {
-      "title": "Electrical Validation Engineer",
-      "first_seen": "2026-09-27T11:52:38.206138+00:00"
-    },
     "a41a5d95-0bfa-4e5d-a6b8-5345016439bc": {
       "title": "Embedded Real-Time Software Engineer",
       "first_seen": "2026-12-14T13:43:31.323130+00:00"
@@ -154,10 +118,6 @@
     "4fc5e86f-bbb1-49f3-8e80-26701a41f106": {
       "title": "Execution Manager for 3D Perception",
       "first_seen": "2026-12-17T12:47:34.734574+00:00"
-    },
-    "b6db859a-bb49-4e66-ac3d-d111eeb03bd1": {
-      "title": "Execution Program Manager",
-      "first_seen": "2026-11-08T17:52:13.236717+00:00"
     },
     "abe9ac0a-0991-47fb-a7c4-633ce93b1e55": {
       "title": "Experienced Bookkeeper",
@@ -231,6 +191,10 @@
       "title": "Hardware Team Lead",
       "first_seen": "2026-10-01T12:58:35.309410+00:00"
     },
+    "4d129447-0cad-4b11-9825-e86b8fe09e47": {
+      "title": "High-Speed Hardware Design - Technical Lead",
+      "first_seen": "2026-08-16T12:53:50.849516+00:00"
+    },
     "0fda07a5-aa04-431b-9eb1-a1f92f1c6884": {
       "title": "IT & Multimedia Support Specialist",
       "first_seen": "2026-11-25T08:08:23.452705+00:00"
@@ -266,6 +230,10 @@
     "72e986e2-94b4-49f6-be5f-74a48de8a71d": {
       "title": "Machine Learning Software Engineer",
       "first_seen": "2026-11-17T15:51:27.233615+00:00"
+    },
+    "6892d38a-5370-4aa4-ac42-572e9afaeb25": {
+      "title": "NOC Service Analyst (Student Position)",
+      "first_seen": "2026-12-22T16:36:48.564764+00:00"
     },
     "83eaec09-649e-4ea6-b6c8-ace482eb2f59": {
       "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
@@ -315,10 +283,6 @@
       "title": "Senior Algorithm Engineer - Objects Perception",
       "first_seen": "2026-08-13T09:40:45.264644+00:00"
     },
-    "a2369d4c-e0ef-41e7-bf8a-db12cc46c79e": {
-      "title": "Senior Backend Engineer",
-      "first_seen": "2026-12-16T16:59:41.161371+00:00"
-    },
     "ee246ef1-c9ae-4a05-ad95-ad37a744db48": {
       "title": "Senior C Software Engineer",
       "first_seen": "2026-09-14T12:31:04.081629+00:00"
@@ -339,21 +303,9 @@
       "title": "Senior Deep Learning Algorithm Engineer – Sensing Group",
       "first_seen": "2026-12-02T15:00:58.798496+00:00"
     },
-    "4d129447-0cad-4b11-9825-e86b8fe09e47": {
-      "title": "Senior Hardware Engineer – High-Speed",
-      "first_seen": "2026-08-16T12:53:50.849516+00:00"
-    },
     "6adda8cd-5563-4747-96de-305cd96ee5dd": {
       "title": "Senior IC Test Engineer",
       "first_seen": "2026-11-01T13:07:06.541381+00:00"
-    },
-    "66f2586a-b2bf-4f35-ae8e-8ee6aeda14d6": {
-      "title": "Senior Information Systems Engineer",
-      "first_seen": "2026-09-29T12:38:07.422231+00:00"
-    },
-    "77fd426c-ce10-4ac5-a2ad-7c8714d1e70e": {
-      "title": "Senior Information Systems Engineer",
-      "first_seen": "2026-12-09T20:32:20.374765+00:00"
     },
     "8bb5bf21-568d-4398-b4e6-3393fac9c34b": {
       "title": "Senior Logic Design Engineer (SoC AI Accelerators)",
@@ -375,13 +327,13 @@
       "title": "Senior Signal Processing Algorithm Developer",
       "first_seen": "2026-11-26T16:44:07.724783+00:00"
     },
+    "5479c1db-253f-4497-8367-4a10c702fd67": {
+      "title": "Senior System Architect",
+      "first_seen": "2026-12-22T16:36:48.564764+00:00"
+    },
     "ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5": {
       "title": "Senior System Architect",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "36a398ae-4046-422d-a951-dffdf02a106f": {
-      "title": "Senior Technical Program Manager",
-      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "72b82d00-3d08-499b-84ca-c90b12db479d": {
       "title": "Senior Technical Project Manager (Autonomous Driving)",
@@ -411,22 +363,6 @@
       "title": "Software Engineer - AI & Algorithm Validation",
       "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
-    "999d5e75-7d50-42f1-879b-18035226641f": {
-      "title": "Software Group Manager - OS Integration & Automation",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "a6add601-41b6-4ac0-96d7-6f733e2af85d": {
-      "title": "Software Group Manager - OS Integration & Automation",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "fdee723f-1dac-49df-a209-6765d40d3beb": {
-      "title": "Software Group Manager - OS Integration & Automation",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "476f6623-79ac-4aa5-9e63-a49375e16df6": {
-      "title": "Technical Product Manager - AI & Algorithms",
-      "first_seen": "2026-11-22T19:25:28.038491+00:00"
-    },
     "24b128d9-342e-4127-9dac-cde79f0a8652": {
       "title": "Technical Program Manager",
       "first_seen": "2026-11-19T11:25:49.487584+00:00"
@@ -452,5 +388,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 129
+  "last_board_total": 111
 }

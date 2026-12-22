@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-22T06:26:23.024243+00:00",
+  "last_success": "2026-12-22T16:36:48.582807+00:00",
   "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
@@ -27,9 +27,9 @@
       "title": "Data Engineering Team Leader",
       "first_seen": "2026-10-13T16:52:25.862063+00:00"
     },
-    "19.570": {
-      "title": "Fraud Operations Specialist",
-      "first_seen": "2026-11-25T08:08:23.467942+00:00"
+    "F5.77C": {
+      "title": "Engineering Team Lead - Securities Trading",
+      "first_seen": "2026-12-22T16:36:48.582807+00:00"
     },
     "2B.47D": {
       "title": "Marketing Automation & GTM Specialist",
@@ -56,7 +56,7 @@
       "first_seen": "2026-12-16T16:59:41.176084+00:00"
     },
     "11.77D": {
-      "title": "TechOps Team Leader",
+      "title": "TechOps Team Team Leader",
       "first_seen": "2026-12-17T19:38:47.378177+00:00"
     },
     "72.150": {

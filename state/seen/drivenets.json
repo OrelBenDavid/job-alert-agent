@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:22.995178+00:00",
-  "last_count": 51,
+  "last_success": "2026-12-22T16:36:48.406821+00:00",
+  "last_count": 48,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -35,14 +35,6 @@
       "title": "Fronted Engineer – AI Datacenter Orchestration Platform",
       "first_seen": "2026-10-06T15:50:15.935694+00:00"
     },
-    "86.161": {
-      "title": "IT Devops Engineer",
-      "first_seen": "2026-08-17T09:51:49.972862+00:00"
-    },
-    "2B.271": {
-      "title": "IT DevOps Engineer",
-      "first_seen": "2026-09-14T12:31:04.038394+00:00"
-    },
     "80.375": {
       "title": "Logistics Specialist",
       "first_seen": "2026-11-23T12:10:00.581542+00:00"
@@ -74,10 +66,6 @@
     "9F.278": {
       "title": "Principal Technologist AI Compute",
       "first_seen": "2026-09-23T04:30:24.673293+00:00"
-    },
-    "AF.470": {
-      "title": "Product Manager, AI Factories Orchestration, Agent Harness",
-      "first_seen": "2026-11-10T10:57:45.084865+00:00"
     },
     "90.57A": {
       "title": "Product Manager, Network Domain",
@@ -208,5 +196,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 64
+  "last_board_total": 61
 }

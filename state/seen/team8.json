@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-22T06:26:23.042892+00:00",
-  "last_count": 35,
+  "last_success": "2026-12-22T16:36:49.093128+00:00",
+  "last_count": 36,
   "consecutive_failures": 0,
   "jobs": {
     "C4.471": {
       "title": "Bluespine-AI Engineer",
       "first_seen": "2026-10-21T11:36:48.121920+00:00"
+    },
+    "B2.777": {
+      "title": "Bluespine-DevOps Engineer",
+      "first_seen": "2026-12-22T16:36:49.093128+00:00"
     },
     "13.B63": {
       "title": "Briya- Backend Engineer",
@@ -91,10 +95,6 @@
       "title": "Team8 Cyber Stealth Startup-Product Manager, AI Security",
       "first_seen": "2026-08-13T11:24:41.070265+00:00"
     },
-    "EA.47B": {
-      "title": "Team8 Startup–Head of Engineering",
-      "first_seen": "2026-11-08T10:06:45.354175+00:00"
-    },
     "42.77F": {
       "title": "Team8 Stealth Cyber Startup - Applied AI/ Research Engineer",
       "first_seen": "2026-12-21T14:52:11.985998+00:00"
@@ -110,6 +110,10 @@
     "94.27F": {
       "title": "Team8 Stealth Cyber Startup- Software Engineer",
       "first_seen": "2026-09-06T10:45:35.016592+00:00"
+    },
+    "3F.578": {
+      "title": "Team8 Stealth Cyber Startup-Operations & Employee Experience Manager",
+      "first_seen": "2026-12-22T16:36:49.093128+00:00"
     },
     "2C.F66": {
       "title": "Team8- Bookkeeper",
@@ -144,5 +148,5 @@
       "first_seen": "2026-12-17T12:47:34.809395+00:00"
     }
   },
-  "last_board_total": 46
+  "last_board_total": 47
 }

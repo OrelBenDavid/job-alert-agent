@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-22T06:26:22.986929+00:00",
+  "last_success": "2026-12-22T16:36:48.374071+00:00",
   "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
@@ -23,13 +23,13 @@
       "title": "Director of Global Planning",
       "first_seen": "2026-12-21T14:52:11.862719+00:00"
     },
+    "0A.672": {
+      "title": "Director of IT Operations & Finance",
+      "first_seen": "2026-12-21T14:52:11.862719+00:00"
+    },
     "6E.575": {
       "title": "HW Board Design Engineer",
       "first_seen": "2026-11-26T16:44:07.628568+00:00"
-    },
-    "0A.672": {
-      "title": "IT Operations & Finance Manager",
-      "first_seen": "2026-12-21T14:52:11.862719+00:00"
     },
     "59.668": {
       "title": "Mechanical Design Engineer (R&D)",

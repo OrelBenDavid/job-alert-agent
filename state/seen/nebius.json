@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-22T06:26:23.020505+00:00",
+  "last_success": "2026-12-22T16:36:48.570688+00:00",
   "last_count": 58,
   "consecutive_failures": 0,
   "jobs": {
@@ -38,10 +38,6 @@
     "5072105101": {
       "title": "Director of Data",
       "first_seen": "2026-12-11T05:43:31.193535+00:00"
-    },
-    "5032014101": {
-      "title": "Director, Power Procurement",
-      "first_seen": "2026-11-26T16:44:07.734741+00:00"
     },
     "5047441101": {
       "title": "Field Network Engineer",
@@ -102,6 +98,10 @@
     "5037066101": {
       "title": "Regional Operational Excellence Manager EMEA",
       "first_seen": "2026-12-14T13:43:31.343288+00:00"
+    },
+    "5085810101": {
+      "title": "Security Analyst - Tier 1",
+      "first_seen": "2026-12-22T16:36:48.570688+00:00"
     },
     "4942986101": {
       "title": "Security Analyst - Tier 3",
@@ -236,5 +236,5 @@
       "first_seen": "2026-10-21T17:02:52.811980+00:00"
     }
   },
-  "last_board_total": 319
+  "last_board_total": 314
 }

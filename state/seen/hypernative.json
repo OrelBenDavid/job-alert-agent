@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:23.005447+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-22T16:36:48.436652+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "00.463": {
@@ -10,10 +10,6 @@
     "31.77B": {
       "title": "Director of Product Management",
       "first_seen": "2026-12-17T19:38:47.350118+00:00"
-    },
-    "E3.47D": {
-      "title": "FP&A Analyst",
-      "first_seen": "2026-10-21T11:36:48.023796+00:00"
     }
   },
   "last_board_total": 11

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T06:26:22.980850+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-22T16:36:48.362594+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "E2.378": {
@@ -38,7 +38,11 @@
     "EF.07C": {
       "title": "Senior Full Stack Engineer",
       "first_seen": "2026-09-02T16:27:20.390493+00:00"
+    },
+    "06.771": {
+      "title": "Strategic Partnerships Manager",
+      "first_seen": "2026-12-22T16:36:48.362594+00:00"
     }
   },
-  "last_board_total": 24
+  "last_board_total": 25
 }

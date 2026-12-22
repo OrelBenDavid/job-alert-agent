@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-22T06:26:23.025432+00:00",
+  "last_success": "2026-12-22T16:36:48.585077+00:00",
   "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
@@ -20,7 +20,7 @@
       "first_seen": "2026-11-26T16:44:07.752457+00:00"
     },
     "2A.27B": {
-      "title": "Publisher Operations Manager",
+      "title": "Operations Manager",
       "first_seen": "2026-09-14T12:31:04.094113+00:00"
     },
     "A2.775": {
