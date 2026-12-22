@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T16:36:48.607797+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-22T22:55:15.916641+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "4563418009": {
@@ -26,7 +26,11 @@
     "4260248009": {
       "title": "Security Researcher",
       "first_seen": "2026-08-18T19:28:34.673082+00:00"
+    },
+    "4552797009": {
+      "title": "Software Engineer (Agent)",
+      "first_seen": "2026-12-22T22:55:15.916641+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 11
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-22T16:36:48.406821+00:00",
-  "last_count": 48,
+  "last_success": "2026-12-22T22:55:15.872971+00:00",
+  "last_count": 47,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -50,10 +50,6 @@
     "29.370": {
       "title": "People Business Partner",
       "first_seen": "2026-11-29T17:37:54.046887+00:00"
-    },
-    "EE.579": {
-      "title": "Personal Assistant – AI Group Senior Management",
-      "first_seen": "2026-11-28T23:33:33.065871+00:00"
     },
     "5D.475": {
       "title": "PMO - Hardware",
@@ -196,5 +192,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 61
+  "last_board_total": 60
 }
