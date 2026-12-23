@@ -1,0 +1,54 @@
+{
+  "_kind": "platform profile",
+  "_readme": "Everything identical for every Dayforce customer. One customer today (Cybereason, through LevelBlue). A company record adds slug, name, careers_url, api.client_namespace, api.job_board_code, api.endpoint, api.job_url_template and health.",
+  "schema_version": 3,
+  "enabled": true,
+  "fetch_type": "api",
+  "israel_filter": {
+    "method": "post_fetch",
+    "structure": "none",
+    "param": null,
+    "matching_locations": null,
+    "ui_actions_structured": [],
+    "checked_fields": [
+      "postingLocations[].isoCountryCode",
+      "postingLocations[].formattedAddress"
+    ],
+    "_note": "Every posting is returned and filtered here."
+  },
+  "api": {
+    "platform": "dayforce",
+    "paginated": true,
+    "location_query_param": null,
+    "csrf_endpoint": "https://jobs.dayforcehcm.com/api/auth/csrf",
+    "fields": {
+      "id": "jobPostingId",
+      "title": "jobTitle",
+      "location": "postingLocations",
+      "url": "jobPostingId"
+    },
+    "country_code_is_authoritative": true,
+    "_note": "The listing carries no link, so the URL is built from job_url_template. postingLocations was non-empty with an isoCountryCode on all 51 LevelBlue postings."
+  },
+  "detail_fetch": {
+    "method": "inline",
+    "inline_field": "jobDescription",
+    "url_source": null,
+    "url_template": null,
+    "content_selector": null,
+    "content_is_html": true,
+    "requirements_section_selector": null,
+    "wait_for": null,
+    "verified_on_job_url": "https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4038",
+    "_note": "VERIFIED live 2026-12-23: the listing carries the full posting body, requirement bullets included, so no per-posting request is needed."
+  },
+  "health": {
+    "expected_min_jobs": 0,
+    "zero_is_plausible": false,
+    "sentinel": null,
+    "requires_browser": false,
+    "_note": "Overridden per company."
+  },
+  "verified_on": "2026-12-23",
+  "notes": "Endpoint template: POST https://jobs.dayforcehcm.com/api/geo/{client_namespace}/jobposting/search. Verified from a home connection only; whether GitHub's runners are allowed through is not known until the first scheduled run."
+}

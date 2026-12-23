@@ -1,0 +1,53 @@
+{
+  "_kind": "platform profile",
+  "_readme": "Everything identical for every Teamtailor customer. One customer today (Netafim). A company record adds slug, name, careers_url, api.endpoint and health.",
+  "schema_version": 3,
+  "enabled": true,
+  "fetch_type": "api",
+  "israel_filter": {
+    "method": "post_fetch",
+    "structure": "none",
+    "param": null,
+    "matching_locations": null,
+    "ui_actions_structured": [],
+    "checked_fields": [
+      "_jobposting.jobLocation[].address.addressCountry",
+      "_jobposting.jobLocation[].address.addressLocality"
+    ],
+    "_note": "The feed takes no location parameter; every posting is returned and filtered here."
+  },
+  "api": {
+    "platform": "teamtailor",
+    "paginated": true,
+    "location_query_param": null,
+    "fields": {
+      "id": "_jobposting.identifier.value",
+      "title": "title",
+      "location": "_jobposting.jobLocation",
+      "url": "url"
+    },
+    "country_code_is_authoritative": true,
+    "_note": "addressCountry was a bare ISO code on every one of the 57 Netafim postings (13 distinct countries), none empty. identifier.value is the same number that appears in the posting URL."
+  },
+  "detail_fetch": {
+    "method": "inline",
+    "inline_field": "content_html",
+    "url_source": null,
+    "url_template": null,
+    "content_selector": null,
+    "content_is_html": true,
+    "requirements_section_selector": null,
+    "wait_for": null,
+    "verified_on_job_url": "https://careers.netafim.com/jobs/8892412-senior-devops-engineer-azure-infrastructure",
+    "_note": "VERIFIED live 2026-12-23: the listing carries the full posting body, requirement bullets included, so no per-posting request is needed."
+  },
+  "health": {
+    "expected_min_jobs": 0,
+    "zero_is_plausible": false,
+    "sentinel": null,
+    "requires_browser": false,
+    "_note": "Overridden per company."
+  },
+  "verified_on": "2026-12-23",
+  "notes": "Endpoint template: https://{career site host}/jobs.json. Public JSON Feed, no auth, 100 per page, paged by next_url. A group can serve several brands: orbia.teamtailor.com is all of Orbia, careers.netafim.com is Netafim only, so use the brand's own host."
+}

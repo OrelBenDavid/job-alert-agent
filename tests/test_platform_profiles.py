@@ -23,7 +23,8 @@ from profiles import (COMPANIES_DIR, PLATFORMS_DIR, PROFILES_DIR, ProfileError,
                       _deep_merge, find_profile_path, load_all, load_platform,
                       load_profile, profile_paths)
 
-PLATFORMS = ("comeet", "greenhouse", "lever", "ashby", "hibob")
+PLATFORMS = ("comeet", "greenhouse", "lever", "ashby", "hibob", "teamtailor",
+             "dayforce")
 
 
 # ---------------------------------------------------------------------------

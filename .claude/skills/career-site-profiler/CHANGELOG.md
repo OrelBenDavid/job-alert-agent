@@ -14,6 +14,12 @@ to read any past version in full. The working-tree copy (what's on disk right
 now) is always the current version; nothing below needs to be manually kept
 in sync with it.
 
+## 2026-12-23 — Teamtailor and Dayforce, and no more hand-kept platform list
+
+`references/api_platforms.md` documents both, verified live. SKILL.md and
+`profile_schema.md` now point at `IMPLEMENTED_API_PLATFORMS` in the code; the
+lists they carried still said four platforms when the project had eight.
+
 ## 2026-08-20 — A structured country code may now reject, behind an opt-in
 
 `api.country_code_is_authoritative` is documented in

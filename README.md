@@ -654,7 +654,10 @@ cd tests && python -m pytest -v
 
 ## Current status
 
-**368 companies are registered** as of 2026-08-20, up from 256 on 2026-08-19
+**368 companies are registered, 363 enabled and 5 disabled**, as of 2026-12-23.
+The 5 have no usable job board any more; see the 2026-12-23 pass below.
+
+The registry reached 368 on 2026-08-20, up from 256 on 2026-08-19
 and from 145 before that. All 368 load with no profile errors. The last full
 live run fetched **368/368 with 0 failures in 24 seconds**, a wall clock set
 entirely by `wix`, the single `playwright` company, with every API company
@@ -662,15 +665,17 @@ finishing inside it.
 
 | Platform | Companies | Shape |
 |---|---:|---|
-| Comeet | 199 | thin records over `_platforms/comeet.json` — **−3 on 2026-08-23**, migrated away |
-| Greenhouse | 83 | thin records over `_platforms/greenhouse.json` |
-| Ashby | 28 | thin records — **+2 on 2026-08-23** |
+| Comeet | 196 | thin records over `_platforms/comeet.json` — **−3 on 2026-08-23** and **−3 on 2026-12-23**, migrated away |
+| Greenhouse | 83 | thin records over `_platforms/greenhouse.json`; 4 disabled |
+| Ashby | 28 | thin records — **+2 on 2026-08-23**; 1 disabled |
 | Workable | 16 | added 2026-08-19 — new fetcher, new platform profile |
 | Lever | 16 | thin records (1 EU-hosted) |
 | SmartRecruiters | 13 | added 2026-08-19 — the fetcher existed but no platform profile did |
 | Workday | 11 | added 2026-08-19 — new fetcher, new platform profile; +2 on 2026-08-20 |
 | HiBob | 1 | its own careers product — see below |
-| *(standalone)* | 1 | `wix` — the only `playwright` company |
+| Teamtailor | 1 | `netafim` — added 2026-12-23, new fetcher |
+| Dayforce | 1 | `cybereason`, through LevelBlue — added 2026-12-23, new fetcher |
+| *(standalone)* | 2 | `wix`, the only `playwright` company, and `aiven`, the only `html` one |
 
 **The corpus holds ~3,000 Israel-relevant postings and turns over ~55 a working
 day** (measured from `first_seen` across every state file: 59 Wed, 56 Thu, 5
@@ -680,6 +685,27 @@ passes because nothing could disqualify it**, not because it was verified
 junior. Only 29 postings in the entire live corpus state a requirement of one
 year or less. That last number is the honest answer to "why so few jobs": the
 filters are working, and the market is the constraint.
+
+### The 2026-12-23 pass: 13 dead boards
+
+Thirteen companies had been failing on every run because the board they pointed
+at no longer existed. Eight were found again, five have none and are disabled.
+
+- **Repaired:** `windward` and `vivid` (now named Como) on Ashby;
+  `resident_home`, `tavily` and `etoro` on Greenhouse; `netafim` on Teamtailor;
+  `cybereason` on its acquirer LevelBlue's Dayforce board; `aiven` read from its
+  own page.
+- **Disabled:** `armis`, `base`, `beamup`, `clarity`, `innovid`. Each profile
+  says why in `_disabled_note`.
+
+They were deliberately **not re-seeded**: what is open there today was never
+seen while the boards were dead, so it goes through the normal filters once.
+
+An `html` page on which `job_selector` matches nothing is now an error rather
+than an empty list. Aiven has one Israeli opening, and 1 → 0 is below the health
+gate's baseline, so a broken selector would have been silent.
+
+The evidence per company is in `_onboarding/dead_rows_reresolution.md`.
 
 ### The 2026-08-23 pass: the maintenance channel, and what a post-filter count cannot see
 
