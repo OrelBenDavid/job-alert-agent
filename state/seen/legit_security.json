@@ -1,20 +1,7 @@
 {
-  "last_success": "2026-12-21T05:09:24.203049+00:00",
-  "last_count": 3,
-  "consecutive_failures": 5,
-  "jobs": {
-    "DE.E6E": {
-      "title": "Senior Software Engineer",
-      "first_seen": "2026-08-13T11:24:25.560848+00:00"
-    },
-    "3B.37E": {
-      "title": "Senior SW Engineer",
-      "first_seen": "2026-10-08T18:46:43.442229+00:00"
-    },
-    "6A.37E": {
-      "title": "Software Eng Team Lead",
-      "first_seen": "2026-10-07T20:32:54.209017+00:00"
-    }
-  },
-  "last_board_total": 3
+  "last_success": "2026-12-23T05:44:38.578967+00:00",
+  "last_count": 0,
+  "consecutive_failures": 0,
+  "jobs": {},
+  "last_board_total": 0
 }
