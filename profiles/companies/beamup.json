@@ -2,6 +2,8 @@
   "slug": "beamup",
   "name": "BeamUP",
   "platform": "greenhouse",
+  "enabled": false,
+  "_disabled_note": "Disabled 2026-12-23: The Greenhouse board disappeared between 2026-12-21 and 2026-12-23. beamup.ai still requests it and gets a 404; the two roles published on the site itself are for the US and strategic accounts. Worth re-checking, as the board may return.",
   "careers_url": "https://job-boards.greenhouse.io/beamup",
   "resolved_from": "bot_shortlist.csv id 'beamup' (Greenhouse board token), confirmed live at import time. ?content=true is required - without it 'Multiple Locations' postings cannot be resolved to Israel.",
   "api": {

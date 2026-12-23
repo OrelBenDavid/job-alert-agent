@@ -93,6 +93,22 @@ Worth checking early: very common in Israeli startups founded in the last few ye
 - Suspected API: `GET https://<slug>.recruitee.com/api/offers/`
 - Response expected as `{"offers": [...]}`. Confirm before use.
 
+## Teamtailor — verified 2026-12-23
+
+- URL: `<slug>.teamtailor.com`, often on the company's own `careers.` host
+- API: `GET https://<that host>/jobs.json`, a public JSON Feed; 100 per page, follow `next_url`
+- Fields: `_jobposting.identifier.value` → id · `title` · `url` ·
+  `_jobposting.jobLocation[].address` (city plus ISO country code) → location · `content_html`
+- A group's site can cover several brands. Use the brand's own host.
+
+## Dayforce — verified 2026-12-23
+
+- URL: `jobs.dayforcehcm.com/<culture>/<namespace>/<board>`
+- API: `GET /api/auth/csrf`, then in the same session
+  `POST /api/geo/<namespace>/jobposting/search` with the token in `x-csrf-token`
+- 25 per page, `paginationStart` against `maxCount`. No link in the response: build
+  `…/<board>/jobs/{jobPostingId}`
+
 ## Workday — UNVERIFIED, heavier, still cheaper than Playwright
 
 - URL: `<company>.wd1|wd2|wd3|wd5.myworkdayjobs.com/<site>`

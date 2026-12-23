@@ -129,7 +129,7 @@ duplicated per profile, so a fix reaches every company at once.
 
 ```json
 {
-  "platform": "lever | greenhouse | comeet | smartrecruiters",
+  "platform": "one of IMPLEMENTED_API_PLATFORMS in src/profiles.py",
   "endpoint": "full URL as actually called",
   "paginated": false,
   "pagination_params": "only if paginated — e.g. {\"offset\": \"offset\", \"limit\": \"limit\", \"total\": \"totalFound\"}",

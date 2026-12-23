@@ -2,6 +2,8 @@
   "slug": "clarity",
   "name": "Clarity",
   "platform": "greenhouse",
+  "enabled": false,
+  "_disabled_note": "Disabled 2026-12-23: The Greenhouse board is gone and getclarity.ai has no careers page. Press reports say Deel agreed to acquire the company.",
   "careers_url": "https://job-boards.greenhouse.io/clarityai",
   "resolved_from": "bot_shortlist.csv id 'clarityai' (Greenhouse board token), confirmed live at import time. ?content=true is required - without it 'Multiple Locations' postings cannot be resolved to Israel.",
   "api": {

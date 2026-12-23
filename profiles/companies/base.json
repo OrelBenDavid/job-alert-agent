@@ -2,6 +2,8 @@
   "slug": "base",
   "name": "Base",
   "platform": "ashby",
+  "enabled": false,
+  "_disabled_note": "Disabled 2026-12-23: The Ashby board is gone and nothing replaced it. It also appears to have been the wrong company: its roles match base.club, a US social app, not base.ai.",
   "careers_url": "https://jobs.ashbyhq.com/base",
   "resolved_from": "bot_shortlist.csv id 'base' (Ashby job-board slug), confirmed live at import time.",
   "api": {

@@ -2,6 +2,8 @@
   "slug": "innovid",
   "name": "Innovid",
   "platform": "greenhouse",
+  "enabled": false,
+  "_disabled_note": "Disabled 2026-12-23: Merged into Mediaocean. The Greenhouse board is gone; Mediaocean's own board (careers.mediaocean.com) had 6 postings, none in Israel.",
   "careers_url": "https://job-boards.greenhouse.io/innovid",
   "resolved_from": "bot_shortlist.csv id 'innovid' (Greenhouse board token), confirmed live at import time. ?content=true is required - without it 'Multiple Locations' postings cannot be resolved to Israel.",
   "api": {

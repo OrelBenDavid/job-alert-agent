@@ -10,7 +10,7 @@ import json as json_lib
 import requests
 from bs4 import BeautifulSoup
 
-from models import Job
+from models import Job, JobList
 from relevance import is_relevant_location
 from urls import canonicalize_url
 
@@ -23,8 +23,17 @@ def _fetch_css(profile) -> list[Job]:
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
 
-    jobs = []
-    for card in soup.select(cfg["job_selector"]):
+    cards = soup.select(cfg["job_selector"])
+    if not cards and not profile.zero_is_plausible:
+        # A page that loaded but matched nothing is a changed layout until
+        # proven otherwise. Raising is the loud outcome: the collapse check in
+        # state.py deliberately ignores a drop to 0 from a handful of jobs, so
+        # a small company would otherwise go quiet for good.
+        raise ValueError(f"{profile.slug}: no element on the page matched "
+                         f"job_selector {cfg['job_selector']!r}")
+
+    jobs = JobList(board_total=len(cards))
+    for card in cards:
         title_el = card.select_one(cfg["title_selector"])
         location_el = card.select_one(cfg["location_selector"])
         link_el = card.select_one(cfg["link_selector"])

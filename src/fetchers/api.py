@@ -907,6 +907,118 @@ def _build_sr_url(api: dict, job_id: str) -> str:
     return f"https://jobs.smartrecruiters.com/{company}/{job_id}"
 
 
+def fetch_teamtailor(profile) -> list[Job]:
+    """Teamtailor: the JSON Feed every hosted career site serves at /jobs.json.
+
+    VERIFIED live 2026-12-23 against careers.netafim.com (57 postings, 19 in
+    Israel) and, for paging, orbia.teamtailor.com (100 per page). Paged by
+    `next_url`, which is absent on the last page. It is an absolute URL chosen
+    by the server, so it is followed as given, under a hard page cap.
+
+    The place is in `_jobposting.jobLocation[]`, a list, with the country as a
+    bare ISO code. Every entry is checked, so a posting open in several places
+    survives if any one of them is Israeli. The city alone would not do: Magal,
+    Hatserim and Yiftah are not in the relevance keyword list.
+    """
+    api = profile.raw["api"]
+    fields = api["fields"]
+    authoritative = bool(api.get("country_code_is_authoritative"))
+    jobs = JobList(board_total=0)
+    url, max_pages = api["endpoint"], 50
+    for _ in range(max_pages):
+        r = requests.get(url, timeout=20)
+        r.raise_for_status()
+        data = r.json()
+        # Indexed, not .get(): a feed without `items` is a changed API and has
+        # to fail loudly rather than read as an empty board.
+        postings = data["items"]
+        jobs.board_total += len(postings)
+        for p in postings:
+            title = (_get_by_path(p, fields["title"]) or "").strip()
+            places = []
+            for entry in _get_by_path(p, fields["location"]) or []:
+                address = entry.get("address") or {}
+                places.append(((address.get("addressLocality") or "").strip(),
+                               (address.get("addressCountry") or "").strip()))
+            text = ", ".join(city for city, _code in places if city)
+            if not is_relevant_with_country_codes(
+                    text, title, [code for _city, code in places],
+                    authoritative):
+                continue
+            israeli = [city for city, code in places
+                       if is_israel_country_code(code)]
+            jobs.append(Job(
+                id=str(_get_by_path(p, fields["id"]) or p.get("id", "")),
+                title=title,
+                location=(", ".join([c for c in israeli if c] + ["Israel"])
+                          if israeli else text),
+                url=_get_by_path(p, fields["url"]) or "",
+                company=profile.slug,
+                description=_inline_description(profile, p),
+            ))
+        url = data.get("next_url")
+        if not url or not postings:
+            break
+    return jobs
+
+
+def fetch_dayforce(profile) -> list[Job]:
+    """Dayforce: the search call behind a jobs.dayforcehcm.com job board.
+
+    VERIFIED live 2026-12-23 against twh/CANDIDATEPORTAL (LevelBlue, 51
+    postings, 1 in Israel).
+
+    It is a POST that needs the anonymous session token the board's own page
+    asks for first, so a run is one GET plus one POST per page of 25, in one
+    session. Paged by `paginationStart` against `maxCount`.
+    """
+    api = profile.raw["api"]
+    fields = api["fields"]
+    authoritative = bool(api.get("country_code_is_authoritative"))
+    session = requests.Session()
+    r = session.get(api["csrf_endpoint"], timeout=20)
+    r.raise_for_status()
+    headers = {"x-csrf-token": r.json()["csrfToken"]}
+
+    jobs = JobList(board_total=0)
+    start, max_pages = 0, 50
+    for _ in range(max_pages):
+        r = session.post(api["endpoint"], timeout=20, headers=headers, json={
+            "clientNamespace": api["client_namespace"],
+            "jobBoardCode": api["job_board_code"],
+            "cultureCode": "en-US", "distanceUnit": 0,
+            "exactLocationOnly": False, "paginationStart": start,
+        })
+        r.raise_for_status()
+        data = r.json()
+        postings = data["jobPostings"]
+        if not postings:
+            break
+        jobs.board_total += len(postings)
+        for p in postings:
+            title = (_get_by_path(p, fields["title"]) or "").strip()
+            places = _get_by_path(p, fields["location"]) or []
+            labels = [(x.get("formattedAddress") or "").strip() for x in places]
+            if p.get("hasVirtualLocation"):
+                labels.append("Remote")
+            text = ", ".join(label for label in labels if label)
+            if not is_relevant_with_country_codes(
+                    text, title, [x.get("isoCountryCode") for x in places],
+                    authoritative):
+                continue
+            job_id = str(_get_by_path(p, fields["id"]) or "")
+            jobs.append(Job(
+                id=job_id, title=title, location=text,
+                url=api["job_url_template"].replace("{id}", job_id),
+                company=profile.slug,
+                description=_inline_description(profile, p),
+            ))
+        start += len(postings)
+        if start >= data["maxCount"]:
+            break
+    return jobs
+
+
 _PLATFORM_DISPATCH = {
     "lever": fetch_lever,
     "greenhouse": fetch_greenhouse,
@@ -923,6 +1035,9 @@ _PLATFORM_DISPATCH = {
                                   # artefact of Workable throttling the sweep -
                                   # see the handler. Its real Israeli share is
                                   # 38 companies and 141 postings.
+    "teamtailor": fetch_teamtailor,  # added 2026-12-23 for Netafim
+    "dayforce": fetch_dayforce,  # added 2026-12-23 for Cybereason, whose
+                                  # hiring moved to its acquirer, LevelBlue
     # recruitee: still not implemented. Confirmed reachable by the 2026-08-18
     # sweep and then deliberately declined - 2 companies and a handful of
     # on-family postings, which does not pay for a handler to keep working.

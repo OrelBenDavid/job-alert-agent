@@ -224,10 +224,10 @@ profile-driven project the equivalent is `israel_filter.ui_actions_structured`:
 - `method = ui_interaction`: fill it with the exact click/select/wait sequence from Step 3a, so the filter is applied before any job cards are read. In `TEMPLATE_PLAYWRIGHT_URL_PAGES` this goes inside `apply_relevance_filter(page)`, which the loop calls after every navigation.
 - `method = post_fetch`: leave it empty; the `is_relevant_location(...)` check inside the loop does the work.
 
-**`fetch_type: api` is limited to `lever`, `greenhouse`, `comeet` and `smartrecruiters`** — the
-four with a live-verified handler. The profile loader rejects any other value, so a confirmed
-Ashby/Workable/Recruitee/Workday board means writing the handler first, not writing the profile
-and hoping.
+**`fetch_type: api` is limited to the platforms in `IMPLEMENTED_API_PLATFORMS`**
+(`src/profiles.py`) — the ones with a live-verified handler. The profile loader rejects any
+other value, so a confirmed board on another platform (Recruitee, BambooHR) means writing the
+handler first, not writing the profile and hoping.
 
 Fill the remaining placeholders (`{{BASE_URL}}`, `{{JOB_SELECTOR}}`, `{{TITLE_SELECTOR}}`, `{{LOCATION_SELECTOR}}`, `{{LINK_SELECTOR}}`, `{{NEXT_BUTTON_SELECTOR}}`, `{{PAGE_PARAM}}`, `{{MAX_PAGES}}`…) with what you verified. **Every placeholder must come from something observed on the site.** `{{LINK_SELECTOR}}` is mandatory for html/playwright profiles — a function that can't return a per-job URL is not finished.
 

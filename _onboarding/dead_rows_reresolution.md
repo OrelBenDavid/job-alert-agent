@@ -103,3 +103,38 @@ keeps to a minimum — for a combined **2 Israeli roles**. Revisit if any of the
   for other HiBob customers is unknown and untested.
 - Cyberbit's board was identified from a link on its careers page; the BambooHR endpoint
   itself was never called.
+
+---
+
+# Second pass, 2026-12-23: 13 boards that died after import
+
+## Recovered (8)
+
+| Company | Now read from | Israel / board | How it was confirmed |
+|---|---|---|---|
+| Windward | https://jobs.ashbyhq.com/windward | 2 / 9 | Windward's own careers page links every role to this Ashby board. |
+| Como (formerly Vivid) | https://jobs.ashbyhq.com/como | 4 / 5 | The company was renamed: vivid.security now redirects to como.io, whose careers page links its roles to this Ashby board. |
+| Resident Home (Ashley Digital) | https://job-boards.greenhouse.io/ashleydigital | 7 / 11 | Resident Home's own careers page links 'View job openings' to this Greenhouse board. |
+| Tavily | https://job-boards.eu.greenhouse.io/tavily | 6 / 13 | Tavily's own careers page (www.tavily.com/careers/jobs) lists its roles from this Greenhouse board. |
+| eToro | https://job-boards.eu.greenhouse.io/etoroltd | 5 / 16 | Greenhouse board named 'etoro Ltd'. Its posting ids are the ones in eToro's own careers URLs (www.etoro.com/about/careers/position/{id}/). |
+| Netafim | https://careers.netafim.com/jobs | 18 / 57 | Netafim's own careers host, a Teamtailor site run by its parent, Orbia. |
+| Cybereason (LevelBlue) | https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL | 1 / 51 | Cybereason was acquired by LevelBlue; its careers page redirects to LevelBlue's, which links to this Dayforce board. |
+| Aiven | https://aiven.io/careers/job | 1 / 49 | Aiven's own site. Its former Greenhouse board (aiven36) no longer exists and the page names no hiring platform behind it. |
+
+## Disabled (5)
+
+| Company | Finding |
+|---|---|
+| Armis | Acquired by ServiceNow (completed April 2026). The Greenhouse board is gone, no Armis board replaced it, and ServiceNow's careers site puts a bot check in front of its listings. An 'Armis' SmartRecruiters page exists but holds two postings from 2017. |
+| Base | The Ashby board is gone and nothing replaced it. It also appears to have been the wrong company: its roles match base.club, a US social app, not base.ai. |
+| BeamUP | The Greenhouse board disappeared between 2026-12-21 and 2026-12-23. beamup.ai still requests it and gets a 404; the two roles published on the site itself are for the US and strategic accounts. Worth re-checking, as the board may return. |
+| Clarity | The Greenhouse board is gone and getclarity.ai has no careers page. Press reports say Deel agreed to acquire the company. |
+| Innovid | Merged into Mediaocean. The Greenhouse board is gone; Mediaocean's own board (careers.mediaocean.com) had 6 postings, none in Israel. |
+
+## What was not verified
+
+- Every fetch was made from a home connection. Whether Dayforce and aiven.io
+  answer GitHub's runners is not known until the first scheduled run.
+- Tavily's Israeli openings were all on Nebius's board too, under other ids, so
+  the same role can arrive under both names.
+- That "base" was always the wrong company is inferred from its job titles.

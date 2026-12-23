@@ -2,6 +2,8 @@
   "slug": "armis",
   "name": "Armis",
   "platform": "greenhouse",
+  "enabled": false,
+  "_disabled_note": "Disabled 2026-12-23: Acquired by ServiceNow (completed April 2026). The Greenhouse board is gone, no Armis board replaced it, and ServiceNow's careers site puts a bot check in front of its listings. An 'Armis' SmartRecruiters page exists but holds two postings from 2017.",
   "careers_url": "https://job-boards.greenhouse.io/armissecurity",
   "resolved_from": "bot_shortlist.csv id 'armissecurity' (Greenhouse board token), confirmed live at import time. ?content=true is required - without it 'Multiple Locations' postings cannot be resolved to Israel.",
   "api": {
