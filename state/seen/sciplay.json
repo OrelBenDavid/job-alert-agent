@@ -1,7 +1,7 @@
 {
-  "last_success": "2026-12-19T16:53:08.414056+00:00",
-  "last_count": 7,
-  "consecutive_failures": 14,
+  "last_success": "2026-12-23T19:01:39.548281+00:00",
+  "last_count": 6,
+  "consecutive_failures": 0,
   "jobs": {
     "R323357": {
       "title": "Game Economy Analyst",
@@ -23,14 +23,10 @@
       "title": "Head of Project Management",
       "first_seen": "2026-09-10T16:17:01.391407+00:00"
     },
-    "R323041": {
-      "title": "Data Science and AI builder",
-      "first_seen": "2026-10-15T16:47:47.010297+00:00"
-    },
     "R322863": {
       "title": "Head of Engineering",
       "first_seen": "2026-10-08T18:46:43.535785+00:00"
     }
   },
-  "last_board_total": 7
+  "last_board_total": 6
 }

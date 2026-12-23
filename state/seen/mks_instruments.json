@@ -1,14 +1,38 @@
 {
-  "last_success": "2026-12-17T05:37:32.280390+00:00",
-  "last_count": 20,
-  "consecutive_failures": 23,
+  "last_success": "2026-12-23T19:01:30.914003+00:00",
+  "last_count": 24,
+  "consecutive_failures": 0,
   "jobs": {
-    "R24625": {
-      "title": "טכנאי/ת ייצור לציפויים אופטיים מדויקים/ Optical Precision coating Technician",
+    "R24771": {
+      "title": "Junior Brushless Motor Control Engineer",
       "first_seen": "2026-12-17T05:37:32.280390+00:00"
     },
-    "R24771": {
-      "title": "Junior SW Motion control Video Engineer",
+    "R24687": {
+      "title": "Mechanical Designer – Optical Products",
+      "first_seen": "2026-12-23T19:01:30.914003+00:00"
+    },
+    "R24763": {
+      "title": "Project Manager\\מנהל\\ת פרוייקטים",
+      "first_seen": "2026-12-23T19:01:30.914003+00:00"
+    },
+    "R25088": {
+      "title": "Quality Engineer - מוביל/ת איכות קבלני משנה",
+      "first_seen": "2026-12-23T19:01:30.914003+00:00"
+    },
+    "R24952": {
+      "title": "Sales Director",
+      "first_seen": "2026-12-23T19:01:30.914003+00:00"
+    },
+    "R24953": {
+      "title": "Director, Finance",
+      "first_seen": "2026-12-23T19:01:30.914003+00:00"
+    },
+    "R22817": {
+      "title": "Plasma coater/טכנאי/ת ציפוי פלזמה",
+      "first_seen": "2026-10-04T18:36:01.510055+00:00"
+    },
+    "R24625": {
+      "title": "טכנאי/ת ייצור לציפויים אופטיים מדויקים/ Optical Precision coating Technician",
       "first_seen": "2026-12-17T05:37:32.280390+00:00"
     },
     "R21569": {
@@ -63,14 +87,6 @@
       "title": "Production Tech/ טכנאית בד\"ס",
       "first_seen": "2026-10-04T12:11:38.129355+00:00"
     },
-    "R22230": {
-      "title": "Production Tech/ טכנאית בד\"ס",
-      "first_seen": "2026-09-10T11:06:09.017368+00:00"
-    },
-    "R22817": {
-      "title": "Plasma coater/טכנאי/ת ציפוי פלזמה",
-      "first_seen": "2026-10-04T18:36:01.510055+00:00"
-    },
     "R21895": {
       "title": "FP&A Analyst",
       "first_seen": "2026-08-23T12:54:49.974439+00:00"
@@ -84,5 +100,5 @@
       "first_seen": "2026-08-18T22:29:25.515378+00:00"
     }
   },
-  "last_board_total": 21
+  "last_board_total": 25
 }

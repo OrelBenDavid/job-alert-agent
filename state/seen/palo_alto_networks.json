@@ -1,15 +1,187 @@
 {
-  "last_success": "2026-11-24T13:30:12.658672+00:00",
-  "last_count": 109,
-  "consecutive_failures": 68,
+  "last_success": "2026-12-23T19:01:36.507991+00:00",
+  "last_count": 111,
+  "consecutive_failures": 0,
   "jobs": {
-    "JR-022304": {
-      "title": "Sr Data Analyst",
-      "first_seen": "2026-09-23T16:42:31.313162+00:00"
+    "JR-025907": {
+      "title": "Senior / Principal Angular Frontend Engineer (Cortex Platform - AgentiX)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025833": {
+      "title": "Senior Staff Software Engineer (Session Monitoring - Idira)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025125": {
+      "title": "Frontend  Engineering Manager - Cortex Platform(Core)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-023476": {
+      "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-022570": {
+      "title": "Senior Software Engineer - Data Pipelines (Cortex)",
+      "first_seen": "2026-10-18T20:27:50.134529+00:00"
+    },
+    "JR-022741": {
+      "title": "Principal Software Engineer - Human & Agentic Database Access (Idira)",
+      "first_seen": "2026-09-29T12:38:07.452362+00:00"
+    },
+    "JR-025377": {
+      "title": "Senior Software Engineer- Threat Hunting Platform (Unit 42)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025565": {
+      "title": "Senior Statutory Compliance & Payables Specialist",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025413": {
+      "title": "Senior Product Manager – AI SOC",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025611": {
+      "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-023339": {
+      "title": "Principal Product Manager- Agentic Browser (PB)",
+      "first_seen": "2026-10-08T18:46:43.503762+00:00"
+    },
+    "JR-025404": {
+      "title": "Senior Product Manager - Detection & Response (Cortex XDR)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-021196": {
+      "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
+      "first_seen": "2026-08-27T14:03:31.447390+00:00"
+    },
+    "JR-025017": {
+      "title": "Senior Staff Security Researcher (Dark Phoenix-Idira Labs)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025543": {
+      "title": "Manager, SW Engineering (PACE - Idira)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-020201": {
+      "title": "Senior Principal DevOps Engineer (Cortex)",
+      "first_seen": "2026-10-15T11:17:05.880406+00:00"
+    },
+    "JR-024875": {
+      "title": "Sr. Technical Product Engineer (Cortex Agentic Endpoint Security)",
+      "first_seen": "2026-11-24T13:30:12.658672+00:00"
+    },
+    "JR-025144": {
+      "title": "Principal QA Architect (Secrets Hub)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024873": {
+      "title": "Principal Software Engineer (Secure Agentic AI)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-022169": {
+      "title": "Senior Staff AI Software Engineer (CORA AI- Agentic Platform)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025240": {
+      "title": "Staff DevOps Engineer (Secrets Manager)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025535": {
+      "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025068": {
+      "title": "Principal/Senior Windows Engineer (Prisma Access)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025207": {
+      "title": "Regional Sales Manager - High Tech.",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024828": {
+      "title": "Senior Staff Cloud Security Engineer (InfoSec Cloud Security)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-019543": {
+      "title": "Principal/ Senior Backend Engineer - Data Classification",
+      "first_seen": "2026-08-18T22:29:25.523407+00:00"
+    },
+    "JR-025248": {
+      "title": "Senior Staff Full Stack Engineer (CORA AI - Agentic Platform)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-020079": {
+      "title": "Senior Staff Software Automation Engineer (SDET)  – Identity Authentication",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025519": {
+      "title": "Senior/Principal Security Researcher - Windows EDR (Cortex - XDR)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-023897": {
+      "title": "Principal/Senior Principal Software Engineer- Cortex Detection team",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024355": {
+      "title": "Quantitative & Behavioral UX Researcher",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-019922": {
+      "title": "Principal AI SW  Engineer (Cortex Content)",
+      "first_seen": "2026-11-11T19:29:48.309512+00:00"
+    },
+    "JR-025133": {
+      "title": "Senior Customer Success Engineer",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024758": {
+      "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
+      "first_seen": "2026-11-12T19:47:37.722830+00:00"
     },
     "JR-018806": {
       "title": "Senior/ Principal Frontend Engineer (Cortex Platform)",
       "first_seen": "2026-11-24T13:30:12.658672+00:00"
+    },
+    "JR-022641": {
+      "title": "Senior/Principal Software  Engineer (AI transformation - QA)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-020031": {
+      "title": "Manager SW Engineering (Directory Services)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-025216": {
+      "title": "Sr Product Manager - Detection & Response (Cortex XSIAM)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024363": {
+      "title": "Principal/Sr. Principal Security Researcher -  LLM Agents",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-019918": {
+      "title": "Principal Product Analyst (Cortex)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024980": {
+      "title": "Sr Staff Engineer Software (Secrets Rotation Service - Idira)",
+      "first_seen": "2026-11-24T13:30:12.658672+00:00"
+    },
+    "JR-024404": {
+      "title": "Senior Principal / Principal Data Scientist – Cloud AI & ML (Cortex)",
+      "first_seen": "2026-11-15T16:13:48.243984+00:00"
+    },
+    "JR-023479": {
+      "title": "Principal/ Senior Engineer (Cortex Cloud)",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-024846": {
+      "title": "Senior Product Manager ( Idira, Privileged Access )",
+      "first_seen": "2026-12-23T19:01:36.507991+00:00"
+    },
+    "JR-022304": {
+      "title": "Sr Data Analyst",
+      "first_seen": "2026-09-23T16:42:31.313162+00:00"
     },
     "JR-025132": {
       "title": "Principal/Senior Engineer Software - Agentic Endpoint Security(Cortex)",
@@ -19,33 +191,13 @@
       "title": "Staff Software Engineer (Credential Provider)",
       "first_seen": "2026-11-24T13:30:12.658672+00:00"
     },
-    "JR-024980": {
-      "title": "Sr Staff Engineer Software (Secrets Rotation Service - Idira)",
-      "first_seen": "2026-11-24T13:30:12.658672+00:00"
-    },
     "JR-021720": {
       "title": "Senior/Principal Product Manager - Data Security (Cortex Cloud)",
       "first_seen": "2026-09-10T11:06:09.955579+00:00"
     },
-    "JR-024875": {
-      "title": "Sr. Technical Product Engineer (Cortex Agentic Endpoint Security)",
-      "first_seen": "2026-11-24T13:30:12.658672+00:00"
-    },
-    "JR-020201": {
-      "title": "Senior Principal DevOps Engineer (Cortex Cloud)",
-      "first_seen": "2026-10-15T11:17:05.880406+00:00"
-    },
     "JR-024608": {
       "title": "Senior Windows Detection Researcher (Cortex)",
       "first_seen": "2026-11-24T13:30:12.658672+00:00"
-    },
-    "JR-024347": {
-      "title": "Senior Staff / Principal UX Designer- Cortex XDR",
-      "first_seen": "2026-11-24T13:30:12.658672+00:00"
-    },
-    "JR-024404": {
-      "title": "Senior Principal / Principal Data Scientist – Cloud AI & ML (Cortex)",
-      "first_seen": "2026-11-15T16:13:48.243984+00:00"
     },
     "JR-023791": {
       "title": "Sr Principal Software Architect (Privileged Cloud Digital Vault - Idira)",
@@ -62,18 +214,6 @@
     "JR-024865": {
       "title": "Sr MSIAM SOC Engineer (Unit 42)",
       "first_seen": "2026-11-24T13:30:12.658672+00:00"
-    },
-    "JR-024758": {
-      "title": "Manager, AI Software Engineering (CORA AI)",
-      "first_seen": "2026-11-12T19:47:37.722830+00:00"
-    },
-    "JR-024603": {
-      "title": "Senior Software Engineer - Identity Security (ITDR)",
-      "first_seen": "2026-11-15T16:13:48.243984+00:00"
-    },
-    "JR-019817": {
-      "title": "AI Engineer (Cortex Agenitx)",
-      "first_seen": "2026-11-15T22:42:31.114876+00:00"
     },
     "JR-024395": {
       "title": "Senior Software Engineer – Cloud Migration Tooling (Idira)",
@@ -94,10 +234,6 @@
     "JR-024467": {
       "title": "Principal Product Manager (Idira, Secure IAM)",
       "first_seen": "2026-11-15T16:13:48.243984+00:00"
-    },
-    "JR-024553": {
-      "title": "Major Account Manager - Public Sector & Defense",
-      "first_seen": "2026-11-12T19:47:37.722830+00:00"
     },
     "JR-018995": {
       "title": "Major Account Manager Public Sector & Defense",
@@ -123,25 +259,9 @@
       "title": "Principal/ Senior Product Manager (Machines and Secrets- Idira)",
       "first_seen": "2026-11-12T10:52:16.300496+00:00"
     },
-    "JR-019642": {
-      "title": "Technical Release Manager (Cortex Content)",
-      "first_seen": "2026-11-12T10:52:16.300496+00:00"
-    },
     "JR-021852": {
       "title": "Manager, Product Management- Idira Secure Cloud Access",
       "first_seen": "2026-10-11T12:36:12.454072+00:00"
-    },
-    "JR-021678": {
-      "title": "Domain Consultant (Pre Sales) - Idira",
-      "first_seen": "2026-09-28T13:38:07.548603+00:00"
-    },
-    "JR-019922": {
-      "title": "Principal  Backend  Engineer",
-      "first_seen": "2026-11-11T19:29:48.309512+00:00"
-    },
-    "JR-023813": {
-      "title": "Senior DevOps Engineer (Cortex)",
-      "first_seen": "2026-11-08T10:06:45.315335+00:00"
     },
     "JR-024401": {
       "title": "Experienced Site Reliability Engineer (Cortex)",
@@ -159,10 +279,6 @@
       "title": "Senior Manager Security Research -  Linux Low Level (Cortex)",
       "first_seen": "2026-11-08T17:52:13.254265+00:00"
     },
-    "JR-021197": {
-      "title": "Sr Staff Fullstack Software Engineer (Idira, Secrets Manager SAAS)",
-      "first_seen": "2026-11-04T21:13:28.719308+00:00"
-    },
     "JR-024396": {
       "title": "Senior/ Principal Security Researcher - MacOS (Cortex)",
       "first_seen": "2026-11-03T23:10:41.092097+00:00"
@@ -171,45 +287,21 @@
       "title": "Senior Product Manager, Authentication (IDIRA)",
       "first_seen": "2026-11-02T21:39:34.166113+00:00"
     },
-    "JR-022627": {
-      "title": "Principal DevOps Engineer (Prisma Browser)",
-      "first_seen": "2026-09-27T11:52:38.220909+00:00"
-    },
     "JR-023958": {
       "title": "Principal/Senior Engineer Software - SaaS Data Security (Cortex Cloud)",
       "first_seen": "2026-11-02T00:30:53.616109+00:00"
-    },
-    "JR-023892": {
-      "title": "Principal DevOps Engineer (DexEx Platform)",
-      "first_seen": "2026-10-29T18:22:32.223569+00:00"
     },
     "JR-023899": {
       "title": "Director Software Engineering - Secure Cloud Access (Idira- B7))",
       "first_seen": "2026-10-29T18:22:32.223569+00:00"
     },
-    "JR-023380": {
-      "title": "Principal Engineer Software - Unified Asset Inventory(Cortex)",
-      "first_seen": "2026-10-28T12:37:13.861163+00:00"
-    },
     "JR-018092": {
       "title": "Senior Staff Software Engineer (Secure Agentic AI - Be'er Sheva)",
       "first_seen": "2026-10-27T00:20:36.307189+00:00"
     },
-    "JR-021196": {
-      "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
-      "first_seen": "2026-08-27T14:03:31.447390+00:00"
-    },
-    "JR-023576": {
-      "title": "Senior Product Manager, Privileged Access Management (PAM) Self-Hosted (Idira)",
-      "first_seen": "2026-10-25T11:10:18.626870+00:00"
-    },
     "JR-023785": {
       "title": "Sr Staff Engineer Software (Cortex R&D Operation)",
       "first_seen": "2026-10-21T21:31:27.258320+00:00"
-    },
-    "JR-016993": {
-      "title": "Senior Product Manager- Application Security (Cortex Cloud)",
-      "first_seen": "2026-10-21T17:02:52.821561+00:00"
     },
     "JR-022256": {
       "title": "Senior DevOps Engineer  - Backend Infrastructure Team (Cortex)",
@@ -231,10 +323,6 @@
       "title": "Senior AI Engineer (Cortex XSOAR/XSIAM)",
       "first_seen": "2026-08-18T22:29:25.523407+00:00"
     },
-    "JR-023790": {
-      "title": "Principal/Senior Software Engineer (CIEM)",
-      "first_seen": "2026-10-21T11:36:48.090516+00:00"
-    },
     "JR-022238": {
       "title": "Technical Product Engineer (Cortex-Cloud)",
       "first_seen": "2026-09-22T16:46:16.003215+00:00"
@@ -254,14 +342,6 @@
     "JR-023267": {
       "title": "Principal Data Scientist -  Agent Team (Cortex)",
       "first_seen": "2026-10-11T12:36:12.454072+00:00"
-    },
-    "JR-022983": {
-      "title": "Senior Lead, Cortex Communications",
-      "first_seen": "2026-10-19T12:52:15.536816+00:00"
-    },
-    "JR-022570": {
-      "title": "Senior Software Engineer - Data Pipelines (Cortex)",
-      "first_seen": "2026-10-18T20:27:50.134529+00:00"
     },
     "JR-023586": {
       "title": "Senior Staff DevOps Engineer",
@@ -283,25 +363,9 @@
       "title": "Principal Automation Engineer (Data Security)",
       "first_seen": "2026-10-08T10:21:48.799245+00:00"
     },
-    "JR-023339": {
-      "title": "Principal Product Manager- Agentic Browser (PB)",
-      "first_seen": "2026-10-08T18:46:43.503762+00:00"
-    },
-    "JR-020385": {
-      "title": "Senior Staff Software Engineer (Idira Data & AI Platform)",
-      "first_seen": "2026-10-06T15:50:16.417807+00:00"
-    },
     "JR-021730": {
       "title": "C++ Developer - macOS Platform Engineer (Cortex XDR)",
       "first_seen": "2026-10-04T18:36:01.844335+00:00"
-    },
-    "JR-022741": {
-      "title": "Principal Software Engineer for SaaS (SIA for Databases)- Idira",
-      "first_seen": "2026-09-29T12:38:07.452362+00:00"
-    },
-    "JR-023106": {
-      "title": "Backend Team Manager -AppSec (Cortex Cloud)",
-      "first_seen": "2026-09-28T13:38:07.548603+00:00"
     },
     "JR-022236": {
       "title": "Senior Product Manager (Cortex XDR)",
@@ -315,49 +379,13 @@
       "title": "Principal Engineer Software- Backend Infra (Cortex)",
       "first_seen": "2026-09-24T17:00:04.643789+00:00"
     },
-    "JR-022742": {
-      "title": "Senior / Principal Angular Frontend Engineer (Cortex Platform - AgentiX)",
-      "first_seen": "2026-09-23T16:42:31.313162+00:00"
-    },
-    "JR-022341": {
-      "title": "Sr Principal Software Architect (Idira- Secure Infrastructure Access)",
-      "first_seen": "2026-09-17T16:47:40.611936+00:00"
-    },
     "JR-020565": {
       "title": "Principal / Sr. Principal Security Research - Advanced Cyber Research (Cortex)",
       "first_seen": "2026-09-22T11:24:08.052008+00:00"
     },
-    "JR-021385": {
-      "title": "Senior Angular Frontend Engineer - Email Security (Cortex)",
-      "first_seen": "2026-09-17T21:14:08.378823+00:00"
-    },
-    "JR-018846": {
-      "title": "Sr Manager, Product Management (Cortex ,XSOAR/XSIAM)",
-      "first_seen": "2026-08-23T09:01:22.409577+00:00"
-    },
-    "JR-020030": {
-      "title": "Manager, SW Engineering- Authentication Team (Idira)",
-      "first_seen": "2026-08-23T12:54:49.993458+00:00"
-    },
-    "JR-020211": {
-      "title": "Sr Staff Engineer Software- Identity SSO (Idira)",
-      "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
-    "JR-020087": {
-      "title": "Principal Engineer Software- Authentication Team (Idira)",
-      "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
     "JR-020210": {
       "title": "Principal Software Engineer – Identity SSO (Idira)",
       "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
-    "JR-021261": {
-      "title": "Sr. Principal AI Researcher, AI Transformation",
-      "first_seen": "2026-09-16T16:40:48.733790+00:00"
-    },
-    "JR-021900": {
-      "title": "Software Engineering Manager, Idira Platform Services, Idira Platform Services",
-      "first_seen": "2026-09-15T11:34:07.673982+00:00"
     },
     "JR-021785": {
       "title": "Principal Windows Low-Level Dev (Cortex XDR)",
@@ -391,24 +419,8 @@
       "title": "Principal Software Engineer Data Platform ( Cortex)",
       "first_seen": "2026-08-19T06:57:01.815036+00:00"
     },
-    "JR-017959": {
-      "title": "Senior / Principal Security Research - Agent ML Team (Cortex)",
-      "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
-    "JR-018849": {
-      "title": "Sr. Product Manager, Technology Alliances",
-      "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
     "JR-020077": {
       "title": "Principal Software Engineer (Directory Services)",
-      "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
-    "JR-019543": {
-      "title": "Principal/ Senior Backend Engineer - Data Classification",
-      "first_seen": "2026-08-18T22:29:25.523407+00:00"
-    },
-    "JR-018160": {
-      "title": "Principal Software Engineer (Secure Agentic AI) - Petach Tikva \\ Be'er Sheva",
       "first_seen": "2026-08-18T22:29:25.523407+00:00"
     },
     "JR-019263": {
@@ -417,10 +429,6 @@
     },
     "JR-019267": {
       "title": "Sr. Product Manager (Cortex Platform)",
-      "first_seen": "2026-08-23T09:01:22.409577+00:00"
-    },
-    "JR-019631": {
-      "title": "Senior/Principal Security Researcher - Windows EDR (Cortex - XDR)",
       "first_seen": "2026-08-23T09:01:22.409577+00:00"
     },
     "JR-018899": {
@@ -440,5 +448,5 @@
       "first_seen": "2026-08-23T09:01:22.409577+00:00"
     }
   },
-  "last_board_total": 110
+  "last_board_total": 113
 }
