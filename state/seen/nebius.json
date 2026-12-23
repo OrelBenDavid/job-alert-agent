@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.594653+00:00",
-  "last_count": 58,
+  "last_success": "2026-12-23T13:31:48.788386+00:00",
+  "last_count": 55,
   "consecutive_failures": 0,
   "jobs": {
     "4965522101": {
@@ -26,14 +26,6 @@
     "4918986101": {
       "title": "Detection & Response Engineer",
       "first_seen": "2026-11-28T17:28:03.910679+00:00"
-    },
-    "5010269101": {
-      "title": "DFIR Expert",
-      "first_seen": "2026-10-23T11:26:00.210998+00:00"
-    },
-    "4930968101": {
-      "title": "DFIR Lead",
-      "first_seen": "2026-08-18T19:28:34.654195+00:00"
     },
     "5072105101": {
       "title": "Director of Data",
@@ -99,10 +91,6 @@
       "title": "Regional Operational Excellence Manager EMEA",
       "first_seen": "2026-12-14T13:43:31.343288+00:00"
     },
-    "5085810101": {
-      "title": "Security Analyst - Tier 1",
-      "first_seen": "2026-12-22T16:36:48.570688+00:00"
-    },
     "4942986101": {
       "title": "Security Analyst - Tier 3",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
@@ -135,13 +123,13 @@
       "title": "Senior Backend Engineer",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
     },
-    "5009601101": {
-      "title": "Senior Customer AI Engineer - Token Factory",
-      "first_seen": "2026-10-30T09:51:47.480406+00:00"
-    },
     "5000504101": {
       "title": "Senior Customer AI Engineer - Token Factory",
       "first_seen": "2026-10-09T18:17:00.437800+00:00"
+    },
+    "5009601101": {
+      "title": "Senior Customer AI Engineer - Token Factory",
+      "first_seen": "2026-10-30T09:51:47.480406+00:00"
     },
     "4724503101": {
       "title": "Senior Data Engineer",
@@ -236,5 +224,5 @@
       "first_seen": "2026-10-21T17:02:52.811980+00:00"
     }
   },
-  "last_board_total": 313
+  "last_board_total": 309
 }

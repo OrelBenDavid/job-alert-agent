@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.734156+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-23T13:31:48.834755+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "88.E47": {
@@ -38,11 +38,7 @@
     "04.47A": {
       "title": "Product Manager",
       "first_seen": "2026-10-20T14:14:49.902223+00:00"
-    },
-    "DB.47E": {
-      "title": "Senior Technical Artist",
-      "first_seen": "2026-11-04T14:18:43.155978+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 11
 }

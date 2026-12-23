@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.750018+00:00",
-  "last_count": 11,
+  "last_success": "2026-12-23T13:31:48.860844+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "11.674": {
@@ -27,10 +27,6 @@
       "title": "Product Marketing Manager",
       "first_seen": "2026-12-22T16:36:49.116024+00:00"
     },
-    "CD.67C": {
-      "title": "QA Automation Team Lead - AI-Driven platform",
-      "first_seen": "2026-12-21T14:52:12.009605+00:00"
-    },
     "49.F42": {
       "title": "Security Data  Analyst",
       "first_seen": "2026-12-22T16:36:49.116024+00:00"
@@ -48,5 +44,5 @@
       "first_seen": "2026-11-16T19:29:33.255806+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 16
 }

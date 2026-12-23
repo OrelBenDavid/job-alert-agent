@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-23T05:44:38.545112+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-23T13:31:48.751807+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "4668007006": {
       "title": "Senior AI Backend Engineer",
       "first_seen": "2026-12-20T11:55:31.719462+00:00"
+    },
+    "4738126006": {
+      "title": "Senior Cyber Defense Engineer",
+      "first_seen": "2026-12-23T13:31:48.751807+00:00"
     },
     "4699279006": {
       "title": "Senior Data Scientist - AI Research & Reliability",
@@ -24,5 +28,5 @@
       "first_seen": "2026-11-11T19:29:47.817810+00:00"
     }
   },
-  "last_board_total": 64
+  "last_board_total": 65
 }

@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-12-23T05:44:38.546397+00:00",
-  "last_count": 14,
+  "last_success": "2026-12-23T13:31:48.753637+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
     "57.578": {
       "title": "Content Creator & UGC Specialist",
       "first_seen": "2026-11-18T20:20:40.881703+00:00"
-    },
-    "F6.B68": {
-      "title": "Creative Strategist",
-      "first_seen": "2026-10-29T18:22:31.226215+00:00"
     },
     "1F.578": {
       "title": "Customer Experience Specialist",
@@ -60,5 +56,5 @@
       "first_seen": "2026-09-28T21:11:02.396696+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 13
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.551838+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-23T13:31:48.761315+00:00",
+  "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
     "D2.47B": {
@@ -31,14 +31,10 @@
       "title": "Software QA Engineer",
       "first_seen": "2026-12-21T14:52:11.899168+00:00"
     },
-    "66.574": {
-      "title": "SW QA Engineer",
-      "first_seen": "2026-11-17T15:51:27.211246+00:00"
-    },
     "17.67D": {
       "title": "SW QA student",
       "first_seen": "2026-12-09T20:32:20.344365+00:00"
     }
   },
-  "last_board_total": 31
+  "last_board_total": 30
 }

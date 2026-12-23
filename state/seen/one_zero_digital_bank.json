@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-23T05:44:38.599836+00:00",
+  "last_success": "2026-12-23T13:31:48.795194+00:00",
   "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
@@ -10,6 +10,10 @@
     "62.77F": {
       "title": "Backend Developer – Credit Decision Systems",
       "first_seen": "2026-12-21T14:52:11.939292+00:00"
+    },
+    "F5.77C": {
+      "title": "Backend Team Lead - Securities Trading",
+      "first_seen": "2026-12-22T16:36:48.582807+00:00"
     },
     "69.677": {
       "title": "CISO",
@@ -26,10 +30,6 @@
     "C9.763": {
       "title": "Data Engineering Team Leader",
       "first_seen": "2026-10-13T16:52:25.862063+00:00"
-    },
-    "F5.77C": {
-      "title": "Engineering Team Lead - Securities Trading",
-      "first_seen": "2026-12-22T16:36:48.582807+00:00"
     },
     "2B.47D": {
       "title": "Marketing Automation & GTM Specialist",

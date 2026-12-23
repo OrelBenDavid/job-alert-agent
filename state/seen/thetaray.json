@@ -1,16 +1,12 @@
 {
-  "last_success": "2026-12-23T05:44:38.737180+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-23T13:31:48.841874+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
   "jobs": {
-    "A5.479": {
-      "title": "Senior Global Bookkeeper",
-      "first_seen": "2026-10-22T17:01:56.155354+00:00"
-    },
     "C5.470": {
       "title": "Senior Global Bookkeeper  & Payroll Accountant",
       "first_seen": "2026-10-22T17:01:56.155354+00:00"
     }
   },
-  "last_board_total": 11
+  "last_board_total": 10
 }

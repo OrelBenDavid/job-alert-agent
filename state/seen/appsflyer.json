@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.513251+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-23T13:31:48.693062+00:00",
+  "last_count": 19,
   "consecutive_failures": 0,
   "jobs": {
     "8394076002": {
@@ -22,10 +22,6 @@
     "8805502002": {
       "title": "Commission Analyst",
       "first_seen": "2026-09-17T16:47:40.497983+00:00"
-    },
-    "8695882002": {
-      "title": "DevOps Platform Engineer",
-      "first_seen": "2026-10-28T20:11:58.034858+00:00"
     },
     "8883285002": {
       "title": "Product Partnerships Lead- 2930",
@@ -63,13 +59,13 @@
       "title": "Senior PR&D Program Manager",
       "first_seen": "2026-09-30T09:34:02.251844+00:00"
     },
-    "8985231002": {
-      "title": "Senior Product Manager",
-      "first_seen": "2026-12-15T11:56:50.291133+00:00"
-    },
     "8938973002": {
       "title": "Senior Product Manager",
       "first_seen": "2026-11-12T19:47:36.812045+00:00"
+    },
+    "8985231002": {
+      "title": "Senior Product Manager",
+      "first_seen": "2026-12-15T11:56:50.291133+00:00"
     },
     "8852064002": {
       "title": "Senior Software Engineer",
@@ -84,5 +80,5 @@
       "first_seen": "2026-10-05T21:57:14.670358+00:00"
     }
   },
-  "last_board_total": 44
+  "last_board_total": 43
 }

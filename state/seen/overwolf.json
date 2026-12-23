@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.601562+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-23T13:31:48.797484+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "FC.37D": {
@@ -19,10 +19,6 @@
       "title": "Forward Deployed Specialist - Kiteline",
       "first_seen": "2026-11-26T16:44:07.752457+00:00"
     },
-    "2A.27B": {
-      "title": "Operations Manager",
-      "first_seen": "2026-09-14T12:31:04.094113+00:00"
-    },
     "A2.775": {
       "title": "QA & Automation Specialist",
       "first_seen": "2026-12-21T22:28:39.902762+00:00"
@@ -32,5 +28,5 @@
       "first_seen": "2026-12-09T20:32:20.406811+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 10
 }

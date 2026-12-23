@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.739224+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-23T13:31:48.844313+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "8916714002": {
@@ -26,11 +26,7 @@
     "8902101002": {
       "title": "Senior Full Stack Engineer (BE Oriented)",
       "first_seen": "2026-12-11T05:43:31.252129+00:00"
-    },
-    "7565350002": {
-      "title": "Senior Mobile SDK Engineer",
-      "first_seen": "2026-08-13T11:24:41.078385+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 11
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.533056+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-23T13:31:48.728858+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "8245889": {
@@ -14,11 +14,7 @@
     "8484543": {
       "title": "Enterprise Sales Engineer - Israel",
       "first_seen": "2026-12-15T11:56:50.339386+00:00"
-    },
-    "7297575": {
-      "title": "Strategic Account Executive - Israel",
-      "first_seen": "2026-10-16T16:30:21.522831+00:00"
     }
   },
-  "last_board_total": 391
+  "last_board_total": 387
 }

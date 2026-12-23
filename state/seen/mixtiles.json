@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.590352+00:00",
-  "last_count": 11,
+  "last_success": "2026-12-23T13:31:48.778073+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "8916613002": {
@@ -39,6 +39,10 @@
       "title": "Operations Manager, Oasis",
       "first_seen": "2026-11-23T12:10:00.630316+00:00"
     },
+    "8998598002": {
+      "title": "Physical Product Engineer",
+      "first_seen": "2026-12-23T13:31:48.778073+00:00"
+    },
     "5315164002": {
       "title": "Senior Full Stack Engineer",
       "first_seen": "2026-10-05T14:24:12.488956+00:00"
@@ -48,5 +52,5 @@
       "first_seen": "2026-08-18T19:28:26.423735+00:00"
     }
   },
-  "last_board_total": 11
+  "last_board_total": 12
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.524080+00:00",
-  "last_count": 12,
+  "last_success": "2026-12-23T13:31:48.706253+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "70.F65": {
@@ -31,10 +31,6 @@
       "title": "HW Board Design Engineer",
       "first_seen": "2026-11-26T16:44:07.628568+00:00"
     },
-    "59.668": {
-      "title": "Mechanical Design Engineer (R&D)",
-      "first_seen": "2026-08-13T11:24:10.811891+00:00"
-    },
     "E5.073": {
       "title": "Product Engineering",
       "first_seen": "2026-08-19T10:21:23.599750+00:00"
@@ -52,5 +48,5 @@
       "first_seen": "2026-11-16T19:29:33.058601+00:00"
     }
   },
-  "last_board_total": 26
+  "last_board_total": 21
 }

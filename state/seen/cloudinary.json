@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-23T05:44:38.526639+00:00",
+  "last_success": "2026-12-23T13:31:48.716494+00:00",
   "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
@@ -24,7 +24,7 @@
       "first_seen": "2026-12-13T21:15:46.005910+00:00"
     },
     "a3d26afd-4a4f-4f74-9b54-2f7fcf7ee04b": {
-      "title": "Staff Backend Engineer - Accounts",
+      "title": "Senior Backend Engineer - Accounts",
       "first_seen": "2026-11-25T19:06:15.870695+00:00"
     }
   },

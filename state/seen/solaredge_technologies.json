@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.714906+00:00",
-  "last_count": 32,
+  "last_success": "2026-12-23T13:31:48.829575+00:00",
+  "last_count": 34,
   "consecutive_failures": 0,
   "jobs": {
     "22.A6A": {
@@ -38,6 +38,10 @@
     "F2.B65": {
       "title": "Embedded Infrastructure Engineer",
       "first_seen": "2026-08-13T11:24:41.058684+00:00"
+    },
+    "7C.C62": {
+      "title": "Embedded Software Engineer",
+      "first_seen": "2026-12-23T13:31:48.829575+00:00"
     },
     "DB.270": {
       "title": "Embedded Software Engineer",
@@ -115,6 +119,10 @@
       "title": "Subsidiaries Assistant Controller",
       "first_seen": "2026-11-26T16:44:07.804235+00:00"
     },
+    "20.D6B": {
+      "title": "Technical Hardware Project Manager",
+      "first_seen": "2026-12-23T13:31:48.829575+00:00"
+    },
     "7A.671": {
       "title": "Technical Service Engineer - Tier 3",
       "first_seen": "2026-12-17T12:47:34.796979+00:00"
@@ -132,5 +140,5 @@
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     }
   },
-  "last_board_total": 98
+  "last_board_total": 101
 }

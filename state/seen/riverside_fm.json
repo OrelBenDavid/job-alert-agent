@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-23T05:44:38.659674+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-23T13:31:48.819010+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "3E.576": {
       "title": "Backend Platform Engineer",
       "first_seen": "2026-11-26T16:44:07.777077+00:00"
+    },
+    "96.77A": {
+      "title": "Billing Operations Manager",
+      "first_seen": "2026-12-23T13:31:48.819010+00:00"
     },
     "00.67D": {
       "title": "Chief Information Security Officer (CISO)",
@@ -40,5 +44,5 @@
       "first_seen": "2026-09-27T11:52:38.240037+00:00"
     }
   },
-  "last_board_total": 24
+  "last_board_total": 25
 }

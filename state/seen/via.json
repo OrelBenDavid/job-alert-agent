@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.742893+00:00",
-  "last_count": 23,
+  "last_success": "2026-12-23T13:31:48.849052+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
     "8986373002": {
@@ -87,14 +87,10 @@
       "title": "Student Position - Legal Operations Internship",
       "first_seen": "2026-12-11T05:43:31.259230+00:00"
     },
-    "8931528002": {
-      "title": "Technical Project Manager",
-      "first_seen": "2026-11-06T16:42:06.499984+00:00"
-    },
     "8966807002": {
       "title": "Technical Support Specialist",
       "first_seen": "2026-12-02T15:00:58.920786+00:00"
     }
   },
-  "last_board_total": 183
+  "last_board_total": 182
 }

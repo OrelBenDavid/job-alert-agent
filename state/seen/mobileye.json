@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.591375+00:00",
-  "last_count": 96,
+  "last_success": "2026-12-23T13:31:48.782637+00:00",
+  "last_count": 82,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -43,10 +43,6 @@
       "title": "ASIC Design CAD Engineer",
       "first_seen": "2026-11-02T21:39:34.126367+00:00"
     },
-    "b2d82205-1d0a-4fbd-be32-1e77efa22c76": {
-      "title": "ATE & Manufacturing Engineer",
-      "first_seen": "2026-10-06T15:50:16.377509+00:00"
-    },
     "73a2fc5d-ed55-4bd5-b421-ba40955d8247": {
       "title": "Backend Team Lead - REM Engineering",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -55,13 +51,9 @@
       "title": "C++ Embedded Software Team Leader",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
-    "1e12a744-eebb-45a4-b4e0-22555c82e0c2": {
-      "title": "Data & ML Engineer",
-      "first_seen": "2026-12-16T16:59:41.161371+00:00"
-    },
-    "07c5bebe-b37c-4ae9-bcd3-bbe727b75a6c": {
-      "title": "Data Engineering Developer",
-      "first_seen": "2026-12-11T05:43:31.182202+00:00"
+    "da962759-96d7-4810-9927-351ecc4b6ceb": {
+      "title": "Cyber Security Solution Architect",
+      "first_seen": "2026-12-23T13:31:48.782637+00:00"
     },
     "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
       "title": "Data Operations Engineer",
@@ -111,10 +103,6 @@
       "title": "Director of Release Management",
       "first_seen": "2026-11-18T20:20:40.909411+00:00"
     },
-    "a41a5d95-0bfa-4e5d-a6b8-5345016439bc": {
-      "title": "Embedded Real-Time Software Engineer",
-      "first_seen": "2026-12-14T13:43:31.323130+00:00"
-    },
     "4fc5e86f-bbb1-49f3-8e80-26701a41f106": {
       "title": "Execution Manager for 3D Perception",
       "first_seen": "2026-12-17T12:47:34.734574+00:00"
@@ -163,14 +151,6 @@
       "title": "Experienced Physical Design Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "791a4827-bd3e-4942-9e72-b00176e0334c": {
-      "title": "Experienced SoC Verification Engineer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "d41387e9-f9c3-4a72-8f4b-8ecfad129907": {
-      "title": "Experienced SoC Verification Engineer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
     "78d2b642-98cd-4eeb-893f-3662c46ae13c": {
       "title": "Experienced Software Engineer - Data Systems & Tools",
       "first_seen": "2026-10-12T21:12:11.890194+00:00"
@@ -183,29 +163,25 @@
       "title": "Experienced Validation Engineer",
       "first_seen": "2026-11-18T00:53:02.709377+00:00"
     },
-    "15ecbd22-fd82-431c-93ff-2ece2caf808e": {
-      "title": "Experienced Verification Engineer",
-      "first_seen": "2026-08-23T09:01:22.333835+00:00"
-    },
-    "290558a5-2d4b-459d-9739-28cd904b7d6c": {
-      "title": "Hardware Team Lead",
-      "first_seen": "2026-10-01T12:58:35.309410+00:00"
-    },
     "4d129447-0cad-4b11-9825-e86b8fe09e47": {
       "title": "High-Speed Hardware Design - Technical Lead",
       "first_seen": "2026-08-16T12:53:50.849516+00:00"
-    },
-    "0fda07a5-aa04-431b-9eb1-a1f92f1c6884": {
-      "title": "IT & Multimedia Support Specialist",
-      "first_seen": "2026-11-25T08:08:23.452705+00:00"
     },
     "fffb9601-ec01-4f84-b021-905146110b25": {
       "title": "IT DevOps Team Lead",
       "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
-    "d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
-      "title": "IT Support Specialist",
-      "first_seen": "2026-12-09T20:32:20.374765+00:00"
+    "a72f52ff-0e16-48dc-893b-a45e62c4a443": {
+      "title": "IT Procurement and Budget Coordinator",
+      "first_seen": "2026-12-23T13:31:48.782637+00:00"
+    },
+    "dcc325d9-39cb-4c8d-bd60-7accbd60e891": {
+      "title": "IT Procurement and Budget Coordinator",
+      "first_seen": "2026-12-23T13:31:48.782637+00:00"
+    },
+    "ead24f46-ca30-46ff-bd04-2f19489cd7fd": {
+      "title": "IT Procurement and Budget Coordinator",
+      "first_seen": "2026-12-23T13:31:48.782637+00:00"
     },
     "19f2bd7b-2a34-416f-8e04-cdee78e84d55": {
       "title": "Junior DFT Engineer",
@@ -214,6 +190,10 @@
     "618a3df6-c072-4688-b518-bd9bef588a88": {
       "title": "Junior DFT Engineer",
       "first_seen": "2026-12-14T13:43:31.323130+00:00"
+    },
+    "3c50dbb9-0832-4fb6-8f35-0b8a618c11db": {
+      "title": "Junior Release Integrator",
+      "first_seen": "2026-12-23T13:31:48.782637+00:00"
     },
     "459dcdea-8e2e-4f7c-a25b-efcb348b4c8f": {
       "title": "Linux System Administrator",
@@ -242,10 +222,6 @@
     "570619b3-b8ec-478c-916a-04c588feb434": {
       "title": "Physical Design Expert",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "9d4bd6c6-0545-46d9-ae8e-9cac047c5063": {
-      "title": "Production Worker",
-      "first_seen": "2026-11-24T02:06:09.953477+00:00"
     },
     "f4c63464-9fcc-40ed-b9fd-a21d815cfdd9": {
       "title": "R&D Lifecycle & Process Management",
@@ -283,10 +259,6 @@
       "title": "Senior Algorithm Engineer - Objects Perception",
       "first_seen": "2026-08-13T09:40:45.264644+00:00"
     },
-    "ee246ef1-c9ae-4a05-ad95-ad37a744db48": {
-      "title": "Senior C Software Engineer",
-      "first_seen": "2026-09-14T12:31:04.081629+00:00"
-    },
     "0d17f0b5-29db-4e7e-8688-08f69d91ad0f": {
       "title": "Senior Data & ML Engineer - 3D Perception Team",
       "first_seen": "2026-12-09T20:32:20.374765+00:00"
@@ -323,57 +295,29 @@
       "title": "Senior Network System Architect",
       "first_seen": "2026-11-10T19:36:40.201189+00:00"
     },
-    "b5f72105-89cb-49a4-ac8a-2422a6142db1": {
-      "title": "Senior Signal Processing Algorithm Developer",
-      "first_seen": "2026-11-26T16:44:07.724783+00:00"
-    },
-    "5479c1db-253f-4497-8367-4a10c702fd67": {
-      "title": "Senior System Architect",
-      "first_seen": "2026-12-22T16:36:48.564764+00:00"
-    },
-    "ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5": {
-      "title": "Senior System Architect",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
     "72b82d00-3d08-499b-84ca-c90b12db479d": {
       "title": "Senior Technical Project Manager (Autonomous Driving)",
       "first_seen": "2026-11-30T22:19:42.465181+00:00"
-    },
-    "7418fbe2-8467-4389-b43b-2ae50ef57815": {
-      "title": "Senior Verification Engineer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "7494fc97-906c-4ebd-a862-1b6995b82765": {
-      "title": "Senior Verification Engineer",
-      "first_seen": "2026-08-23T09:01:22.333835+00:00"
     },
     "5340f213-feba-4edf-ae92-46d53b86867e": {
       "title": "Signal Integrity Engineer",
       "first_seen": "2026-12-21T14:52:11.922291+00:00"
     },
-    "2a817378-710e-43df-929b-a53ce94f1daa": {
-      "title": "Software Developer",
-      "first_seen": "2026-12-09T20:32:20.374765+00:00"
-    },
-    "c57aff9f-88fb-4fa2-b970-60c59a16b58b": {
-      "title": "Software Developer",
-      "first_seen": "2026-12-08T18:02:22.036040+00:00"
-    },
     "020c7ce6-e22e-4999-ad1d-5c4816334ddd": {
       "title": "Software Engineer - AI & Algorithm Validation",
       "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
-    "24b128d9-342e-4127-9dac-cde79f0a8652": {
-      "title": "Technical Program Manager",
-      "first_seen": "2026-11-19T11:25:49.487584+00:00"
-    },
     "a0f7bc46-fd68-481a-a646-46c2a943e031": {
-      "title": "Technical Project Manager - EPGSW",
+      "title": "Technical Project Manager",
       "first_seen": "2026-10-07T13:08:47.179245+00:00"
     },
     "e54024e2-45ed-482c-a777-251f602d6484": {
-      "title": "Technical Project Manager - EPGSW",
+      "title": "Technical Project Manager",
       "first_seen": "2026-10-04T18:36:01.832073+00:00"
+    },
+    "d8277a1c-bb21-4473-85c6-e9ae35c0f9d3": {
+      "title": "Technical Project Manager- AV",
+      "first_seen": "2026-12-23T13:31:48.782637+00:00"
     },
     "0dfdcb44-5d96-4700-bd9a-c89eeeef1061": {
       "title": "US ADAS/AD Business Development Manager - Relocation to Detroit",
@@ -388,5 +332,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 111
+  "last_board_total": 89
 }

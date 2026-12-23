@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.537399+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-23T13:31:48.734693+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "43.470": {
@@ -10,6 +10,10 @@
     "22.F6B": {
       "title": "BIM Modeler",
       "first_seen": "2026-08-13T11:24:19.185292+00:00"
+    },
+    "C6.770": {
+      "title": "Computer Vision Engineer",
+      "first_seen": "2026-12-23T13:31:48.734693+00:00"
     },
     "FE.47C": {
       "title": "Junior BIM Modeler",
@@ -28,5 +32,5 @@
       "first_seen": "2026-11-14T17:53:41.199391+00:00"
     }
   },
-  "last_board_total": 21
+  "last_board_total": 22
 }

@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-23T05:44:38.527489+00:00",
+  "last_success": "2026-12-23T13:31:48.717786+00:00",
   "last_count": 51,
   "consecutive_failures": 0,
   "jobs": {
@@ -35,6 +35,10 @@
       "title": "Client Partner",
       "first_seen": "2026-12-09T20:32:20.298118+00:00"
     },
+    "86.777": {
+      "title": "Cloud Project Manager",
+      "first_seen": "2026-12-23T13:31:48.717786+00:00"
+    },
     "DE.27A": {
       "title": "DevOps Engineer",
       "first_seen": "2026-10-09T01:08:59.421613+00:00"
@@ -46,10 +50,6 @@
     "EA.37E": {
       "title": "DevOps Team Lead",
       "first_seen": "2026-10-09T01:08:59.421613+00:00"
-    },
-    "6E.47E": {
-      "title": "DevOps Tech Lead- Cloud Security",
-      "first_seen": "2026-11-08T10:06:45.174906+00:00"
     },
     "B5.778": {
       "title": "Forward Deployed Engineer (FDE)",
@@ -208,5 +208,5 @@
       "first_seen": "2026-10-12T21:12:11.505587+00:00"
     }
   },
-  "last_board_total": 131
+  "last_board_total": 136
 }

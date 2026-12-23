@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.535074+00:00",
-  "last_count": 47,
+  "last_success": "2026-12-23T13:31:48.731567+00:00",
+  "last_count": 46,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -171,10 +171,6 @@
       "title": "System Validation Engineer",
       "first_seen": "2026-09-08T16:30:33.513102+00:00"
     },
-    "D1.471": {
-      "title": "Tactical Buyer",
-      "first_seen": "2026-10-15T16:47:46.909683+00:00"
-    },
     "81.67A": {
       "title": "Talent Acquisition Specialist",
       "first_seen": "2026-12-03T19:27:16.004940+00:00"
@@ -192,5 +188,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 60
+  "last_board_total": 59
 }

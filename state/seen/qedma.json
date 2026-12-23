@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-23T05:44:38.653416+00:00",
+  "last_success": "2026-12-23T13:31:48.812600+00:00",
   "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
+    "E5.772": {
+      "title": "Bookkeeper & Payroll Specialist",
+      "first_seen": "2026-12-23T13:31:48.812600+00:00"
+    },
     "F4.474": {
       "title": "Senior Backend Engineer",
       "first_seen": "2026-10-21T17:02:54.100212+00:00"
@@ -18,10 +22,6 @@
     "70.576": {
       "title": "Senior Quantum Researcher (Optimization)",
       "first_seen": "2026-11-12T19:47:37.729922+00:00"
-    },
-    "EC.078": {
-      "title": "Senior Software Engineer - Algorithms",
-      "first_seen": "2026-08-20T06:56:56.899705+00:00"
     }
   },
   "last_board_total": 6

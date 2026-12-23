@@ -1,16 +1,20 @@
 {
-  "last_success": "2026-12-23T05:44:38.735587+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-23T13:31:48.836700+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "D9.769": {
       "title": "AI Agents Engineer",
       "first_seen": "2026-08-20T06:56:59.895608+00:00"
     },
+    "06.772": {
+      "title": "Implementation Engineer",
+      "first_seen": "2026-12-23T13:31:48.836700+00:00"
+    },
     "00.361": {
       "title": "Sr Software Engineer",
       "first_seen": "2026-08-20T06:56:59.895608+00:00"
     }
   },
-  "last_board_total": 11
+  "last_board_total": 12
 }

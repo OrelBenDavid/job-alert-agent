@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-23T05:44:38.531998+00:00",
-  "last_count": 28,
+  "last_success": "2026-12-23T13:31:48.727229+00:00",
+  "last_count": 29,
   "consecutive_failures": 0,
   "jobs": {
+    "d712bc16-5e8e-479d-ac01-342edd0b0c96": {
+      "title": "Delivery Projects Manager",
+      "first_seen": "2026-12-23T13:31:48.727229+00:00"
+    },
     "3e6b46ef-3a45-41fa-bec7-338cb9683b82": {
       "title": "Director of Supply Chain",
       "first_seen": "2026-10-26T12:44:14.668705+00:00"
@@ -116,5 +120,5 @@
       "first_seen": "2026-11-08T10:06:45.229763+00:00"
     }
   },
-  "last_board_total": 38
+  "last_board_total": 39
 }

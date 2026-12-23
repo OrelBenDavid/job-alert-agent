@@ -1,7 +1,12 @@
 {
-  "last_success": "2026-12-23T05:44:38.649168+00:00",
-  "last_count": 0,
+  "last_success": "2026-12-23T13:31:48.808602+00:00",
+  "last_count": 1,
   "consecutive_failures": 0,
-  "jobs": {},
-  "last_board_total": 5
+  "jobs": {
+    "DC078FDE97": {
+      "title": "Lead Video Editor",
+      "first_seen": "2026-12-23T13:31:48.808602+00:00"
+    }
+  },
+  "last_board_total": 6
 }

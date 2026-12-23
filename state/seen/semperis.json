@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T05:44:38.663087+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-23T13:31:48.823555+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "3f94a301-ea11-457f-b98c-db36c6eb995e": {
@@ -23,14 +23,10 @@
       "title": "Devops Engineering Team Lead",
       "first_seen": "2026-11-17T15:51:27.295204+00:00"
     },
-    "71a75c54-c53c-41bc-bbae-4109f0858009": {
-      "title": "HR Generalist – Maternity Leave Replacement",
-      "first_seen": "2026-11-01T13:07:06.593382+00:00"
-    },
     "3fcdfa95-56cf-4c43-af9a-800369258bfb": {
       "title": "Senior DevOps Engineer",
       "first_seen": "2026-12-03T19:27:16.150242+00:00"
     }
   },
-  "last_board_total": 19
+  "last_board_total": 18
 }
