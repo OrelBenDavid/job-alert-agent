@@ -33,6 +33,7 @@ import sys
 import requests
 from bs4 import BeautifulSoup
 
+import throttle
 from models import Job
 
 _HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; job-alert-bot/1.0)"}
@@ -354,7 +355,9 @@ def _fetch_html_descriptions(jobs: list[Job], cfg: dict, slug: str,
             break
 
         try:
-            response = session.get(_detail_url(job, cfg), timeout=_TIMEOUT)
+            url = _detail_url(job, cfg)
+            response = throttle.send(
+                url, lambda: session.get(url, timeout=_TIMEOUT))
             response.raise_for_status()
             raw = extract(response.text, cfg)
             enriched.append(dataclasses.replace(
