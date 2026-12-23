@@ -1175,10 +1175,19 @@ nor the Wix page produces that shape of string.
     changing, and raises if that never happens. A few wix postings show the
     placeholder permanently; those are logged and treated as outside Israel.
 
-**Workday is paced (2026-12-23).** All Workday tenants share one per-IP rate
-limit, and fetching 11 at once from a GitHub runner got ~10 of them a 429 on
-every run from 2026-11-14. They now run one at a time on their own worker,
-with a gap between requests and a bounded wait on 429 - see `src/throttle.py`.
+**Workday is checked from a PC, not from GitHub (2026-12-23).** From 2026-11-14
+about 10 of the 11 Workday companies got a 429 on every GitHub run. Pacing the
+requests (`src/throttle.py`) did not help there: one tenant was refused four
+times in a row across 105 seconds of waiting, while a home connection loads all
+11. So `check.yml` skips them (`JOB_ALERT_SKIP_PLATFORMS`) and a scheduled task
+on the user's PC runs `local/workday_check.py` every 3 hours while the PC is on.
+
+- Set up, or change the Telegram token: run `local/setup.ps1` in PowerShell.
+- It lives in `job-alert-workday` in the user's home folder, with its own clone
+  and `log.txt`. The token is stored encrypted for that Windows user.
+- It commits only Workday files under `state/seen/`, so it cannot conflict with
+  GitHub's runs. If the PC is off for long, the weekly health report shows those
+  companies as stale.
 
 ### Experience filter status
 
