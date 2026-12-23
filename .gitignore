@@ -4,3 +4,4 @@ __pycache__/
 *.tmp
 .venv/
 venv/
+state/run_partial.json

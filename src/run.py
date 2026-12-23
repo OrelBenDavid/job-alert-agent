@@ -28,6 +28,7 @@ import os
 import sys
 import time
 
+import state as state_module
 from profiles import load_enabled
 from fetchers import fetch_all
 from state import (process_company, seed_company, should_alert_failure,
@@ -61,6 +62,27 @@ def _fetch_budget_seconds() -> int:
                                          DEFAULT_FETCH_BUDGET_SECONDS)))
     except (TypeError, ValueError):
         return DEFAULT_FETCH_BUDGET_SECONDS
+
+
+def _platforms_from_env(name: str) -> set[str]:
+    return {p.strip() for p in os.environ.get(name, "").split(",") if p.strip()}
+
+
+def _platform_of(profile) -> str | None:
+    raw = getattr(profile, "raw", None) or {}
+    return (raw.get("api") or {}).get("platform")
+
+
+def _select_platforms(profiles: list, only: set[str], skip: set[str]) -> list:
+    """The companies this run is responsible for.
+
+    Workday refuses GitHub's servers, so those companies are checked from the
+    user's PC (local/workday_check.py) and skipped on GitHub. Skipping has to
+    be total - no fetch, no failure count, no state write - because the PC owns
+    those state files and two writers would conflict on every push."""
+    return [p for p in profiles
+            if (not only or _platform_of(p) in only)
+            and _platform_of(p) not in skip]
 
 
 def _needs_seed(slug: str) -> bool:
@@ -371,8 +393,18 @@ def _deliver(pending: list, previous_states: dict,
 
 
 def _run_normal() -> None:
+    only = _platforms_from_env("JOB_ALERT_ONLY_PLATFORMS")
+    skip = _platforms_from_env("JOB_ALERT_SKIP_PLATFORMS")
+
+    # A partial run stays off everything the main run owns: the Telegram
+    # command queue, the filter totals and the flood counter.
+    if only:
+        state_module.RUN_STATE_PATH = state_module.RUN_STATE_PATH.with_name(
+            "run_partial.json")
+
     try:
-        process_commands()
+        if not only:
+            process_commands()
     except Exception as e:
         # A Telegram error while processing commands must not prevent the
         # job check itself from running
@@ -384,6 +416,7 @@ def _run_normal() -> None:
         # Not sent to Telegram - a validation error is a bug in the
         # profile, not an operational event that needs Orel's immediate
         # attention. It'll show up in the run's logs.
+    profiles = _select_platforms(profiles, only, skip)
 
     # Built once for the whole run, from the settings file the bot itself
     # writes over Telegram. Only enabled filters are constructed, so an
@@ -529,7 +562,8 @@ def _run_normal() -> None:
                       f"{len(result.new_jobs)} new jobs suppressed")
 
     # Written after every company, so the counters cover the whole run.
-    save_stats(run_stats)
+    if not only:
+        save_stats(run_stats)
 
     # The denominator for the flood gate: every posting this run actually saw,
     # not just the new ones. Counted from the outcomes rather than from the

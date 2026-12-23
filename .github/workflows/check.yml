@@ -100,6 +100,10 @@ jobs:
           # Finishing early with some companies skipped is the better failure.
           JOB_ALERT_FETCH_BUDGET_SECONDS: "780"    # stop starting new fetches
           JOB_ALERT_COMPANY_BUDGET_SECONDS: "240"  # cap one company's page walk
+          # Workday answers GitHub's servers with 429 however slowly it is
+          # asked, so those companies are checked from a PC instead - see
+          # local/. Remove this line to bring them back here.
+          JOB_ALERT_SKIP_PLATFORMS: "workday"
           # *** JOB_ALERT_MAX_NEW_JOBS is deliberately NOT set here. ***
           #
           # It used to be "50", from the measured basis that a full run across

@@ -1,0 +1,6 @@
+# For the PC check only. Same pins as the main file, except playwright: its
+# 1.47 pin has no prebuilt dependencies for current Python versions, and here
+# it is only imported, never launched.
+requests==2.32.3
+beautifulsoup4==4.12.3
+playwright
