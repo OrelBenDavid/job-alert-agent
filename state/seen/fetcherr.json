@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T13:31:48.743571+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-23T18:03:49.947936+00:00",
+  "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
     "16.773": {
@@ -23,17 +23,9 @@
       "title": "Data Engineer",
       "first_seen": "2026-11-29T17:37:54.050930+00:00"
     },
-    "6D.473-9D.50A": {
-      "title": "Data Engineer",
-      "first_seen": "2026-11-29T17:37:54.050930+00:00"
-    },
     "1F.A5E": {
       "title": "Data Science Team Lead",
       "first_seen": "2026-08-13T11:24:25.510473+00:00"
-    },
-    "B5.079": {
-      "title": "Data Scientist",
-      "first_seen": "2026-08-17T07:09:57.462329+00:00"
     },
     "4F.57D": {
       "title": "Data Scientist Engineer",
@@ -84,5 +76,5 @@
       "first_seen": "2026-12-22T16:36:48.412285+00:00"
     }
   },
-  "last_board_total": 45
+  "last_board_total": 42
 }

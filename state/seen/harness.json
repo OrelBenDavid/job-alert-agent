@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T13:31:48.755569+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-23T18:03:49.999878+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "5198641007": {
@@ -38,11 +38,7 @@
     "5244440007": {
       "title": "Staff Security Analyst - GRC",
       "first_seen": "2026-09-21T23:59:59.941727+00:00"
-    },
-    "5249667007": {
-      "title": "Staff/Senior Software Engineer - Cloud Platform Engineering",
-      "first_seen": "2026-10-08T00:54:45.476320+00:00"
     }
   },
-  "last_board_total": 59
+  "last_board_total": 58
 }

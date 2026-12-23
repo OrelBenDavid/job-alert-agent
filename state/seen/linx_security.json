@@ -1,24 +1,36 @@
 {
-  "last_success": "2026-12-23T13:31:48.769802+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-23T18:03:50.013902+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
-    "5E.B67": {
+    "E6.773": {
       "title": "AI Engineer",
-      "first_seen": "2026-08-20T06:56:54.012511+00:00"
+      "first_seen": "2026-12-23T18:03:50.013902+00:00"
     },
-    "EF.277": {
+    "E6.771": {
+      "title": "Backend Engineer, Data Ingestion",
+      "first_seen": "2026-12-23T18:03:50.013902+00:00"
+    },
+    "E6.770": {
+      "title": "Backend Engineer, Data Platform",
+      "first_seen": "2026-12-23T18:03:50.013902+00:00"
+    },
+    "D6.77E": {
+      "title": "Backend Engineer, Real-time Access",
+      "first_seen": "2026-12-23T18:03:50.013902+00:00"
+    },
+    "E6.774": {
       "title": "Full Stack Engineer",
-      "first_seen": "2026-09-29T12:38:07.410322+00:00"
+      "first_seen": "2026-12-23T18:03:50.013902+00:00"
     },
     "37.66D": {
       "title": "Platform Engineer",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
     },
-    "0C.644": {
+    "E6.779": {
       "title": "Product Manager",
-      "first_seen": "2026-08-20T06:56:54.012511+00:00"
+      "first_seen": "2026-12-23T18:03:50.013902+00:00"
     }
   },
-  "last_board_total": 15
+  "last_board_total": 18
 }

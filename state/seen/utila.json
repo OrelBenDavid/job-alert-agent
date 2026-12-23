@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-23T13:31:48.847092+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-23T18:03:50.181400+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
+    "62.676": {
+      "title": "Legal Counsel, Commercial & Privacy",
+      "first_seen": "2026-12-23T18:03:50.181400+00:00"
+    },
     "37.A6E": {
       "title": "Principal Software Engineer, CTO Office",
       "first_seen": "2026-11-09T15:56:39.592939+00:00"
@@ -24,5 +28,5 @@
       "first_seen": "2026-08-20T06:56:59.901622+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 7
 }

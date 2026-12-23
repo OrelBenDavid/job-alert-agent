@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T13:31:48.688665+00:00",
-  "last_count": 33,
+  "last_success": "2026-12-23T18:03:49.847564+00:00",
+  "last_count": 32,
   "consecutive_failures": 0,
   "jobs": {
     "4876551101": {
@@ -26,10 +26,6 @@
     "4925761101": {
       "title": "Backend Tech Lead",
       "first_seen": "2026-08-23T09:01:19.731952+00:00"
-    },
-    "5085389101": {
-      "title": "Clinical Experts Team Lead",
-      "first_seen": "2026-12-21T14:52:11.840648+00:00"
     },
     "5075052101": {
       "title": "Customer Success Manager",
@@ -136,5 +132,5 @@
       "first_seen": "2026-11-05T17:16:52.278215+00:00"
     }
   },
-  "last_board_total": 44
+  "last_board_total": 43
 }

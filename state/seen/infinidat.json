@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-23T13:31:48.760138+00:00",
-  "last_count": 16,
+  "last_success": "2026-12-23T18:03:50.004310+00:00",
+  "last_count": 15,
   "consecutive_failures": 0,
   "jobs": {
     "32.D60": {
@@ -25,10 +25,6 @@
     },
     "BD.B6D": {
       "title": "In-direct Procurement Specialist",
-      "first_seen": "2026-08-20T06:56:54.012511+00:00"
-    },
-    "AE.C62": {
-      "title": "Interoperability Test Team Leader",
       "first_seen": "2026-08-20T06:56:54.012511+00:00"
     },
     "17.476": {
@@ -68,5 +64,5 @@
       "first_seen": "2026-11-22T11:00:36.982368+00:00"
     }
   },
-  "last_board_total": 34
+  "last_board_total": 33
 }
