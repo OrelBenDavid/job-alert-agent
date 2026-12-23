@@ -1,16 +1,28 @@
 {
-  "last_success": "2026-11-14T22:14:47.152120+00:00",
-  "last_count": 2,
-  "consecutive_failures": 94,
+  "last_success": "2026-12-23T20:33:30.025108+00:00",
+  "last_count": 5,
+  "consecutive_failures": 0,
   "jobs": {
-    "95.D6B": {
-      "title": "IT Service Specialist",
-      "first_seen": "2026-08-13T11:24:19.185292+00:00"
+    "5073515101": {
+      "title": "Application Security Architect",
+      "first_seen": "2026-12-23T20:33:30.025108+00:00"
     },
-    "04.07E": {
-      "title": "Senior Account Manager, Spanish Desk",
-      "first_seen": "2026-09-01T08:32:41.332608+00:00"
+    "5049545101": {
+      "title": "Consumer Behavior Expert / Analyst",
+      "first_seen": "2026-12-23T20:33:30.025108+00:00"
+    },
+    "5081356101": {
+      "title": "Product Design Group Lead – Foundation (Design Systems)",
+      "first_seen": "2026-12-23T20:33:30.025108+00:00"
+    },
+    "5074057101": {
+      "title": "Senior Product Designer",
+      "first_seen": "2026-12-23T20:33:30.025108+00:00"
+    },
+    "5015448101": {
+      "title": "Trading System Specialist",
+      "first_seen": "2026-12-23T20:33:30.025108+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 16
 }

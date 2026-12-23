@@ -1,16 +1,12 @@
 {
-  "last_success": "2026-10-30T00:45:41.541178+00:00",
-  "last_count": 2,
-  "consecutive_failures": 144,
+  "last_success": "2026-12-23T20:33:29.991026+00:00",
+  "last_count": 1,
+  "consecutive_failures": 0,
   "jobs": {
-    "4987103101": {
-      "title": "Senior Software Engineer, Agentic Team",
-      "first_seen": "2026-09-29T12:38:07.332687+00:00"
-    },
-    "4889244101": {
-      "title": "Senior Software Engineer, DevOps",
-      "first_seen": "2026-08-13T11:24:10.779334+00:00"
+    "https://careers.aiven.io/openings/10000002403": {
+      "title": "Senior Software Engineer - Israel",
+      "first_seen": "2026-12-23T20:33:29.991026+00:00"
     }
   },
-  "last_board_total": 44
+  "last_board_total": 49
 }

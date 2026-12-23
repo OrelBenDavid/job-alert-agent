@@ -1,88 +1,80 @@
 {
-  "last_success": "2026-12-14T13:43:31.345353+00:00",
-  "last_count": 20,
-  "consecutive_failures": 28,
+  "last_success": "2026-12-23T20:33:30.084253+00:00",
+  "last_count": 18,
+  "consecutive_failures": 0,
   "jobs": {
-    "63.A66": {
+    "8915576": {
+      "title": "מפעיל.ת מכונה- מחלקת הזרקה",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8893418": {
+      "title": "QC Support Technician",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8892412": {
+      "title": "Senior DevOps Engineer – Azure Infrastructure",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8887750": {
+      "title": "עובד/ת במחלקת תבניות",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8887166": {
+      "title": "טכנאי/ת אחזקה",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8846276": {
+      "title": "Product Manager – Water & Irrigation Systems",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8835111": {
+      "title": "ראש צוות הרכבות ידניות",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8834716": {
+      "title": "Maintenance Worker",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8817148": {
+      "title": "QC Support Technician",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8812691": {
+      "title": "Warehouse Worker",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8778010": {
+      "title": "Operator-Auto Assembly",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8777988": {
+      "title": "Warehouse Worker",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8777862": {
+      "title": "Technician",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
+    },
+    "8758803": {
       "title": "Electrician",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
     },
-    "89.D67": {
-      "title": "Executive Administrator",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
+    "8744297": {
+      "title": "מנהל/ת משמרת - אתר יפתח",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
     },
-    "AE.B62": {
-      "title": "Forklift Operator- Marlog",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
+    "8297632": {
+      "title": "טכנאי.ת תבניות- יפתח",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
     },
-    "90.E2A": {
-      "title": "Operator",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
+    "8263339": {
+      "title": "Quality Assurance-Extrusion",
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
     },
-    "E5.436": {
-      "title": "Operator",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "17.73C": {
-      "title": "Operator-Yiftah",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "B0.D6C": {
-      "title": "Quality Assurance",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "A8.E69": {
-      "title": "Quality Control-Injection",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "BF.865": {
+    "8181813": {
       "title": "Technician-Injection",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "66.B68": {
-      "title": "Treasury Lead",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "66.B68-BF.200": {
-      "title": "Treasury Lead",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "66.B68-BF.201": {
-      "title": "Treasury Lead",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "66.B68-BF.202": {
-      "title": "Treasury Lead",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "66.B68-BF.203": {
-      "title": "Treasury Lead",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "A2.B68": {
-      "title": "Warehouse Forklift",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "83.E67": {
-      "title": "Warehouse operator",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "A9.D6F": {
-      "title": "חשב/ת שכר",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "C2.E63": {
-      "title": "מנהל.ת אדמיניסטרציה - משרה חלקית",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "13.B60": {
-      "title": "ראש צוות תשתיות",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
-    },
-    "42.E64": {
-      "title": "רכז/ת מצוינות תפעולית מפעלית",
-      "first_seen": "2026-08-13T13:24:49.429069+00:00"
+      "first_seen": "2026-12-23T20:33:30.084253+00:00"
     }
   },
-  "last_board_total": 37
+  "last_board_total": 57
 }

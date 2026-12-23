@@ -1,23 +1,23 @@
 {
-  "last_success": "2026-10-28T05:19:04.010805+00:00",
+  "last_success": "2026-12-23T20:33:30.159568+00:00",
   "last_count": 4,
-  "consecutive_failures": 150,
+  "consecutive_failures": 0,
   "jobs": {
     "d42d204f-4749-42e0-89e5-c308004d7077": {
       "title": "AI Engineer",
       "first_seen": "2026-10-12T21:12:11.971656+00:00"
     },
-    "8b452e00-8e03-4013-9a15-59c080bc9588": {
-      "title": "Full Stack Engineer (Frontend-focused)",
-      "first_seen": "2026-10-12T21:12:11.971656+00:00"
+    "cee860b0-2354-4479-bb10-89c2dffcece0": {
+      "title": "Senior Backend Engineer",
+      "first_seen": "2026-12-23T20:33:30.159568+00:00"
     },
-    "6b785edd-7c39-4a42-a28c-a7000f4e1842": {
-      "title": "DevOps / Platform Engineer",
-      "first_seen": "2026-10-12T21:12:11.971656+00:00"
+    "747a964c-d6ef-4be0-b95f-fb55cd0b14ae": {
+      "title": "AI Lead",
+      "first_seen": "2026-12-23T20:33:30.159568+00:00"
     },
-    "807149f8-8d83-4dbf-a929-5e49a4dbcec4": {
-      "title": "Marketing Operations Specialist",
-      "first_seen": "2026-10-12T21:12:11.971656+00:00"
+    "3bca7217-5b83-4f11-aa79-fbd8076afb15": {
+      "title": "Resilience Researcher",
+      "first_seen": "2026-12-23T20:33:30.159568+00:00"
     }
   },
   "last_board_total": 5
