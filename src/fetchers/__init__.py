@@ -15,6 +15,7 @@ pipeline depends on are affected by anything here. See fetch_all.
 from __future__ import annotations   # see models.py - `X | None` on 3.9 too
 
 import os
+import random
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -74,6 +75,15 @@ DEFAULT_NETWORK_WORKERS = 12
 DEFAULT_BROWSER_WORKERS = 2
 
 _BROWSER_FETCH_TYPES = ("playwright",)
+
+# Platforms whose customers all share one rate limit. They get a third pool of
+# exactly one worker - see throttle.py for the measurement behind it.
+_PACED_PLATFORMS = ("workday",)
+
+
+def _is_paced(profile) -> bool:
+    raw = getattr(profile, "raw", None) or {}
+    return (raw.get("api") or {}).get("platform") in _PACED_PLATFORMS
 
 
 @dataclass
@@ -169,7 +179,14 @@ def fetch_all(profiles, deadline: float | None = None) -> dict[str, FetchOutcome
         return {}
 
     browser = [p for p in profiles if p.fetch_type in _BROWSER_FETCH_TYPES]
-    network = [p for p in profiles if p.fetch_type not in _BROWSER_FETCH_TYPES]
+    paced = [p for p in profiles
+             if p.fetch_type not in _BROWSER_FETCH_TYPES and _is_paced(p)]
+    network = [p for p in profiles
+               if p.fetch_type not in _BROWSER_FETCH_TYPES and not _is_paced(p)]
+
+    # If only the first few get through before the limit bites, a fixed order
+    # would starve the same companies on every run.
+    random.shuffle(paced)
 
     n_workers = min(_workers("JOB_ALERT_NETWORK_WORKERS", DEFAULT_NETWORK_WORKERS),
                     max(1, len(network)))
@@ -180,16 +197,19 @@ def fetch_all(profiles, deadline: float | None = None) -> dict[str, FetchOutcome
     outcomes: dict[str, FetchOutcome] = {}
     timed_out = False
 
-    # The two pools run AT THE SAME TIME, not one after the other: the
+    # The pools run AT THE SAME TIME, not one after the other: the
     # network pool is idle on a socket while the browser pool is busy on the
     # CPU, so overlapping them is close to free and saves the whole cheaper
     # phase's wall clock.
     with ThreadPoolExecutor(max_workers=n_workers,
                             thread_name_prefix="fetch-net") as net_pool, \
          ThreadPoolExecutor(max_workers=b_workers,
-                            thread_name_prefix="fetch-browser") as browser_pool:
+                            thread_name_prefix="fetch-browser") as browser_pool, \
+         ThreadPoolExecutor(max_workers=1,
+                            thread_name_prefix="fetch-paced") as paced_pool:
         futures = [net_pool.submit(_fetch_one, p) for p in network]
         futures += [browser_pool.submit(_fetch_one, p) for p in browser]
+        futures += [paced_pool.submit(_fetch_one, p) for p in paced]
 
         for index, future in enumerate(futures):
             remaining = None if deadline is None else deadline - time.monotonic()
@@ -242,6 +262,6 @@ def fetch_all(profiles, deadline: float | None = None) -> dict[str, FetchOutcome
                     if slowest else "nothing completed")
     print(f"[fetch] {len(outcomes)}/{len(profiles)} companies in {elapsed:.1f}s "
           f"({len(network)} network x{n_workers}, {len(browser)} browser "
-          f"x{b_workers}); {failed} failed; {slowest_note}", file=sys.stderr)
+          f"x{b_workers}, {len(paced)} paced x1); {failed} failed; {slowest_note}", file=sys.stderr)
 
     return outcomes

@@ -1166,6 +1166,19 @@ nor the Wix page produces that shape of string.
     raises `ListingNeverRendered` instead of returning nothing. This is a
     prerequisite for concurrency, not a side quest: under 3 concurrent
     browsers the old code returned 0 jobs *every* time.
+  - **Fixed on 2026-12-23: zero jobs again, by another route.** The page now
+    shows 5 placeholder cards ("Loading Location") for 7-10s, then 5 real
+    ones, then the full list. The placeholders satisfied the selector wait and
+    were dropped as non-Israeli, so wix read as 0 jobs and the health gate
+    eventually accepted it. `playwright.loading_text` names the placeholder;
+    the fetcher waits until cards hold real data and the list has stopped
+    changing, and raises if that never happens. A few wix postings show the
+    placeholder permanently; those are logged and treated as outside Israel.
+
+**Workday is paced (2026-12-23).** All Workday tenants share one per-IP rate
+limit, and fetching 11 at once from a GitHub runner got ~10 of them a 429 on
+every run from 2026-11-14. They now run one at a time on their own worker,
+with a gap between requests and a bounded wait on 429 - see `src/throttle.py`.
 
 ### Experience filter status
 

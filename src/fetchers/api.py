@@ -17,6 +17,7 @@ import sys
 
 import requests
 
+import throttle
 from models import Job, JobList
 from relevance import (is_israel_country_code, is_israel_location,
                        is_relevant_location, is_relevant_with_country_codes,
@@ -679,15 +680,23 @@ def _workday_israel_facets(api: dict, slug: str) -> dict:
     Every exception is swallowed into `{}` on purpose. This runs before the
     real fetch, and a tenant that changes its facet shape must degrade to the
     old unfiltered behaviour - never to an empty result, which would read as a
-    company with no open jobs."""
+    company with no open jobs.
+
+    The one exception is a 429, which raises. Falling back there answers "you
+    are sending too much" with up to 25 more requests, and if some of them get
+    through, the result is a board truncated at 500 postings that looks like a
+    successful fetch."""
+    response = None
     try:
-        response = requests.post(api["endpoint"],
-                                 json={"appliedFacets": {}, "limit": 1,
-                                       "offset": 0, "searchText": ""},
-                                 timeout=20)
+        response = throttle.send(api["endpoint"], lambda: requests.post(
+            api["endpoint"], json={"appliedFacets": {}, "limit": 1,
+                                   "offset": 0, "searchText": ""},
+            timeout=20))
         response.raise_for_status()
         facets = response.json().get("facets") or []
     except Exception as e:          # noqa: BLE001 - see the docstring
+        if getattr(response, "status_code", None) == 429:
+            raise
         print(f"[workday facets] {slug}: could not read facets ({e}); "
               "falling back to the unfiltered walk", file=sys.stderr)
         return {}
@@ -810,10 +819,10 @@ def fetch_workday(profile) -> list[Job]:
     # on the unfiltered path is one whose whole board was verified to fit.
     max_pages = 25
     for _ in range(max_pages):
-        r = requests.post(api["endpoint"], json={
-            "appliedFacets": applied, "limit": limit, "offset": offset,
-            "searchText": "",
-        }, timeout=20)
+        body = {"appliedFacets": applied, "limit": limit, "offset": offset,
+                "searchText": ""}
+        r = throttle.send(api["endpoint"], lambda: requests.post(
+            api["endpoint"], json=body, timeout=20))
         r.raise_for_status()
         data = r.json()
         postings = data.get("jobPostings", [])

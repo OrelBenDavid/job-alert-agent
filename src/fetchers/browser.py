@@ -14,6 +14,7 @@ instead of being duplicated per company.
 from __future__ import annotations   # see models.py - `X | None` on 3.9 too
 
 import os
+import sys
 import time
 from urllib.parse import quote
 
@@ -149,6 +150,60 @@ def _await_first_page(page, profile, selector: str, timeout_ms: int,
             "failure, NOT as zero open jobs.") from e
 
 
+# How long the card list must stop changing before it is believed. On wix the
+# first 5 cards get their data up to ~2s before the other 20 appear.
+_SETTLE_SECONDS = 3.0
+
+# The same, while some cards still show the placeholder. Longer because it is
+# ambiguous: they may be about to load, or may never. Some wix postings have no
+# location set and show "Loading Location" permanently, so waiting for every
+# placeholder to go would fail the whole company over them.
+_PARTIAL_SETTLE_SECONDS = 8.0
+
+# Measured on wix: 7-10s normally, ~30s with three browsers competing.
+_LOADING_TIMEOUT_SECONDS = 60
+
+
+def _await_cards_loaded(page, profile, cfg: dict) -> None:
+    """Waits until the cards hold real data rather than loading placeholders.
+
+    Opt-in, through `playwright.loading_text` in the profile: the text a card's
+    location shows before its data arrives. Without the wait, "Loading
+    Location" is read as a location outside Israel, every card is dropped, and
+    the company comes back with zero jobs and no error - which is how wix was
+    accepted as having no open roles in December 2026.
+
+    Done means at least one card has real data and the list has stopped
+    changing. Raises if that never happens, on any page: a listing that is all
+    placeholders is a failed fetch, not a short listing."""
+    loading_text = cfg.get("loading_text")
+    if not loading_text:
+        return
+
+    deadline = time.monotonic() + _LOADING_TIMEOUT_SECONDS
+    previous, stable_since = None, time.monotonic()
+    while True:
+        current = page.eval_on_selector_all(
+            cfg["job_selector"], "els => els.map(e => e.innerText)")
+        now = time.monotonic()
+        if current != previous:
+            previous, stable_since = current, now
+        unloaded = sum(loading_text in text for text in current)
+        settle = _PARTIAL_SETTLE_SECONDS if unloaded else _SETTLE_SECONDS
+        if len(current) > unloaded and now - stable_since >= settle:
+            if unloaded:
+                print(f"[loading] {profile.slug}: {unloaded} of {len(current)} "
+                      "cards on this page never showed a location and are "
+                      "treated as outside Israel", file=sys.stderr)
+            return
+        if now > deadline:
+            raise ListingNeverRendered(
+                f"{profile.slug}: the job cards were still loading after "
+                f"{_LOADING_TIMEOUT_SECONDS}s. Treated as a fetch failure, NOT as zero "
+                "open jobs.")
+        page.wait_for_timeout(500)
+
+
 def _read_job_card(card, company: str, link_base: str, cfg: dict,
                    fallback_location: str = ""):
     """Reads a single job card from the DOM. Centralized here instead of
@@ -235,6 +290,7 @@ def _fetch_none(page, profile, cfg: dict) -> list[Job]:
     page.goto(profile.careers_url, timeout=30000)
     _apply_relevance_filter_actions(page, profile.israel_filter)
     _await_first_page(page, profile, cfg["job_selector"], first_timeout)
+    _await_cards_loaded(page, profile, cfg)
     return _fetch_single_page(page, profile, cfg)
 
 
@@ -282,6 +338,7 @@ def _fetch_url_pages(page, profile, cfg: dict) -> list[Job]:
                 page.wait_for_selector(cfg["job_selector"], timeout=next_timeout)
             except Exception:
                 break   # no page N - the ordinary end of pagination
+        _await_cards_loaded(page, profile, cfg)
 
         cards = page.query_selector_all(cfg["job_selector"])
         if not cards:
@@ -318,6 +375,7 @@ def _fetch_click_next(page, profile, cfg: dict) -> list[Job]:
     page.goto(profile.careers_url, timeout=30000)
     _apply_relevance_filter_actions(page, profile.israel_filter)
     _await_first_page(page, profile, cfg["job_selector"], first_timeout)
+    _await_cards_loaded(page, profile, cfg)
 
     deadline = _company_deadline(cfg)
     jobs, seen_ids = [], set()
@@ -362,6 +420,7 @@ def _fetch_scroll(page, profile, cfg: dict) -> list[Job]:
     page.goto(profile.careers_url, timeout=30000)
     _apply_relevance_filter_actions(page, profile.israel_filter)
     _await_first_page(page, profile, cfg["job_selector"], first_timeout)
+    _await_cards_loaded(page, profile, cfg)
 
     deadline = _company_deadline(cfg)
     previous_count, stable_rounds = 0, 0

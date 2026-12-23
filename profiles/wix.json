@@ -24,6 +24,7 @@
     "location_selector": ".comp-mopq6bdf10",
     "link_selector": "[data-testid=\"linkElement\"]",
     "link_base": "https://careers.wix.com",
+    "loading_text": "Loading Location",
     "pagination": {
       "method": "url_param",
       "param_name": "page",
