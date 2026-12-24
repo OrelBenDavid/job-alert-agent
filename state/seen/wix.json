@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-24T10:02:09.150448+00:00",
+  "last_success": "2026-12-24T10:04:09.573211+00:00",
   "last_count": 38,
   "consecutive_failures": 0,
   "jobs": {
+    "https://careers.wix.com/position/oracle-d6acf658-e9ce-5bd2-b4bf-14e6e2dc0d4d-T1796109372-744000168874699": {
+      "title": "Brand Designer",
+      "first_seen": "2026-12-24T10:04:09.573211+00:00"
+    },
     "https://careers.wix.com/position/oracle-d22bdb99-382d-5fb3-9709-45b9237e1e7d-T1796550438-744000168858559": {
       "title": "AI Model Designer",
       "first_seen": "2026-12-24T10:02:09.150448+00:00"
@@ -53,10 +57,6 @@
     },
     "https://careers.wix.com/position/oracle-dabc0578-75ae-5860-bf2c-69fc004eed3c-T1792917591-744000165740370": {
       "title": "Security Researcher",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/oracle-d6acf658-e9ce-5bd2-b4bf-14e6e2dc0d4d-T1796109372-744000165685669": {
-      "title": "Experienced Brand Designer – Brand R&D",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/oracle-49f64ba0-8049-5360-9ede-7b8907a480ea-T1796212889-744000164785479": {
