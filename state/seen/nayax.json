@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T10:04:09.622625+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-24T18:37:32.195532+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "29.67D": {
@@ -30,7 +30,15 @@
     "ED.C61": {
       "title": "Senior DevOps Engineer",
       "first_seen": "2026-08-20T06:56:56.889318+00:00"
+    },
+    "87.77A": {
+      "title": "Telemarketing Represantitive",
+      "first_seen": "2026-12-24T18:37:32.195532+00:00"
+    },
+    "87.776": {
+      "title": "סוכן מכירות שטח",
+      "first_seen": "2026-12-24T18:37:32.195532+00:00"
     }
   },
-  "last_board_total": 35
+  "last_board_total": 44
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T10:04:09.617046+00:00",
-  "last_count": 33,
+  "last_success": "2026-12-24T18:37:32.179323+00:00",
+  "last_count": 32,
   "consecutive_failures": 0,
   "jobs": {
     "9a6153da-639d-413e-b9bf-68ebf5f8c269": {
@@ -55,10 +55,6 @@
       "title": "Senior Car Insurance Pricing Expert",
       "first_seen": "2026-08-18T22:29:25.511367+00:00"
     },
-    "90ae496e-94ac-48e9-bf6b-28dd768b1a91": {
-      "title": "Senior Backend Engineer - ML Platform",
-      "first_seen": "2026-08-18T22:29:25.511367+00:00"
-    },
     "3e02c86f-dd0e-42a5-9e68-3cd1c9a8f7b0": {
       "title": "User communications Product leader",
       "first_seen": "2026-10-29T18:22:31.252215+00:00"
@@ -70,10 +66,6 @@
     "a6296ecf-cdfc-44e7-bebf-ae26c58b524c": {
       "title": "Senior Car Insurance Pricing Expert (Relocation to TLV)",
       "first_seen": "2026-11-22T19:25:28.028477+00:00"
-    },
-    "497b9f9b-3ff9-46e9-92f0-413f7f3a0b35": {
-      "title": "Senior Backend Engineer - Python",
-      "first_seen": "2026-08-18T22:29:25.511367+00:00"
     },
     "ac767918-3137-4abb-a277-892f157c6898": {
       "title": "Staff Growth Product Manager",
@@ -134,7 +126,11 @@
     "49ce68d6-7838-45de-8ce7-4606b451e201": {
       "title": "Strategy & Ops Lead",
       "first_seen": "2026-12-24T10:02:09.252576+00:00"
+    },
+    "aad81703-95b1-4ad8-9dcd-7c27aba3b022": {
+      "title": "Recruiter, Temp",
+      "first_seen": "2026-12-24T18:37:32.179323+00:00"
     }
   },
-  "last_board_total": 58
+  "last_board_total": 57
 }

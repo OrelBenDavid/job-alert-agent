@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T10:04:09.631006+00:00",
-  "last_count": 21,
+  "last_success": "2026-12-24T18:37:32.221711+00:00",
+  "last_count": 23,
   "consecutive_failures": 0,
   "jobs": {
     "3B.473": {
@@ -35,6 +35,10 @@
       "title": "IT Manager",
       "first_seen": "2026-12-20T11:55:31.782150+00:00"
     },
+    "87.772": {
+      "title": "Logistics and Compliance Specialist",
+      "first_seen": "2026-12-24T18:37:32.221711+00:00"
+    },
     "85.472": {
       "title": "Marketing Communications Manager",
       "first_seen": "2026-10-22T11:36:45.942763+00:00"
@@ -46,6 +50,10 @@
     "63.276": {
       "title": "Mechanical Design Engineer",
       "first_seen": "2026-09-24T17:00:04.665837+00:00"
+    },
+    "77.777": {
+      "title": "NPI engineer",
+      "first_seen": "2026-12-24T18:37:32.221711+00:00"
     },
     "B2.B6F": {
       "title": "Quality Manager",
@@ -88,5 +96,5 @@
       "first_seen": "2026-11-04T14:18:43.123162+00:00"
     }
   },
-  "last_board_total": 21
+  "last_board_total": 23
 }

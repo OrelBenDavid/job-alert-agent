@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T10:04:09.626727+00:00",
-  "last_count": 12,
+  "last_success": "2026-12-24T18:37:32.211178+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
     "32.371": {
@@ -47,10 +47,14 @@
       "title": "נציג/ת שירות לקוחות- Travel",
       "first_seen": "2026-08-20T06:56:56.899705+00:00"
     },
+    "27.77B": {
+      "title": "ראש צוות מכירות ב- PassportCard Relocation",
+      "first_seen": "2026-12-24T18:37:32.211178+00:00"
+    },
     "46.528": {
       "title": "רפרנט/ית שירות לסוכנים",
       "first_seen": "2026-08-20T06:56:56.899705+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 13
 }

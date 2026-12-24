@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-24T10:04:09.596157+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-24T18:37:32.166133+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
+    "77.773": {
+      "title": "Director of Engineering",
+      "first_seen": "2026-12-24T18:37:32.166133+00:00"
+    },
     "2F.577": {
       "title": "Global Marketing Events Manager",
       "first_seen": "2026-11-29T17:37:54.059936+00:00"
@@ -44,5 +48,5 @@
       "first_seen": "2026-10-11T19:27:32.687619+00:00"
     }
   },
-  "last_board_total": 43
+  "last_board_total": 44
 }

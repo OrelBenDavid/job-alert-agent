@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T10:04:09.645584+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-24T18:37:32.260674+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "a932c185-0028-4f45-9e9f-4f8eb297be0c": {
@@ -31,10 +31,6 @@
       "title": "Director of Product Partnerships",
       "first_seen": "2026-11-24T02:06:10.026425+00:00"
     },
-    "adfc36d6-d37f-4880-82a1-d074031a422f": {
-      "title": "Senior Bookkeeper",
-      "first_seen": "2026-10-21T17:02:54.159819+00:00"
-    },
     "ff55ae68-4982-4253-89a7-a2f7db407261": {
       "title": "Senior AI Engineer",
       "first_seen": "2026-11-18T11:28:43.516737+00:00"
@@ -44,5 +40,5 @@
       "first_seen": "2026-11-02T21:39:34.237738+00:00"
     }
   },
-  "last_board_total": 27
+  "last_board_total": 26
 }

@@ -1,8 +1,20 @@
 {
-  "last_success": "2026-12-24T10:04:09.573211+00:00",
-  "last_count": 38,
+  "last_success": "2026-12-24T18:37:32.081404+00:00",
+  "last_count": 39,
   "consecutive_failures": 0,
   "jobs": {
+    "https://careers.wix.com/position/oracle-7e18f090-fe25-593f-a526-605f43d6920a-T1790767998-744000168896559": {
+      "title": "AI Marketing Builder - Base44",
+      "first_seen": "2026-12-24T18:37:32.081404+00:00"
+    },
+    "https://careers.wix.com/position/oracle-d72450c9-92b9-5082-9c34-f705915331b1-T1798103134-744000168889783": {
+      "title": "IT Support Engineer - Base44",
+      "first_seen": "2026-12-24T18:37:32.081404+00:00"
+    },
+    "https://careers.wix.com/position/oracle-e22fb8c0-fe63-532d-9c7c-0472b3c1776c-T1783338042-744000168887748": {
+      "title": "Experienced AI Engineer - Marketing AI Transformation",
+      "first_seen": "2026-12-24T18:37:32.081404+00:00"
+    },
     "https://careers.wix.com/position/oracle-d6acf658-e9ce-5bd2-b4bf-14e6e2dc0d4d-T1796109372-744000168874699": {
       "title": "Brand Designer",
       "first_seen": "2026-12-24T10:04:09.573211+00:00"
@@ -127,16 +139,8 @@
       "title": "AI Engineer - Base44",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
-    "https://careers.wix.com/position/oracle-7e18f090-fe25-593f-a526-605f43d6920a-T1790767998-744000152864758": {
-      "title": "AI Marketing Builder - Base44",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
     "https://careers.wix.com/position/oracle-8c781ee6-bfd6-5973-a339-ad327f4d2a74-T1789488963-744000151316848": {
       "title": "Motion Designer - Base44",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/oracle-e22fb8c0-fe63-532d-9c7c-0472b3c1776c-T1783338042-744000160559549": {
-      "title": "Senior AI Engineer - Marketing AI Transformation",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/REF3097W-744000159080790": {

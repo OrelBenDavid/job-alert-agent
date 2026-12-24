@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T10:04:09.583337+00:00",
-  "last_count": 11,
+  "last_success": "2026-12-24T18:37:32.113871+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "70.F65": {
@@ -31,22 +31,14 @@
       "title": "HW Board Design Engineer",
       "first_seen": "2026-11-26T16:44:07.628568+00:00"
     },
-    "E5.073": {
-      "title": "Product Engineering",
-      "first_seen": "2026-08-19T10:21:23.599750+00:00"
-    },
     "07.576": {
-      "title": "Product Line Manager – Private Networks Solutions",
+      "title": "PLM – Private Networks Solutions",
       "first_seen": "2026-12-01T15:43:02.748748+00:00"
-    },
-    "13.378": {
-      "title": "Regulatory and compliance Engineer",
-      "first_seen": "2026-10-01T05:32:14.602528+00:00"
     },
     "DE.478": {
       "title": "System Administrator",
       "first_seen": "2026-11-16T19:29:33.058601+00:00"
     }
   },
-  "last_board_total": 21
+  "last_board_total": 19
 }
