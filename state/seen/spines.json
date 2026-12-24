@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T01:19:13.557341+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-24T10:02:09.326593+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "4B.57F": {
@@ -14,10 +14,6 @@
     "22.77F": {
       "title": "Head of Finance",
       "first_seen": "2026-12-20T17:08:26.634983+00:00"
-    },
-    "E2.E67": {
-      "title": "Head of Marketing",
-      "first_seen": "2026-08-20T06:56:59.891597+00:00"
     },
     "EC.075": {
       "title": "Head Of Product",
@@ -44,5 +40,5 @@
       "first_seen": "2026-11-25T08:08:23.504653+00:00"
     }
   },
-  "last_board_total": 25
+  "last_board_total": 24
 }

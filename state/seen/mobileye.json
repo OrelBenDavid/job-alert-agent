@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T01:19:13.529857+00:00",
-  "last_count": 83,
+  "last_success": "2026-12-24T10:02:09.266062+00:00",
+  "last_count": 70,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -31,10 +31,6 @@
       "title": "Algorithm Group Manager - Close Range 3D Perception",
       "first_seen": "2026-11-16T19:29:33.143551+00:00"
     },
-    "3b50d391-3ab4-4336-b637-c6ad57c3040e": {
-      "title": "Algorithm Performance & Data Analyst",
-      "first_seen": "2026-12-23T18:03:50.039446+00:00"
-    },
     "055a3a86-a6d4-42ae-a09c-8adb41c5b383": {
       "title": "Algorithm Researcher – Autonomous Driving (CTO Group)",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
@@ -43,17 +39,9 @@
       "title": "Algorithm Researcher – Autonomous Driving (CTO Group)",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "d7f78946-7b47-439b-92b7-a18eb2545982": {
-      "title": "ASIC Design CAD Engineer",
-      "first_seen": "2026-11-02T21:39:34.126367+00:00"
-    },
     "73a2fc5d-ed55-4bd5-b421-ba40955d8247": {
       "title": "Backend Team Lead - REM Engineering",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "fb6ae5c4-6bcc-46a9-8107-ac537b8a546e": {
-      "title": "C++ Embedded Software Team Leader",
-      "first_seen": "2026-11-24T13:30:12.645433+00:00"
     },
     "89b5d584-1a18-4087-a8ca-46172fdf9c29": {
       "title": "Cyber Security Solution Architect",
@@ -63,25 +51,9 @@
       "title": "Cyber Security Solution Architect",
       "first_seen": "2026-12-23T13:31:48.782637+00:00"
     },
-    "342bbac1-839f-4aff-a050-ceb39ceef9aa": {
-      "title": "Data Operations Engineer",
-      "first_seen": "2026-12-03T19:27:16.077695+00:00"
-    },
     "c359a528-8058-4393-818b-52e162418a58": {
       "title": "Deep Learning Algorithm Developer",
       "first_seen": "2026-11-23T12:10:00.631587+00:00"
-    },
-    "9b31145e-cb92-4a5d-90e5-a31b40ea20bf": {
-      "title": "Deep Learning Algorithm Developer - Ground Truth",
-      "first_seen": "2026-12-14T13:43:31.323130+00:00"
-    },
-    "df0e4aa1-62ca-4774-b443-cc806a8d28ab": {
-      "title": "Deep Learning Algorithm Developer - Ground Truth",
-      "first_seen": "2026-12-11T05:43:31.182202+00:00"
-    },
-    "be730214-2c22-4acf-aff9-422fb6823f3e": {
-      "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
-      "first_seen": "2026-11-30T22:19:42.465181+00:00"
     },
     "3f688c83-654a-49c2-aa7e-d2636adfc6b0": {
       "title": "Deep Learning Algorithm Engineer - REM Semantics",
@@ -110,10 +82,6 @@
     "f8acdfa6-bd0d-4a64-a3e1-709d62e4c554": {
       "title": "Director of Release Management",
       "first_seen": "2026-11-18T20:20:40.909411+00:00"
-    },
-    "4fc5e86f-bbb1-49f3-8e80-26701a41f106": {
-      "title": "Execution Manager for 3D Perception",
-      "first_seen": "2026-12-17T12:47:34.734574+00:00"
     },
     "0029e8b1-bdf1-4d0a-9895-7b5ee22c4837": {
       "title": "Experienced Control Algorithms Engineer",
@@ -147,14 +115,6 @@
       "title": "Experienced DFT Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "49084f32-4a0d-4641-a034-c22310218bb1": {
-      "title": "Experienced Physical Design Engineer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
-    "cc56a225-96a9-4f52-9b11-4303447e0a78": {
-      "title": "Experienced Physical Design Engineer",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
-    },
     "78d2b642-98cd-4eeb-893f-3662c46ae13c": {
       "title": "Experienced Software Engineer - Data Systems & Tools",
       "first_seen": "2026-10-12T21:12:11.890194+00:00"
@@ -162,10 +122,6 @@
     "cf198663-8759-4f08-96c3-e564aca85d8d": {
       "title": "Experienced Software Engineer - Data Systems & Tools",
       "first_seen": "2026-10-12T21:12:11.890194+00:00"
-    },
-    "628faaf0-a7df-4043-b720-e2fd3acb89b4": {
-      "title": "Experienced Validation Engineer",
-      "first_seen": "2026-11-18T00:53:02.709377+00:00"
     },
     "4d129447-0cad-4b11-9825-e86b8fe09e47": {
       "title": "High-Speed Hardware Design - Technical Lead",
@@ -222,10 +178,6 @@
     "83eaec09-649e-4ea6-b6c8-ace482eb2f59": {
       "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
       "first_seen": "2026-11-04T14:18:43.080260+00:00"
-    },
-    "570619b3-b8ec-478c-916a-04c588feb434": {
-      "title": "Physical Design Expert",
-      "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
     "f4c63464-9fcc-40ed-b9fd-a21d815cfdd9": {
       "title": "R&D Lifecycle & Process Management",
@@ -327,14 +279,10 @@
       "title": "US ADAS/AD Business Development Manager - Relocation to Detroit",
       "first_seen": "2026-11-15T16:13:48.219620+00:00"
     },
-    "1eac824a-39bf-40a8-90d5-dc120f004302": {
-      "title": "Validation Engineer & Embedded System Integration",
-      "first_seen": "2026-11-19T11:25:49.487584+00:00"
-    },
     "5f2f6179-1784-48cc-bd30-4571ea29aba9": {
       "title": "Visual GenAI Research Expert",
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 89
+  "last_board_total": 76
 }

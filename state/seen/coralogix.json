@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-24T01:19:13.493352+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-24T10:02:09.189183+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
-    "0E.C68": {
-      "title": "Backend Engineer",
-      "first_seen": "2026-11-22T11:00:36.923234+00:00"
-    },
     "B0.759": {
       "title": "Senior DevSecOps Engineer",
       "first_seen": "2026-12-17T12:47:34.664351+00:00"
@@ -32,5 +28,5 @@
       "first_seen": "2026-10-26T20:24:20.559658+00:00"
     }
   },
-  "last_board_total": 57
+  "last_board_total": 55
 }

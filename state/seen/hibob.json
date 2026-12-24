@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T01:19:13.514494+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-24T10:02:09.237966+00:00",
+  "last_count": 24,
   "consecutive_failures": 0,
   "jobs": {
     "46e7a06d-700d-4720-8550-5434bd8c35db": {
@@ -98,11 +98,7 @@
     "7f8b464c-f0b0-43a7-8092-f10515206edd": {
       "title": "AI Platform Product Manager",
       "first_seen": "2026-08-13T12:03:53.803704+00:00"
-    },
-    "8e6d5b58-8017-46b6-8115-c9123f766a1f": {
-      "title": "Staff Engineer - Data Platform",
-      "first_seen": "2026-09-08T11:05:09.147673+00:00"
     }
   },
-  "last_board_total": 100
+  "last_board_total": 97
 }

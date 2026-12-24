@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-24T01:19:13.465623+00:00",
-  "last_count": 39,
+  "last_success": "2026-12-24T10:02:09.150448+00:00",
+  "last_count": 38,
   "consecutive_failures": 0,
   "jobs": {
+    "https://careers.wix.com/position/oracle-d22bdb99-382d-5fb3-9709-45b9237e1e7d-T1796550438-744000168858559": {
+      "title": "AI Model Designer",
+      "first_seen": "2026-12-24T10:02:09.150448+00:00"
+    },
     "https://careers.wix.com/position/oracle-742b13eb-7d73-5bf5-8b36-1a2b1496f5ac-T1798036528-744000168776133": {
       "title": "Full Stack Growth Marketer",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
@@ -29,10 +33,6 @@
     },
     "https://careers.wix.com/position/oracle-d4b491b5-e4c2-56b6-ae19-3ae1695ba2a8-T1796290300-744000167634079": {
       "title": "Data Engineer - Premium Services",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/oracle-d22bdb99-382d-5fb3-9709-45b9237e1e7d-T1796550438-744000167620809": {
-      "title": "AI Model Research Designer",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/oracle-fa09953d-4ac1-5e63-9fa7-88f55ab619b7-T1796644046-744000167110618": {
@@ -121,10 +121,6 @@
     },
     "https://careers.wix.com/position/oracle-16e1040e-1808-502e-abad-9bec03811182-T1787651314-744000158256099": {
       "title": "Product Designer (UX/UI) - Base44",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/oracle-6a4d579d-355f-586f-8463-ea71807b8605-T1789025394-744000157982409": {
-      "title": "Partnership Manager - Base44",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/oracle-00dd8145-594a-52e2-9db7-79b3288c1b23-T1791899586-744000155273100": {

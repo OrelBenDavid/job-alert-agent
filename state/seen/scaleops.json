@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T01:19:13.551030+00:00",
-  "last_count": 37,
+  "last_success": "2026-12-24T10:02:09.315101+00:00",
+  "last_count": 36,
   "consecutive_failures": 0,
   "jobs": {
     "4919302101": {
@@ -135,10 +135,6 @@
       "title": "Technical Support Engineer",
       "first_seen": "2026-12-13T21:15:46.063395+00:00"
     },
-    "4941455101": {
-      "title": "VP AI",
-      "first_seen": "2026-08-18T19:28:34.673082+00:00"
-    },
     "5040948101": {
       "title": "VP Finance",
       "first_seen": "2026-11-22T19:25:28.092030+00:00"
@@ -152,5 +148,5 @@
       "first_seen": "2026-09-08T21:02:17.585638+00:00"
     }
   },
-  "last_board_total": 63
+  "last_board_total": 62
 }

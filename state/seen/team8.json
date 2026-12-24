@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-24T01:19:13.560656+00:00",
-  "last_count": 36,
+  "last_success": "2026-12-24T10:02:09.332377+00:00",
+  "last_count": 35,
   "consecutive_failures": 0,
   "jobs": {
     "C4.471": {
@@ -142,11 +142,7 @@
     "52.77B": {
       "title": "Wisor- Head of R&D (Hands-On)",
       "first_seen": "2026-12-21T14:52:11.985998+00:00"
-    },
-    "E0.77C": {
-      "title": "Wisor- Junior Deployment Strategist (DS)",
-      "first_seen": "2026-12-17T12:47:34.809395+00:00"
     }
   },
-  "last_board_total": 47
+  "last_board_total": 46
 }
