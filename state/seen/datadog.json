@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-23T20:33:30.020389+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-24T01:19:13.497591+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
-    "8245889": {
-      "title": "Commercial Account Executive - Israel",
-      "first_seen": "2026-10-20T14:14:49.298338+00:00"
-    },
     "8098863": {
       "title": "Director, Engineering",
       "first_seen": "2026-09-21T12:37:04.654198+00:00"
@@ -16,5 +12,5 @@
       "first_seen": "2026-12-15T11:56:50.339386+00:00"
     }
   },
-  "last_board_total": 380
+  "last_board_total": 379
 }
