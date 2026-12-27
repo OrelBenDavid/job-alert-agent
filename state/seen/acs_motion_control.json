@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-27T12:59:43.991654+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-27T19:35:02.347025+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "C7.777": {
@@ -14,6 +14,10 @@
     "92.776": {
       "title": "ERP & Information Systems Lead (Priority)",
       "first_seen": "2026-12-21T22:28:39.840626+00:00"
+    },
+    "B7.773": {
+      "title": "Global VP Operations",
+      "first_seen": "2026-12-27T19:35:02.347025+00:00"
     },
     "1E.D3D": {
       "title": "Quality Assurance Engineer",
@@ -31,6 +35,10 @@
       "title": "Senior Automated Test Equipment Engineer",
       "first_seen": "2026-09-30T17:56:23.123580+00:00"
     },
+    "F7.773": {
+      "title": "Senior HR Business Partner",
+      "first_seen": "2026-12-27T19:35:02.347025+00:00"
+    },
     "17.E67": {
       "title": "Senior IT Infrastructure & Systems Administrator",
       "first_seen": "2026-11-24T23:49:58.084441+00:00"
@@ -44,5 +52,5 @@
       "first_seen": "2026-12-22T16:36:48.350899+00:00"
     }
   },
-  "last_board_total": 11
+  "last_board_total": 13
 }

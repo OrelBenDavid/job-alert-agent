@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-27T12:59:44.076776+00:00",
-  "last_count": 12,
+  "last_success": "2026-12-27T19:35:02.439326+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "8916613002": {
@@ -46,11 +46,7 @@
     "5315164002": {
       "title": "Senior Full Stack Engineer",
       "first_seen": "2026-10-05T14:24:12.488956+00:00"
-    },
-    "7706697002": {
-      "title": "VP Data",
-      "first_seen": "2026-08-18T19:28:26.423735+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 11
 }
