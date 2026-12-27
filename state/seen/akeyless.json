@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-27T05:25:05.042135+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-27T12:59:43.994452+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "EC.A6C": {
@@ -22,7 +22,11 @@
     "07.76F": {
       "title": "Senior DevOps Engineer",
       "first_seen": "2026-08-20T06:56:44.546300+00:00"
+    },
+    "38.158": {
+      "title": "Senior Software Engineer",
+      "first_seen": "2026-12-27T12:59:43.994452+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 9
 }

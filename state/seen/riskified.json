@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-27T05:25:05.199525+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-27T12:59:44.098961+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
     "8961954002": {
@@ -26,6 +26,10 @@
     "8957965002": {
       "title": "Machine Learning Engineer",
       "first_seen": "2026-11-29T17:37:54.093576+00:00"
+    },
+    "9000348002": {
+      "title": "MLOps Engineer",
+      "first_seen": "2026-12-27T12:59:44.098961+00:00"
     },
     "8938980002": {
       "title": "Partner Enablement & Operations Manager",
@@ -75,6 +79,10 @@
       "title": "Senior Software Engineer",
       "first_seen": "2026-12-21T22:28:39.919526+00:00"
     },
+    "9000349002": {
+      "title": "Software Engineer- ML Platform",
+      "first_seen": "2026-12-27T12:59:44.098961+00:00"
+    },
     "8944628002": {
       "title": "Staff Data Scientist- Foundation Models",
       "first_seen": "2026-11-16T19:29:33.201593+00:00"
@@ -84,5 +92,5 @@
       "first_seen": "2026-11-08T17:52:13.268735+00:00"
     }
   },
-  "last_board_total": 46
+  "last_board_total": 48
 }

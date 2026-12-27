@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-27T05:25:05.069044+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-27T12:59:44.040904+00:00",
+  "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
+    "D7.776": {
+      "title": "AI Senior Software Engineer",
+      "first_seen": "2026-12-27T12:59:44.040904+00:00"
+    },
     "06.65B": {
       "title": "Business Development Representative",
       "first_seen": "2026-08-13T11:24:19.173800+00:00"
@@ -72,5 +76,5 @@
       "first_seen": "2026-09-16T16:40:48.321405+00:00"
     }
   },
-  "last_board_total": 26
+  "last_board_total": 27
 }

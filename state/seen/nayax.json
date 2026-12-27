@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-27T05:25:05.178215+00:00",
+  "last_success": "2026-12-27T12:59:44.080372+00:00",
   "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
@@ -32,7 +32,7 @@
       "first_seen": "2026-08-20T06:56:56.889318+00:00"
     },
     "87.77A": {
-      "title": "Telemarketing Represantitive",
+      "title": "Telemarketing Representative",
       "first_seen": "2026-12-24T18:37:32.195532+00:00"
     },
     "87.776": {
