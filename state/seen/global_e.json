@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T00:52:42.358782+00:00",
-  "last_count": 11,
+  "last_success": "2026-12-28T11:08:31.755434+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "6E.576": {
@@ -18,10 +18,6 @@
     "B4.479": {
       "title": "Director of R&D",
       "first_seen": "2026-11-30T22:19:42.422288+00:00"
-    },
-    "F7.77D": {
-      "title": "Finance Operations analyst - Student position",
-      "first_seen": "2026-12-27T19:35:02.412685+00:00"
     },
     "9E.573": {
       "title": "Financial Analyst - Indirect Tax",
@@ -48,5 +44,5 @@
       "first_seen": "2026-09-14T12:31:04.055441+00:00"
     }
   },
-  "last_board_total": 35
+  "last_board_total": 34
 }

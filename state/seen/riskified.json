@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T00:52:42.430125+00:00",
-  "last_count": 22,
+  "last_success": "2026-12-28T11:08:31.818847+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "8961954002": {
@@ -79,10 +79,6 @@
       "title": "Senior Software Engineer",
       "first_seen": "2026-12-21T22:28:39.919526+00:00"
     },
-    "9000349002": {
-      "title": "Software Engineer- ML Platform",
-      "first_seen": "2026-12-27T12:59:44.098961+00:00"
-    },
     "8944628002": {
       "title": "Staff Data Scientist- Foundation Models",
       "first_seen": "2026-11-16T19:29:33.201593+00:00"
@@ -92,5 +88,5 @@
       "first_seen": "2026-11-08T17:52:13.268735+00:00"
     }
   },
-  "last_board_total": 48
+  "last_board_total": 47
 }

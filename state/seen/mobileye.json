@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T00:52:42.402267+00:00",
-  "last_count": 38,
+  "last_success": "2026-12-28T11:08:31.784562+00:00",
+  "last_count": 35,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -43,9 +43,9 @@
       "title": "Deep Learning Algorithm Team Lead - Object Perception",
       "first_seen": "2026-12-06T11:40:57.993690+00:00"
     },
-    "7e5223a3-ffe2-4d05-8ae7-07b26e48c049": {
+    "f8acdfa6-bd0d-4a64-a3e1-709d62e4c554": {
       "title": "Director of Release Management",
-      "first_seen": "2026-11-18T20:20:40.909411+00:00"
+      "first_seen": "2026-12-28T11:08:31.784562+00:00"
     },
     "ebef8b2d-9655-4fa8-a4b2-618291b9281e": {
       "title": "Experienced Data Project Manager",
@@ -63,25 +63,13 @@
       "title": "Experienced DFT Engineer",
       "first_seen": "2026-08-11T14:24:50.143668+00:00"
     },
-    "cf198663-8759-4f08-96c3-e564aca85d8d": {
-      "title": "Experienced Software Engineer - Data Systems & Tools",
-      "first_seen": "2026-10-12T21:12:11.890194+00:00"
-    },
     "4d129447-0cad-4b11-9825-e86b8fe09e47": {
       "title": "High-Speed Hardware Design - Technical Lead",
       "first_seen": "2026-08-16T12:53:50.849516+00:00"
     },
-    "ead24f46-ca30-46ff-bd04-2f19489cd7fd": {
-      "title": "IT Procurement and Budget Coordinator",
-      "first_seen": "2026-12-23T13:31:48.782637+00:00"
-    },
     "618a3df6-c072-4688-b518-bd9bef588a88": {
       "title": "Junior DFT Engineer",
       "first_seen": "2026-12-14T13:43:31.323130+00:00"
-    },
-    "3c50dbb9-0832-4fb6-8f35-0b8a618c11db": {
-      "title": "Junior Release Integrator",
-      "first_seen": "2026-12-23T13:31:48.782637+00:00"
     },
     "459dcdea-8e2e-4f7c-a25b-efcb348b4c8f": {
       "title": "Linux System Administrator",
@@ -156,5 +144,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 38
+  "last_board_total": 35
 }

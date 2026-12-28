@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-28T00:52:42.409415+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-28T11:08:31.794999+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
-    "5049440101": {
-      "title": "AI Product Owner",
-      "first_seen": "2026-12-09T20:32:20.393193+00:00"
-    },
     "5056262101": {
       "title": "Application Security Lead",
       "first_seen": "2026-12-10T09:21:57.787290+00:00"
@@ -72,5 +68,5 @@
       "first_seen": "2026-11-12T19:47:37.709085+00:00"
     }
   },
-  "last_board_total": 160
+  "last_board_total": 157
 }

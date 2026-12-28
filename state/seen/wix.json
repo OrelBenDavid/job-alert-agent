@@ -1,8 +1,16 @@
 {
-  "last_success": "2026-12-28T00:52:42.302955+00:00",
-  "last_count": 40,
+  "last_success": "2026-12-28T11:08:31.704401+00:00",
+  "last_count": 41,
   "consecutive_failures": 0,
   "jobs": {
+    "https://careers.wix.com/position/REF3097W-744000169098839": {
+      "title": "xEngineer (Backend-oriented) for Enterprise",
+      "first_seen": "2026-12-28T11:08:31.704401+00:00"
+    },
+    "https://careers.wix.com/position/oracle-6e649354-59c0-524d-8f4b-8648eb00d02d-T1798447872-744000169090479": {
+      "title": "Wix Store – Employee Experience Student",
+      "first_seen": "2026-12-28T11:08:31.704401+00:00"
+    },
     "https://careers.wix.com/position/oracle-68fda655-976c-5bb7-be36-57c65b5dc501-T1797176018-744000169042639": {
       "title": "Collector",
       "first_seen": "2026-12-27T12:59:43.983375+00:00"
@@ -69,10 +77,6 @@
     },
     "https://careers.wix.com/position/oracle-742b13eb-7d73-5bf5-8b36-1a2b1496f5ac-T1798036528-744000168776133": {
       "title": "Full Stack Growth Marketer",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/REF3097W-744000168727589": {
-      "title": "xEngineer (Backend-oriented) for Enterprise",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/REF3097W-744000168700834": {

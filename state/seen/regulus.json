@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T00:52:42.428444+00:00",
-  "last_count": 23,
+  "last_success": "2026-12-28T11:08:31.817196+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
     "3B.473": {
@@ -71,10 +71,6 @@
       "title": "Senior RF Engineer",
       "first_seen": "2026-10-19T20:31:01.100256+00:00"
     },
-    "02.C66": {
-      "title": "Senior Software Engineer (Rust / GPU)",
-      "first_seen": "2026-08-20T06:56:56.915754+00:00"
-    },
     "D9.C66": {
       "title": "System Engineer - Electronic Warfare Systems",
       "first_seen": "2026-11-16T19:29:33.196337+00:00"
@@ -96,5 +92,5 @@
       "first_seen": "2026-11-04T14:18:43.123162+00:00"
     }
   },
-  "last_board_total": 23
+  "last_board_total": 22
 }

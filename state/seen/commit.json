@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T00:52:42.332405+00:00",
-  "last_count": 49,
+  "last_success": "2026-12-28T11:08:31.735251+00:00",
+  "last_count": 50,
   "consecutive_failures": 0,
   "jobs": {
     "17.574": {
@@ -50,6 +50,10 @@
     "EA.37E": {
       "title": "DevOps Team Lead",
       "first_seen": "2026-10-09T01:08:59.421613+00:00"
+    },
+    "18.775": {
+      "title": "Director of Product Marketing",
+      "first_seen": "2026-12-28T11:08:31.735251+00:00"
     },
     "B5.778": {
       "title": "Forward Deployed Engineer (FDE)",
@@ -200,5 +204,5 @@
       "first_seen": "2026-10-12T21:12:11.505587+00:00"
     }
   },
-  "last_board_total": 124
+  "last_board_total": 127
 }

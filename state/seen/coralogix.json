@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-28T00:52:42.333879+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-28T11:08:31.736560+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
+    "F0.778": {
+      "title": "Account Manager, Enterprise",
+      "first_seen": "2026-12-28T11:08:31.736560+00:00"
+    },
     "B0.759": {
       "title": "Senior DevSecOps Engineer",
       "first_seen": "2026-12-17T12:47:34.664351+00:00"
@@ -20,5 +24,5 @@
       "first_seen": "2026-10-26T20:24:20.559658+00:00"
     }
   },
-  "last_board_total": 54
+  "last_board_total": 55
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T00:52:42.304401+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-28T11:08:31.706727+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "B5.652": {
@@ -13,10 +13,6 @@
     },
     "AB.560": {
       "title": "Data Scientist",
-      "first_seen": "2026-08-13T11:24:10.757126+00:00"
-    },
-    "0B.D6C": {
-      "title": "Growth Product Builder – Performance Marketing",
       "first_seen": "2026-08-13T11:24:10.757126+00:00"
     },
     "03.E6E": {
@@ -44,5 +40,5 @@
       "first_seen": "2026-08-13T11:24:10.757126+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 11
 }
