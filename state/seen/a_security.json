@@ -1,10 +1,10 @@
 {
-  "last_success": "2026-12-28T11:08:31.707583+00:00",
+  "last_success": "2026-12-28T22:17:28.690736+00:00",
   "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "8B.56F": {
-      "title": "Senior Product Manager",
+      "title": "Product Manager",
       "first_seen": "2026-12-22T16:36:48.349148+00:00"
     },
     "24.56B": {

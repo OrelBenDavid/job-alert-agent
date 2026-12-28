@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-28T11:08:31.744967+00:00",
+  "last_success": "2026-12-28T22:17:28.755748+00:00",
   "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
+    "78.775": {
+      "title": "Design Quality Engineer",
+      "first_seen": "2026-12-28T22:17:28.755748+00:00"
+    },
     "DB.474": {
       "title": "Global Clinical Training Manager",
       "first_seen": "2026-11-05T17:16:52.725569+00:00"
@@ -18,10 +22,6 @@
     "F9.27F": {
       "title": "Production Manager",
       "first_seen": "2026-09-10T11:06:08.984868+00:00"
-    },
-    "83.279": {
-      "title": "Senior Mechanical Engineer",
-      "first_seen": "2026-09-03T16:17:31.987240+00:00"
     },
     "B0.67A": {
       "title": "Senior Product Manager – Digital Health Platform",

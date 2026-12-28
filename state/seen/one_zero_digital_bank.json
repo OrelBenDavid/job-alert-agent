@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.798136+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-28T22:17:28.828789+00:00",
+  "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
     "B4.277": {
@@ -51,6 +51,10 @@
       "title": "Securities Sales Representative",
       "first_seen": "2026-12-17T12:47:34.748715+00:00"
     },
+    "8D.679": {
+      "title": "Strategic Partnerships Specialist",
+      "first_seen": "2026-12-28T22:17:28.828789+00:00"
+    },
     "11.77D": {
       "title": "TechOps Team Leader",
       "first_seen": "2026-12-17T19:38:47.378177+00:00"
@@ -72,5 +76,5 @@
       "first_seen": "2026-11-09T15:56:39.536111+00:00"
     }
   },
-  "last_board_total": 18
+  "last_board_total": 19
 }

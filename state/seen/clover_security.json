@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.734503+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-28T22:17:28.735866+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "E5.560": {
@@ -10,6 +10,10 @@
     "6D.370": {
       "title": "Internal Brand & Experience Manager",
       "first_seen": "2026-10-20T14:14:49.292063+00:00"
+    },
+    "68.77D": {
+      "title": "Sales Engineer",
+      "first_seen": "2026-12-28T22:17:28.735866+00:00"
     },
     "D9.956": {
       "title": "Security Researcher",
@@ -28,5 +32,5 @@
       "first_seen": "2026-11-01T19:29:19.129888+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 11
 }

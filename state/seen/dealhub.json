@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-28T11:08:31.742541+00:00",
+  "last_success": "2026-12-28T22:17:28.744679+00:00",
   "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
-    "D7.776": {
-      "title": "AI Senior Software Engineer",
-      "first_seen": "2026-12-27T12:59:44.040904+00:00"
-    },
     "06.65B": {
       "title": "Business Development Representative",
       "first_seen": "2026-08-13T11:24:19.173800+00:00"
@@ -58,6 +54,10 @@
     "09.E60": {
       "title": "Product Marketing Manager - GTM Content",
       "first_seen": "2026-08-13T11:24:19.173800+00:00"
+    },
+    "D7.776": {
+      "title": "Senior AI Software Engineer",
+      "first_seen": "2026-12-27T12:59:44.040904+00:00"
     },
     "76.573": {
       "title": "Senior Backend Software Engineer",

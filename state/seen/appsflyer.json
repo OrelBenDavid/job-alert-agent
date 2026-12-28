@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.715345+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-28T22:17:28.698970+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "8394076002": {
@@ -38,10 +38,6 @@
     "8899639002": {
       "title": "Senior Backend Software Engineer - 2943",
       "first_seen": "2026-12-14T13:43:31.198155+00:00"
-    },
-    "8693284002": {
-      "title": "Senior Data Engineer",
-      "first_seen": "2026-10-01T12:58:35.223548+00:00"
     },
     "8944334002": {
       "title": "Senior DevOps Platform Engineer",

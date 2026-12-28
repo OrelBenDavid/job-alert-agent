@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.749156+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-28T22:17:28.765614+00:00",
+  "last_count": 5,
   "consecutive_failures": 0,
   "jobs": {
     "19.57D": {
@@ -22,11 +22,7 @@
     "9F.26E": {
       "title": "Senior C++  Software Engineer",
       "first_seen": "2026-08-19T09:41:24.977539+00:00"
-    },
-    "FB.379": {
-      "title": "Technical Program Manager",
-      "first_seen": "2026-10-11T12:36:12.399380+00:00"
     }
   },
-  "last_board_total": 6
+  "last_board_total": 5
 }

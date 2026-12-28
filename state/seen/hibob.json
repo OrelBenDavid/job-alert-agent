@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-28T11:08:31.763840+00:00",
-  "last_count": 21,
+  "last_success": "2026-12-28T22:17:28.778013+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
+    "d3d56698-ab06-4fdb-bd5b-8985438ea2be": {
+      "title": "Cloud Security Engineer",
+      "first_seen": "2026-12-28T22:17:28.778013+00:00"
+    },
     "e521d78b-528d-4bc5-8423-ba042c49a689": {
       "title": "IT Specialist",
       "first_seen": "2026-12-27T19:35:02.417465+00:00"
@@ -35,13 +39,13 @@
       "title": "Finops Lead",
       "first_seen": "2026-11-08T17:52:13.211118+00:00"
     },
-    "52776098-6c07-4ff5-8d95-dcc5d29f54f2": {
-      "title": "Revenue Operations Business Partner, Marketing",
-      "first_seen": "2026-12-16T05:51:24.025392+00:00"
-    },
     "391498dd-d77a-460e-977a-00b5105927d6": {
       "title": "Sales Manager IL & CEE",
       "first_seen": "2026-11-02T21:39:34.078849+00:00"
+    },
+    "52776098-6c07-4ff5-8d95-dcc5d29f54f2": {
+      "title": "Revenue Operations Business Partner, Marketing",
+      "first_seen": "2026-12-16T05:51:24.025392+00:00"
     },
     "c098aa21-3aea-4877-91db-8ee28b3b3958": {
       "title": "Sales Engineering Manager – Israel & CEE",
@@ -88,5 +92,5 @@
       "first_seen": "2026-08-13T12:03:53.803704+00:00"
     }
   },
-  "last_board_total": 94
+  "last_board_total": 95
 }

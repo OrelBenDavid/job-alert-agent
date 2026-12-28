@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.712281+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-28T22:17:28.695389+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "EC.A6C": {
@@ -26,6 +26,10 @@
     "38.158": {
       "title": "Senior Software Engineer",
       "first_seen": "2026-12-27T12:59:43.994452+00:00"
+    },
+    "98.772": {
+      "title": "Solutions Architect",
+      "first_seen": "2026-12-28T22:17:28.695389+00:00"
     }
   },
   "last_board_total": 9

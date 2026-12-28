@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.743852+00:00",
-  "last_count": 40,
+  "last_success": "2026-12-28T22:17:28.746267+00:00",
+  "last_count": 41,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -131,6 +131,10 @@
       "title": "Software Engineer- AI Datacenter Orchestration Platform",
       "first_seen": "2026-11-03T23:10:41.025734+00:00"
     },
+    "38.77F": {
+      "title": "Supplier Quality Engineer",
+      "first_seen": "2026-12-28T22:17:28.746267+00:00"
+    },
     "33.E51": {
       "title": "System Architect",
       "first_seen": "2026-09-15T11:34:07.597510+00:00"
@@ -164,5 +168,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 52
+  "last_board_total": 53
 }

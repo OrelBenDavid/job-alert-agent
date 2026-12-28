@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-28T11:08:31.835145+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-28T22:17:28.871039+00:00",
+  "last_count": 11,
   "consecutive_failures": 0,
   "jobs": {
     "88.E47": {
@@ -35,6 +35,10 @@
       "title": "Graphic Designer - (Temporary for 9 months)",
       "first_seen": "2026-11-24T02:06:10.003044+00:00"
     },
+    "D2.67C": {
+      "title": "Head of Global Talent Acquisition",
+      "first_seen": "2026-12-28T22:17:28.871039+00:00"
+    },
     "04.47A": {
       "title": "Product Manager",
       "first_seen": "2026-10-20T14:14:49.902223+00:00"
@@ -44,5 +48,5 @@
       "first_seen": "2026-12-27T12:59:44.130929+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 13
 }

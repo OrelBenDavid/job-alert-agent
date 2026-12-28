@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-28T11:08:31.817196+00:00",
+  "last_success": "2026-12-28T22:17:28.851439+00:00",
   "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
@@ -63,13 +63,13 @@
       "title": "Senior Hardware Engineer",
       "first_seen": "2026-11-08T17:52:13.267011+00:00"
     },
-    "23.171": {
-      "title": "Senior Real-Time Embedded Software Engineer (C++)",
-      "first_seen": "2026-09-22T16:46:17.004247+00:00"
-    },
     "63.470": {
       "title": "Senior RF Engineer",
       "first_seen": "2026-10-19T20:31:01.100256+00:00"
+    },
+    "48.778": {
+      "title": "Software Team Lead (Rust / C++)",
+      "first_seen": "2026-12-28T22:17:28.851439+00:00"
     },
     "D9.C66": {
       "title": "System Engineer - Electronic Warfare Systems",
