@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-28T22:17:28.823671+00:00",
-  "last_count": 20,
+  "last_success": "2026-12-29T06:53:31.019139+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
+    "8950233": {
+      "title": "Sr. Counsel",
+      "first_seen": "2026-12-29T06:53:31.019139+00:00"
+    },
     "8947304": {
       "title": "Graphic Designer",
       "first_seen": "2026-12-28T11:08:31.789248+00:00"
@@ -84,5 +88,5 @@
       "first_seen": "2026-12-23T20:33:30.084253+00:00"
     }
   },
-  "last_board_total": 56
+  "last_board_total": 57
 }
