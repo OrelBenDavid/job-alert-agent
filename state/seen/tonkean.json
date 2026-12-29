@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-29T17:05:56.963176+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-29T23:24:29.031002+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
+    "1393d6dc-dffe-4147-84c7-1583aee34ff1": {
+      "title": "Lead Software Engineer, AI & Engineering Acceleration",
+      "first_seen": "2026-12-29T23:24:29.031002+00:00"
+    },
     "2fc80472-de52-49ff-8351-ee12979a1d51": {
       "title": "Senior Product Manager",
       "first_seen": "2026-08-18T19:28:38.359071+00:00"
@@ -16,5 +20,5 @@
       "first_seen": "2026-12-21T22:28:39.932186+00:00"
     }
   },
-  "last_board_total": 3
+  "last_board_total": 4
 }
