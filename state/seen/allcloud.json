@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:30.972417+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-29T17:05:56.898856+00:00",
+  "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
     "93.673": {
@@ -23,6 +23,10 @@
       "title": "BI & Data Engineer",
       "first_seen": "2026-12-24T01:19:13.471155+00:00"
     },
+    "18.77C": {
+      "title": "Customer Success Manager",
+      "first_seen": "2026-12-29T17:05:56.898856+00:00"
+    },
     "90.570": {
       "title": "D&A - Generative AI Engineer",
       "first_seen": "2026-12-01T15:43:02.730945+00:00"
@@ -42,6 +46,10 @@
     "1B.472": {
       "title": "G&A - Assistant Financial Controller (Maternity Cover)",
       "first_seen": "2026-11-02T21:39:34.012118+00:00"
+    },
+    "27.777": {
+      "title": "IT Team Lead",
+      "first_seen": "2026-12-29T17:05:56.898856+00:00"
     },
     "7A.474": {
       "title": "Marketing Cloud Consultant",
@@ -64,5 +72,5 @@
       "first_seen": "2026-12-23T13:31:48.690599+00:00"
     }
   },
-  "last_board_total": 30
+  "last_board_total": 32
 }

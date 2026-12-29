@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:30.994714+00:00",
-  "last_count": 14,
+  "last_success": "2026-12-29T17:05:56.925914+00:00",
+  "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
     "BE.474": {
@@ -43,10 +43,6 @@
       "title": "Senior Software Engineer",
       "first_seen": "2026-11-15T16:13:48.175863+00:00"
     },
-    "71.343": {
-      "title": "Technical Program Manager",
-      "first_seen": "2026-12-24T10:02:09.245515+00:00"
-    },
     "AE.D38": {
       "title": "Test Development Engineer - Israel",
       "first_seen": "2026-11-11T10:40:02.421750+00:00"
@@ -60,5 +56,5 @@
       "first_seen": "2026-11-11T10:40:02.421750+00:00"
     }
   },
-  "last_board_total": 19
+  "last_board_total": 18
 }

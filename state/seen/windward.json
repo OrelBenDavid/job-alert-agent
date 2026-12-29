@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:31.037354+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-29T17:05:56.978980+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "81f65997-83d8-4f3b-86f2-84914edcbcef": {
@@ -10,7 +10,11 @@
     "e53e6ccb-30b4-4254-b15f-2414c7a59184": {
       "title": "Product Manager - Core Application",
       "first_seen": "2026-12-23T20:33:30.166879+00:00"
+    },
+    "fe8cb8a8-4bd3-413a-8b1e-c91271408293": {
+      "title": "Maritime Analyst - Russia",
+      "first_seen": "2026-12-29T17:05:56.978980+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 10
 }

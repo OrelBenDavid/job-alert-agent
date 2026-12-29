@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:30.978558+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-29T17:05:56.904012+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "D7.37B": {
@@ -22,7 +22,11 @@
     "B4.478": {
       "title": "Planning and Control Manager",
       "first_seen": "2026-10-21T11:36:47.974677+00:00"
+    },
+    "19.77E": {
+      "title": "Senior RF Hardware Engineer",
+      "first_seen": "2026-12-29T17:05:56.904012+00:00"
     }
   },
-  "last_board_total": 8
+  "last_board_total": 9
 }

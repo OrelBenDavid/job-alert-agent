@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:30.973405+00:00",
-  "last_count": 16,
+  "last_success": "2026-12-29T17:05:56.899821+00:00",
+  "last_count": 17,
   "consecutive_failures": 0,
   "jobs": {
     "8394076002": {
@@ -43,17 +43,21 @@
       "title": "Senior DevOps Platform Engineer",
       "first_seen": "2026-11-16T19:29:33.034545+00:00"
     },
+    "9001347002": {
+      "title": "Senior DFIR Engineer",
+      "first_seen": "2026-12-29T17:05:56.899821+00:00"
+    },
     "8855377002": {
       "title": "Senior PR&D Program Manager",
       "first_seen": "2026-09-30T09:34:02.251844+00:00"
     },
-    "8938973002": {
-      "title": "Senior Product Manager",
-      "first_seen": "2026-11-12T19:47:36.812045+00:00"
-    },
     "8985231002": {
       "title": "Senior Product Manager",
       "first_seen": "2026-12-15T11:56:50.291133+00:00"
+    },
+    "8938973002": {
+      "title": "Senior Product Manager",
+      "first_seen": "2026-11-12T19:47:36.812045+00:00"
     },
     "8852064002": {
       "title": "Senior Software Engineer",
@@ -68,5 +72,5 @@
       "first_seen": "2026-10-05T21:57:14.670358+00:00"
     }
   },
-  "last_board_total": 39
+  "last_board_total": 40
 }

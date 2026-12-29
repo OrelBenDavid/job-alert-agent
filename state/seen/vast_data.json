@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:31.035204+00:00",
-  "last_count": 40,
+  "last_success": "2026-12-29T17:05:56.976069+00:00",
+  "last_count": 41,
   "consecutive_failures": 0,
   "jobs": {
     "BF.546": {
@@ -31,6 +31,10 @@
       "title": "Frontend Developer",
       "first_seen": "2026-11-29T17:37:54.112257+00:00"
     },
+    "48.779": {
+      "title": "General Application – Top Talent",
+      "first_seen": "2026-12-29T17:05:56.976069+00:00"
+    },
     "8F.946": {
       "title": "Graduate QA Automation Engineer",
       "first_seen": "2026-08-13T11:24:49.422813+00:00"
@@ -52,7 +56,7 @@
       "first_seen": "2026-10-15T16:47:47.367480+00:00"
     },
     "DB.47F": {
-      "title": "Office & Welfare Admin (Student / Temp)",
+      "title": "Office Operations & Administrative Support (Student / Temp)",
       "first_seen": "2026-11-03T16:57:45.105152+00:00"
     },
     "96.616": {
@@ -164,5 +168,5 @@
       "first_seen": "2026-08-13T11:24:49.422813+00:00"
     }
   },
-  "last_board_total": 270
+  "last_board_total": 271
 }

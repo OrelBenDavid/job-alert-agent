@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:30.976418+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-29T17:05:56.902126+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "29.477": {
@@ -43,10 +43,6 @@
       "title": "Senior Technical Product Manager",
       "first_seen": "2026-08-13T11:24:10.791826+00:00"
     },
-    "6A.477": {
-      "title": "Service Operations Specialist",
-      "first_seen": "2026-11-01T13:07:06.175226+00:00"
-    },
     "BF.577": {
       "title": "Software Architect",
       "first_seen": "2026-11-30T22:19:42.358127+00:00"
@@ -56,5 +52,5 @@
       "first_seen": "2026-09-17T11:28:45.537040+00:00"
     }
   },
-  "last_board_total": 26
+  "last_board_total": 25
 }

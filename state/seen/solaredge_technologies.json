@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:31.030945+00:00",
-  "last_count": 35,
+  "last_success": "2026-12-29T17:05:56.954699+00:00",
+  "last_count": 36,
   "consecutive_failures": 0,
   "jobs": {
     "22.A6A": {
@@ -18,6 +18,10 @@
     "3A.674": {
       "title": "ATE HW Engineer",
       "first_seen": "2026-12-28T22:17:28.864645+00:00"
+    },
+    "52.77F": {
+      "title": "ATE Mechanical Engineer",
+      "first_seen": "2026-12-29T17:05:56.954699+00:00"
     },
     "93.76F": {
       "title": "ATE Testers Technician (Level 2)",
@@ -50,6 +54,10 @@
     "DB.270": {
       "title": "Embedded Software Engineer",
       "first_seen": "2026-11-22T11:00:37.060908+00:00"
+    },
+    "C8.77F": {
+      "title": "Finance Business Partner, FP&A",
+      "first_seen": "2026-12-29T17:05:56.954699+00:00"
     },
     "A1.361": {
       "title": "Hardware Engineer",
@@ -131,10 +139,6 @@
       "title": "Technical Service Engineer - Tier 3",
       "first_seen": "2026-12-17T12:47:34.796979+00:00"
     },
-    "7B.761": {
-      "title": "Technical Service Specialist - Tier 1",
-      "first_seen": "2026-08-13T11:24:41.058684+00:00"
-    },
     "58.E64": {
       "title": "אחזקת מבנה",
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
@@ -144,5 +148,5 @@
       "first_seen": "2026-08-19T09:41:25.825066+00:00"
     }
   },
-  "last_board_total": 107
+  "last_board_total": 108
 }

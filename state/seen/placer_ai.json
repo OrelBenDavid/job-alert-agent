@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-29T06:53:31.023709+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-29T17:05:56.946567+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "7958129003": {
@@ -15,14 +15,10 @@
       "title": "DevSecOps Engineer",
       "first_seen": "2026-12-11T05:43:31.208069+00:00"
     },
-    "8220702003": {
-      "title": "Senior Backend Engineer - Data",
-      "first_seen": "2026-12-01T15:43:02.812288+00:00"
-    },
     "8239907003": {
       "title": "Senior Data Scientist- Feeds",
       "first_seen": "2026-12-22T16:36:48.590958+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 16
 }

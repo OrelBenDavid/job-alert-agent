@@ -1,8 +1,12 @@
 {
-  "last_success": "2026-12-29T06:53:30.969378+00:00",
-  "last_count": 38,
+  "last_success": "2026-12-29T17:05:56.875689+00:00",
+  "last_count": 39,
   "consecutive_failures": 0,
   "jobs": {
+    "https://careers.wix.com/position/oracle-f9f9d5ad-229a-56f7-9b30-d5296de9c974-T1798462399-744000169243375": {
+      "title": "Senior Enterprise Account Manager",
+      "first_seen": "2026-12-29T17:05:56.875689+00:00"
+    },
     "https://careers.wix.com/position/REF3097W-744000169098839": {
       "title": "xEngineer (Backend-oriented) for Enterprise",
       "first_seen": "2026-12-28T11:08:31.704401+00:00"
