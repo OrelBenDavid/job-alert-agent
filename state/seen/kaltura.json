@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T14:01:01.272912+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-30T23:49:35.762145+00:00",
+  "last_count": 16,
   "consecutive_failures": 0,
   "jobs": {
     "96.37A": {
@@ -47,6 +47,10 @@
       "title": "Sales Coordinator",
       "first_seen": "2026-12-24T10:02:09.248009+00:00"
     },
+    "49.777": {
+      "title": "Senior Application Security Team Lead",
+      "first_seen": "2026-12-30T23:49:35.762145+00:00"
+    },
     "5F.479": {
       "title": "Senior Backend Engineer – AI Platform",
       "first_seen": "2026-11-10T01:25:33.048732+00:00"
@@ -64,5 +68,5 @@
       "first_seen": "2026-11-15T16:13:48.190583+00:00"
     }
   },
-  "last_board_total": 27
+  "last_board_total": 28
 }

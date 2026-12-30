@@ -1,32 +1,32 @@
 {
-  "last_run_at": "2026-12-30T14:01:01.353722+00:00",
+  "last_run_at": "2026-12-30T23:49:35.833060+00:00",
   "last_run": {
     "role": {
-      "target_role": 22,
-      "off_target": 6,
-      "unclassified_sent": 10,
+      "target_role": 9,
+      "off_target": 10,
+      "unclassified_sent": 6,
       "unclassified_dropped": 0
     },
     "experience": {
-      "rejected_by_title": 12,
-      "passed_with_number": 1,
-      "rejected_with_number": 12,
-      "undetermined": 4,
-      "undetermined_signals": 3
+      "rejected_by_title": 6,
+      "passed_with_number": 0,
+      "rejected_with_number": 3,
+      "undetermined": 5,
+      "undetermined_signals": 1
     }
   },
   "totals": {
     "experience": {
-      "rejected_by_title": 2561,
+      "rejected_by_title": 2567,
       "passed_with_number": 156,
-      "rejected_with_number": 1059,
-      "undetermined": 818,
-      "undetermined_signals": 262
+      "rejected_with_number": 1062,
+      "undetermined": 823,
+      "undetermined_signals": 263
     },
     "role": {
-      "target_role": 3431,
-      "off_target": 1291,
-      "unclassified_sent": 1221,
+      "target_role": 3440,
+      "off_target": 1301,
+      "unclassified_sent": 1227,
       "unclassified_dropped": 0
     }
   }

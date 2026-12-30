@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-12-30T14:01:01.330756+00:00",
-  "last_count": 8,
+  "last_success": "2026-12-30T23:49:35.809674+00:00",
+  "last_count": 7,
   "consecutive_failures": 0,
   "jobs": {
     "4B.57F": {
       "title": "Business Development Project Manager",
       "first_seen": "2026-11-25T19:06:16.005273+00:00"
-    },
-    "37.473": {
-      "title": "Head of Customer Experience & Success",
-      "first_seen": "2026-10-26T12:44:14.757238+00:00"
     },
     "22.77F": {
       "title": "Head of Finance",
@@ -36,5 +32,5 @@
       "first_seen": "2026-11-25T08:08:23.504653+00:00"
     }
   },
-  "last_board_total": 23
+  "last_board_total": 22
 }

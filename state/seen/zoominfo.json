@@ -1,14 +1,10 @@
 {
-  "last_success": "2026-12-30T14:01:01.353064+00:00",
-  "last_count": 7,
+  "last_success": "2026-12-30T23:49:35.832465+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "8561605002": {
       "title": "Lead Product Analyst – Product Analytics",
-      "first_seen": "2026-08-18T19:28:38.383070+00:00"
-    },
-    "8561611002": {
-      "title": "Principal Product Analyst- Product Analytics",
       "first_seen": "2026-08-18T19:28:38.383070+00:00"
     },
     "8561615002": {
@@ -32,5 +28,5 @@
       "first_seen": "2026-12-09T20:32:20.468273+00:00"
     }
   },
-  "last_board_total": 71
+  "last_board_total": 69
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T14:01:01.273331+00:00",
-  "last_count": 29,
+  "last_success": "2026-12-30T23:49:35.762552+00:00",
+  "last_count": 31,
   "consecutive_failures": 0,
   "jobs": {
     "53.764": {
@@ -10,6 +10,10 @@
     "3E.577": {
       "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
       "first_seen": "2026-11-30T22:19:42.443442+00:00"
+    },
+    "14.27B": {
+      "title": "Assistant Controller",
+      "first_seen": "2026-12-30T23:49:35.762552+00:00"
     },
     "BF.476": {
       "title": "Brand Designer",
@@ -30,6 +34,10 @@
     "71.673": {
       "title": "Drone Software Engineer (FC & Edge Compute)",
       "first_seen": "2026-12-03T19:27:16.051136+00:00"
+    },
+    "D9.779": {
+      "title": "FP&A Business Partner",
+      "first_seen": "2026-12-30T23:49:35.762552+00:00"
     },
     "B1.67A": {
       "title": "FPV Drone Pilot & Integrator",
@@ -120,5 +128,5 @@
       "first_seen": "2026-11-26T16:44:07.701705+00:00"
     }
   },
-  "last_board_total": 61
+  "last_board_total": 63
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T14:01:01.306827+00:00",
-  "last_count": 10,
+  "last_success": "2026-12-30T23:49:35.801223+00:00",
+  "last_count": 12,
   "consecutive_failures": 0,
   "jobs": {
     "3E.576": {
@@ -19,6 +19,10 @@
       "title": "DevOps Engineer",
       "first_seen": "2026-11-26T16:44:07.777077+00:00"
     },
+    "C9.770": {
+      "title": "Enterprise Customer Success Manager, EMEA",
+      "first_seen": "2026-12-30T23:49:35.801223+00:00"
+    },
     "BD.67A-E3.20E": {
       "title": "Founding Account Executive, Riverside Labs",
       "first_seen": "2026-12-16T16:59:41.196221+00:00"
@@ -30,6 +34,10 @@
     "70.678": {
       "title": "IT Specialist",
       "first_seen": "2026-12-02T15:00:58.866705+00:00"
+    },
+    "B9.77F": {
+      "title": "Mid-Market Customer Success Manager, EMEA",
+      "first_seen": "2026-12-30T23:49:35.801223+00:00"
     },
     "F8.676": {
       "title": "Senior Automation Developer",
@@ -44,5 +52,5 @@
       "first_seen": "2026-09-27T11:52:38.240037+00:00"
     }
   },
-  "last_board_total": 25
+  "last_board_total": 27
 }

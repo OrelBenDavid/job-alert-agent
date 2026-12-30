@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T14:01:01.284113+00:00",
-  "last_count": 38,
+  "last_success": "2026-12-30T23:49:35.775017+00:00",
+  "last_count": 39,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -66,6 +66,10 @@
     "4d129447-0cad-4b11-9825-e86b8fe09e47": {
       "title": "High-Speed Hardware Design - Technical Lead",
       "first_seen": "2026-08-16T12:53:50.849516+00:00"
+    },
+    "8cca401d-5a7a-4b07-b151-158473b21da4": {
+      "title": "Integration Developer and Implementation Specialist - Maternity Leave Replacement (12 months)",
+      "first_seen": "2026-12-30T23:49:35.775017+00:00"
     },
     "fffb9601-ec01-4f84-b021-905146110b25": {
       "title": "IT DevOps Team Lead",
@@ -156,5 +160,5 @@
       "first_seen": "2026-10-25T15:58:07.767024+00:00"
     }
   },
-  "last_board_total": 39
+  "last_board_total": 40
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T14:01:01.260110+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-30T23:49:35.747766+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "5b41fb85-7d2a-4186-a26a-94f9afb66973": {
@@ -38,7 +38,11 @@
     "016007c5-b5c7-4798-a8f3-09880f7d098e": {
       "title": "Senior User Acquisition Manager",
       "first_seen": "2026-12-27T19:35:02.419958+00:00"
+    },
+    "24f10496-37eb-4caa-97c8-1d4d94239e6d": {
+      "title": "Strategic Finance Manager",
+      "first_seen": "2026-12-30T23:49:35.747766+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 10
 }
