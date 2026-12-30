@@ -1,8 +1,16 @@
 {
-  "last_success": "2026-12-24T10:03:46.438598+00:00",
-  "last_count": 17,
+  "last_success": "2026-12-30T13:01:29.678548+00:00",
+  "last_count": 15,
   "consecutive_failures": 0,
   "jobs": {
+    "R-106587": {
+      "title": "Global Distribution and Customer Logistics Manager",
+      "first_seen": "2026-12-30T13:01:29.678548+00:00"
+    },
+    "R-117765": {
+      "title": "Senior Systems Engineer",
+      "first_seen": "2026-12-30T13:01:29.678548+00:00"
+    },
     "R-116788": {
       "title": "Immunology Team Manager",
       "first_seen": "2026-12-20T17:08:26.585510+00:00"
@@ -10,10 +18,6 @@
     "R-093278": {
       "title": "Quality Engineer",
       "first_seen": "2026-10-22T11:36:42.425048+00:00"
-    },
-    "R-115187": {
-      "title": "Medical Science Liaison",
-      "first_seen": "2026-12-13T05:54:12.038357+00:00"
     },
     "R-115015": {
       "title": "Medical Science Liaison",
@@ -27,21 +31,9 @@
       "title": "NPD Quality Engineer",
       "first_seen": "2026-11-25T08:08:23.235475+00:00"
     },
-    "R-111595": {
-      "title": "Associate Product Specialist- South",
-      "first_seen": "2026-11-21T10:52:19.470309+00:00"
-    },
     "R-111255": {
       "title": "Computing Platform Engineer (CPE)",
       "first_seen": "2026-11-21T10:52:19.470309+00:00"
-    },
-    "R-109017": {
-      "title": "Engineering Team Leader",
-      "first_seen": "2026-11-15T16:13:48.190021+00:00"
-    },
-    "R-110146": {
-      "title": "R&D Project Manager",
-      "first_seen": "2026-11-11T19:29:47.838016+00:00"
     },
     "R-108324": {
       "title": "Digital Board design and FPGA",
@@ -72,5 +64,5 @@
       "first_seen": "2026-09-23T11:20:30.197202+00:00"
     }
   },
-  "last_board_total": 18
+  "last_board_total": 16
 }

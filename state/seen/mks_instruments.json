@@ -1,8 +1,20 @@
 {
-  "last_success": "2026-12-24T10:03:46.447324+00:00",
-  "last_count": 24,
+  "last_success": "2026-12-30T13:01:32.845228+00:00",
+  "last_count": 25,
   "consecutive_failures": 0,
   "jobs": {
+    "R25256": {
+      "title": "Accounting Support/ מנהל.ת חשבונות זמני.ת לשנה",
+      "first_seen": "2026-12-30T13:01:32.845228+00:00"
+    },
+    "R25257": {
+      "title": "Accounting Support/ מנהל.ת חשבונות זמני.ת לשנה",
+      "first_seen": "2026-12-30T13:01:32.845228+00:00"
+    },
+    "R25250": {
+      "title": "SAP Engineer / Developer",
+      "first_seen": "2026-12-30T13:01:32.845228+00:00"
+    },
     "R24771": {
       "title": "Junior Brushless Motor Control Engineer",
       "first_seen": "2026-12-17T05:37:32.280390+00:00"
@@ -55,10 +67,6 @@
       "title": "Global calibration engineer / מהנדס/ת כיול גלובלי",
       "first_seen": "2026-11-12T19:47:37.383231+00:00"
     },
-    "R20637": {
-      "title": "Software Engineer student",
-      "first_seen": "2026-11-09T15:56:39.092846+00:00"
-    },
     "R23670": {
       "title": "Production Tech 2 טכנאי/ת בד\"ס",
       "first_seen": "2026-11-10T10:57:45.130639+00:00"
@@ -66,10 +74,6 @@
     "R23487": {
       "title": "Mechanical Engineer/מהנדס/ת מכונות",
       "first_seen": "2026-11-05T17:16:52.771590+00:00"
-    },
-    "R23740": {
-      "title": "Senior Software Engineer",
-      "first_seen": "2026-10-28T20:11:58.106547+00:00"
     },
     "R23474": {
       "title": "Assembler /מרכיב/ה מכאני/ת",
@@ -100,5 +104,5 @@
       "first_seen": "2026-08-18T22:29:25.515378+00:00"
     }
   },
-  "last_board_total": 25
+  "last_board_total": 26
 }
