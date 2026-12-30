@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.180591+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-30T14:01:01.280363+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "4897255101": {
@@ -10,15 +10,7 @@
     "5016457101": {
       "title": "Principal Data Platform Engineer",
       "first_seen": "2026-10-26T20:24:20.627911+00:00"
-    },
-    "5007969101": {
-      "title": "Senior Data Scientist",
-      "first_seen": "2026-11-01T19:29:19.169229+00:00"
-    },
-    "5054489101": {
-      "title": "Senior Software Engineer",
-      "first_seen": "2026-11-29T17:37:54.075328+00:00"
     }
   },
-  "last_board_total": 5
+  "last_board_total": 3
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.182101+00:00",
-  "last_count": 5,
+  "last_success": "2026-12-30T14:01:01.281764+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "f4a655af-c35f-4efc-90ee-fc30889b510f": {
@@ -15,14 +15,10 @@
       "title": "Digital Success Manager",
       "first_seen": "2026-10-13T16:52:25.839671+00:00"
     },
-    "fabd644a-0913-4b5c-bcf2-a994aa9831a8": {
-      "title": "Account Manager & Customer Success Manager, International",
-      "first_seen": "2026-11-10T19:36:40.197077+00:00"
-    },
     "0f8cf12e-f48b-4b8d-9b5b-3f16d9564256": {
       "title": "Business Development Representative (BDR)",
       "first_seen": "2026-11-29T17:37:54.076144+00:00"
     }
   },
-  "last_board_total": 10
+  "last_board_total": 8
 }

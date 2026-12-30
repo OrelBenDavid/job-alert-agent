@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-30T05:56:24.150119+00:00",
+  "last_success": "2026-12-30T14:01:01.231849+00:00",
   "last_count": 18,
   "consecutive_failures": 0,
   "jobs": {
@@ -14,10 +14,6 @@
     "56.070": {
       "title": "Customer Success Manager",
       "first_seen": "2026-08-17T15:33:10.321829+00:00"
-    },
-    "C6.464": {
-      "title": "Director of Customer Success Operations",
-      "first_seen": "2026-09-16T11:21:29.960374+00:00"
     },
     "A3.753": {
       "title": "Enterprise Account Executive",
@@ -34,6 +30,10 @@
     "EE.479": {
       "title": "HRBP & Senior Talent Acquisition",
       "first_seen": "2026-11-09T15:56:38.597394+00:00"
+    },
+    "99.772": {
+      "title": "IT Specialist",
+      "first_seen": "2026-12-30T14:01:01.231849+00:00"
     },
     "43.67E": {
       "title": "Onboarding Manager",

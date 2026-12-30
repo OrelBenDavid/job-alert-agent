@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.138752+00:00",
-  "last_count": 43,
+  "last_success": "2026-12-30T14:01:01.215831+00:00",
+  "last_count": 44,
   "consecutive_failures": 0,
   "jobs": {
     "4951235101": {
@@ -58,6 +58,10 @@
     "4363008101": {
       "title": "Network Automation Engineer",
       "first_seen": "2026-11-04T14:18:42.995279+00:00"
+    },
+    "5088182101": {
+      "title": "Network & Security Researcher",
+      "first_seen": "2026-12-30T14:01:01.215831+00:00"
     },
     "4908469101": {
       "title": "Payroll Admin",
@@ -131,14 +135,6 @@
       "title": "Software Architect",
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     },
-    "5030360101": {
-      "title": "Software Engineer",
-      "first_seen": "2026-11-10T19:36:40.115616+00:00"
-    },
-    "5024653101": {
-      "title": "Software Engineer",
-      "first_seen": "2026-11-03T16:57:44.503344+00:00"
-    },
     "5036503101": {
       "title": "Software Engineer",
       "first_seen": "2026-11-17T15:51:27.161943+00:00"
@@ -146,6 +142,14 @@
     "5030362101": {
       "title": "Software Engineer",
       "first_seen": "2026-11-10T19:36:40.115616+00:00"
+    },
+    "5030360101": {
+      "title": "Software Engineer",
+      "first_seen": "2026-11-10T19:36:40.115616+00:00"
+    },
+    "5024653101": {
+      "title": "Software Engineer",
+      "first_seen": "2026-11-03T16:57:44.503344+00:00"
     },
     "5028381101": {
       "title": "Software Engineer Data Platform",
@@ -176,5 +180,5 @@
       "first_seen": "2026-12-17T19:38:47.313740+00:00"
     }
   },
-  "last_board_total": 101
+  "last_board_total": 102
 }

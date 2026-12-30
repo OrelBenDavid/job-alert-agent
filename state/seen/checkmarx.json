@@ -1,12 +1,16 @@
 {
-  "last_success": "2026-12-30T05:56:24.141071+00:00",
-  "last_count": 1,
+  "last_success": "2026-12-30T14:01:01.221105+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "46.57C": {
       "title": "GRC Manager",
       "first_seen": "2026-12-29T17:05:56.905512+00:00"
+    },
+    "E8.770": {
+      "title": "Senior Security Researcher",
+      "first_seen": "2026-12-30T14:01:01.221105+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 13
 }

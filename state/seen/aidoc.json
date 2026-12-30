@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.103073+00:00",
-  "last_count": 31,
+  "last_success": "2026-12-30T14:01:01.181240+00:00",
+  "last_count": 29,
   "consecutive_failures": 0,
   "jobs": {
     "4876551101": {
@@ -42,10 +42,6 @@
     "4941568101": {
       "title": "Director of GenAI Operations",
       "first_seen": "2026-08-23T09:01:19.731952+00:00"
-    },
-    "4965332101": {
-      "title": "Director of IT Security",
-      "first_seen": "2026-09-01T14:06:10.552096+00:00"
     },
     "5009493101": {
       "title": "Engineering Team Lead",
@@ -119,14 +115,10 @@
       "title": "Staff Software Engineer",
       "first_seen": "2026-08-23T09:01:19.731952+00:00"
     },
-    "4952195101": {
-      "title": "Strategic Product Analyst",
-      "first_seen": "2026-11-24T23:49:58.085781+00:00"
-    },
     "5028169101": {
       "title": "Technical Support Engineer",
       "first_seen": "2026-11-05T17:16:52.278215+00:00"
     }
   },
-  "last_board_total": 42
+  "last_board_total": 40
 }

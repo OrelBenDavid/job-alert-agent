@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-30T05:56:24.141350+00:00",
+  "last_success": "2026-12-30T14:01:01.221453+00:00",
   "last_count": 13,
   "consecutive_failures": 0,
   "jobs": {
@@ -19,6 +19,10 @@
       "title": "DevOps Engineer",
       "first_seen": "2026-12-22T16:36:48.376781+00:00"
     },
+    "67.675": {
+      "title": "Director of Finance",
+      "first_seen": "2026-12-30T14:01:01.221453+00:00"
+    },
     "F8.778": {
       "title": "Helpdesk & IT Operations Manager",
       "first_seen": "2026-12-29T17:05:56.905688+00:00"
@@ -30,10 +34,6 @@
     "A3.670": {
       "title": "Network Researcher Team Lead",
       "first_seen": "2026-12-13T21:15:46.005377+00:00"
-    },
-    "EA.471": {
-      "title": "Security Data Analyst",
-      "first_seen": "2026-11-05T17:16:52.292946+00:00"
     },
     "0A.57D": {
       "title": "Senior Product Manager",

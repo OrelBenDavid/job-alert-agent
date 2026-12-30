@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.100158+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-30T14:01:01.171826+00:00",
+  "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
     "B5.652": {
@@ -31,14 +31,10 @@
       "title": "Product Manager",
       "first_seen": "2026-08-13T11:24:10.757126+00:00"
     },
-    "BC.A60": {
-      "title": "Senior Data Analyst",
-      "first_seen": "2026-08-13T11:24:10.757126+00:00"
-    },
     "B3.D67": {
       "title": "User Acquisition Manager",
       "first_seen": "2026-08-13T11:24:10.757126+00:00"
     }
   },
-  "last_board_total": 9
+  "last_board_total": 8
 }

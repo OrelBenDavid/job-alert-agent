@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-30T05:56:24.207170+00:00",
-  "last_count": 6,
+  "last_success": "2026-12-30T14:01:01.307661+00:00",
+  "last_count": 8,
   "consecutive_failures": 0,
   "jobs": {
     "4563418009": {
       "title": "Backend Engineer - Core Platform",
       "first_seen": "2026-12-22T16:36:48.607797+00:00"
+    },
+    "4563458009": {
+      "title": "Backend Software Engineer - Cloud & AI Agent Team",
+      "first_seen": "2026-12-30T14:01:01.307661+00:00"
     },
     "4554515009": {
       "title": "Chief Information Security Officer (CISO)",
@@ -14,6 +18,10 @@
     "4563442009": {
       "title": "LLM Infrastructure Engineer",
       "first_seen": "2026-12-22T16:36:48.607797+00:00"
+    },
+    "4549642009": {
+      "title": "QA Engineer",
+      "first_seen": "2026-12-30T14:01:01.307661+00:00"
     },
     "4525471009": {
       "title": "Red Team Developer",
@@ -28,5 +36,5 @@
       "first_seen": "2026-12-22T22:55:15.916641+00:00"
     }
   },
-  "last_board_total": 11
+  "last_board_total": 13
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.216111+00:00",
-  "last_count": 11,
+  "last_success": "2026-12-30T14:01:01.331988+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "88.E47": {
@@ -31,22 +31,14 @@
       "title": "FP&A Analyst",
       "first_seen": "2026-08-26T13:07:18.688200+00:00"
     },
-    "5C.47F": {
-      "title": "Graphic Designer - (Temporary for 9 months)",
-      "first_seen": "2026-11-24T02:06:10.003044+00:00"
-    },
     "04.47A": {
       "title": "Product Manager",
       "first_seen": "2026-10-20T14:14:49.902223+00:00"
-    },
-    "DB.47E": {
-      "title": "Senior Technical Artist",
-      "first_seen": "2026-12-27T12:59:44.130929+00:00"
     },
     "09.77E": {
       "title": "UI UX Designer",
       "first_seen": "2026-12-29T17:05:56.958419+00:00"
     }
   },
-  "last_board_total": 13
+  "last_board_total": 12
 }

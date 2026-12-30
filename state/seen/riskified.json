@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.205605+00:00",
-  "last_count": 21,
+  "last_success": "2026-12-30T14:01:01.306123+00:00",
+  "last_count": 22,
   "consecutive_failures": 0,
   "jobs": {
     "8961954002": {
@@ -63,6 +63,10 @@
       "title": "Revenue Enablement Manager EMEA + APAC",
       "first_seen": "2026-12-16T05:51:24.101612+00:00"
     },
+    "8996572002": {
+      "title": "Revenue Operations Manager",
+      "first_seen": "2026-12-30T14:01:01.306123+00:00"
+    },
     "8962309002": {
       "title": "Sales Engineer",
       "first_seen": "2026-11-25T19:06:15.987368+00:00"
@@ -88,5 +92,5 @@
       "first_seen": "2026-11-08T17:52:13.268735+00:00"
     }
   },
-  "last_board_total": 47
+  "last_board_total": 48
 }

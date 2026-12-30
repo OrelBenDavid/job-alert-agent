@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-30T05:56:24.143419+00:00",
-  "last_count": 15,
+  "last_success": "2026-12-30T14:01:01.223715+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
-    "6288464004": {
-      "title": "Account Executive - SMB",
-      "first_seen": "2026-12-11T05:43:31.120933+00:00"
-    },
     "6228416004": {
       "title": "Account Executive - SMB EMEA",
       "first_seen": "2026-12-21T14:52:11.867697+00:00"

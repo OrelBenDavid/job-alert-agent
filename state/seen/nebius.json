@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.187659+00:00",
-  "last_count": 57,
+  "last_success": "2026-12-30T14:01:01.287145+00:00",
+  "last_count": 55,
   "consecutive_failures": 0,
   "jobs": {
     "4965522101": {
@@ -103,10 +103,6 @@
       "title": "Security Analyst - Tier 3",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
     },
-    "4997919101": {
-      "title": "Security Compliance Coordinator",
-      "first_seen": "2026-11-26T16:44:07.734741+00:00"
-    },
     "4958485101": {
       "title": "Security Engineering Lead",
       "first_seen": "2026-08-27T14:03:31.438634+00:00"
@@ -130,10 +126,6 @@
     "4930028101": {
       "title": "Senior Backend Engineer",
       "first_seen": "2026-08-18T19:28:34.654195+00:00"
-    },
-    "5054481101": {
-      "title": "Senior Business and Data Analyst",
-      "first_seen": "2026-12-27T12:59:44.080712+00:00"
     },
     "5009601101": {
       "title": "Senior Customer AI Engineer - Token Factory",
@@ -232,5 +224,5 @@
       "first_seen": "2026-10-21T17:02:52.811980+00:00"
     }
   },
-  "last_board_total": 312
+  "last_board_total": 310
 }

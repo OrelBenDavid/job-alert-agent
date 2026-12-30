@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-30T05:56:24.184471+00:00",
-  "last_count": 39,
+  "last_success": "2026-12-30T14:01:01.284113+00:00",
+  "last_count": 38,
   "consecutive_failures": 0,
   "jobs": {
     "7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a": {
@@ -95,10 +95,6 @@
       "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
       "first_seen": "2026-11-22T11:00:37.007643+00:00"
     },
-    "6892d38a-5370-4aa4-ac42-572e9afaeb25": {
-      "title": "NOC Service Analyst (Student Position)",
-      "first_seen": "2026-12-22T16:36:48.564764+00:00"
-    },
     "83eaec09-649e-4ea6-b6c8-ace482eb2f59": {
       "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
       "first_seen": "2026-11-04T14:18:43.080260+00:00"
@@ -110,10 +106,6 @@
     "998b921e-04c5-4aef-b86d-1c13d518e53c": {
       "title": "Reinforcement Learning (RL) Researcher",
       "first_seen": "2026-10-12T10:35:45.180661+00:00"
-    },
-    "65414a97-b739-474c-bbea-8785f6534f2a": {
-      "title": "Reliability Testing Expert Engineer",
-      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "603cb801-760e-4155-be2c-f7f8951d75dc": {
       "title": "Research Engineer, Model Interpretability & Multimodal AI",
@@ -142,6 +134,10 @@
     "e5d147ca-0420-4483-94ad-63e2ea8265bd": {
       "title": "Senior Network System Architect",
       "first_seen": "2026-11-10T19:36:40.201189+00:00"
+    },
+    "65414a97-b739-474c-bbea-8785f6534f2a": {
+      "title": "Senior Reliability Testing Expert",
+      "first_seen": "2026-12-16T16:59:41.161371+00:00"
     },
     "5340f213-feba-4edf-ae92-46d53b86867e": {
       "title": "Signal and Power Integrity Engineer",

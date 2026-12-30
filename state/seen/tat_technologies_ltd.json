@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-30T05:56:24.217950+00:00",
-  "last_count": 3,
+  "last_success": "2026-12-30T14:01:01.333843+00:00",
+  "last_count": 4,
   "consecutive_failures": 0,
   "jobs": {
     "B32B25457C": {
       "title": "Lathe Operator חרט",
       "first_seen": "2026-11-15T16:13:48.291169+00:00"
+    },
+    "C55E899285": {
+      "title": "Project Manager מנהל.ת פרויקטים",
+      "first_seen": "2026-12-30T14:01:01.333843+00:00"
     },
     "8118358A13": {
       "title": "Quality Inspector מבקר.ת איכות",
@@ -16,5 +20,5 @@
       "first_seen": "2026-12-03T19:27:16.174086+00:00"
     }
   },
-  "last_board_total": 13
+  "last_board_total": 14
 }

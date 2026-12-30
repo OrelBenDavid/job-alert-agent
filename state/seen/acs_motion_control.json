@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-30T05:56:24.101717+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-30T14:01:01.173448+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "C7.777": {
       "title": "ATE Team leader",
       "first_seen": "2026-12-27T12:59:43.991654+00:00"
+    },
+    "86.D6C": {
+      "title": "Control Engineer",
+      "first_seen": "2026-12-30T14:01:01.173448+00:00"
     },
     "D1.B36": {
       "title": "Electronics Technician in Production",
@@ -56,5 +60,5 @@
       "first_seen": "2026-12-22T16:36:48.350899+00:00"
     }
   },
-  "last_board_total": 14
+  "last_board_total": 15
 }

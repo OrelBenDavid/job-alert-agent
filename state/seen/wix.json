@@ -1,15 +1,11 @@
 {
-  "last_success": "2026-12-30T05:56:24.099070+00:00",
-  "last_count": 39,
+  "last_success": "2026-12-30T14:01:01.170746+00:00",
+  "last_count": 37,
   "consecutive_failures": 0,
   "jobs": {
     "https://careers.wix.com/position/oracle-f9f9d5ad-229a-56f7-9b30-d5296de9c974-T1798462399-744000169243375": {
       "title": "Senior Enterprise Account Manager",
       "first_seen": "2026-12-29T17:05:56.875689+00:00"
-    },
-    "https://careers.wix.com/position/REF3097W-744000169098839": {
-      "title": "xEngineer (Backend-oriented) for Enterprise",
-      "first_seen": "2026-12-28T11:08:31.704401+00:00"
     },
     "https://careers.wix.com/position/oracle-6e649354-59c0-524d-8f4b-8648eb00d02d-T1798447872-744000169090479": {
       "title": "Wix Store – Employee Experience Student",
@@ -149,10 +145,6 @@
     },
     "https://careers.wix.com/position/REF3097W-744000152028049": {
       "title": "xEngineer (Backend oriented), Premium Billing Platform",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/REF3097W-744000149304000": {
-      "title": "xEngineer for Wix Headless",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/REF3097W-744000144261939": {
