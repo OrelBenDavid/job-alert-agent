@@ -1,16 +1,20 @@
 {
-  "last_success": "2026-12-31T14:18:04.964383+00:00",
-  "last_count": 2,
+  "last_success": "2026-12-31T21:18:17.686225+00:00",
+  "last_count": 3,
   "consecutive_failures": 0,
   "jobs": {
     "6202778004": {
       "title": "Director of Sales - Remote",
       "first_seen": "2026-10-20T19:07:44.179191+00:00"
     },
+    "6310282004": {
+      "title": "Loan Servicing Specialist - Remote",
+      "first_seen": "2026-12-31T21:18:17.686225+00:00"
+    },
     "6174396004": {
       "title": "Mortgage Account Executive - Remote",
       "first_seen": "2026-09-11T23:09:52.967255+00:00"
     }
   },
-  "last_board_total": 2
+  "last_board_total": 3
 }

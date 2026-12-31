@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-31T14:18:04.903123+00:00",
+  "last_success": "2026-12-31T21:18:17.645495+00:00",
   "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
@@ -24,7 +24,7 @@
       "first_seen": "2026-10-21T11:36:47.974677+00:00"
     },
     "19.77E": {
-      "title": "Senior RF Hardware Engineer",
+      "title": "Senior Antenna and RF Engineer",
       "first_seen": "2026-12-29T17:05:56.904012+00:00"
     }
   },

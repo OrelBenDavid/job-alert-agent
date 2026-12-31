@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T14:18:04.958716+00:00",
-  "last_count": 25,
+  "last_success": "2026-12-31T21:18:17.683608+00:00",
+  "last_count": 26,
   "consecutive_failures": 0,
   "jobs": {
     "8391555": {
@@ -74,6 +74,10 @@
     "8416860": {
       "title": "Senior Product Marketing Manager, Governance",
       "first_seen": "2026-11-25T19:06:15.923169+00:00"
+    },
+    "8517428": {
+      "title": "Senior Software Engineer",
+      "first_seen": "2026-12-31T21:18:17.683608+00:00"
     },
     "8516935": {
       "title": "Senior Solutions Engineer",
