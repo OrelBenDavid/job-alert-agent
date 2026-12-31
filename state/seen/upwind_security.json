@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-31T05:58:02.499259+00:00",
+  "last_success": "2026-12-31T14:18:05.017144+00:00",
   "last_count": 27,
   "consecutive_failures": 0,
   "jobs": {
@@ -43,10 +43,6 @@
       "title": "Frontend Software Engineer",
       "first_seen": "2026-08-20T06:56:59.899617+00:00"
     },
-    "67.773": {
-      "title": "Infrastructure Engineer",
-      "first_seen": "2026-12-24T18:37:32.250534+00:00"
-    },
     "1F.574": {
       "title": "Junior Software Engineer, Platforms",
       "first_seen": "2026-12-27T12:59:44.138139+00:00"
@@ -58,6 +54,10 @@
     "E3.571": {
       "title": "Mid Enterprise- Account Executive- Israeli Market",
       "first_seen": "2026-11-12T19:47:37.776974+00:00"
+    },
+    "67.773": {
+      "title": "Platform Engineer",
+      "first_seen": "2026-12-24T18:37:32.250534+00:00"
     },
     "52.375": {
       "title": "Pre-Sales Engineer- TLV",
@@ -112,5 +112,5 @@
       "first_seen": "2026-12-08T04:11:45.505846+00:00"
     }
   },
-  "last_board_total": 97
+  "last_board_total": 99
 }

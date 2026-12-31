@@ -1,11 +1,15 @@
 {
-  "last_success": "2026-12-31T05:58:02.382438+00:00",
-  "last_count": 13,
+  "last_success": "2026-12-31T14:18:04.906116+00:00",
+  "last_count": 14,
   "consecutive_failures": 0,
   "jobs": {
     "B9.67E": {
       "title": "AI Platform- Backend Software Engineer",
       "first_seen": "2026-12-15T11:56:50.318866+00:00"
+    },
+    "CE.079": {
+      "title": "AI Platform- Software Engineer Team Leader",
+      "first_seen": "2026-12-31T14:18:04.906116+00:00"
     },
     "0A.374": {
       "title": "Backend Software Engineer",
@@ -56,5 +60,5 @@
       "first_seen": "2026-11-18T20:20:40.851177+00:00"
     }
   },
-  "last_board_total": 41
+  "last_board_total": 42
 }

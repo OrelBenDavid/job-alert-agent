@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T05:58:02.428603+00:00",
-  "last_count": 32,
+  "last_success": "2026-12-31T14:18:04.966036+00:00",
+  "last_count": 33,
   "consecutive_failures": 0,
   "jobs": {
     "9a6153da-639d-413e-b9bf-68ebf5f8c269": {
@@ -123,6 +123,10 @@
       "title": "Product Director, Bionics",
       "first_seen": "2026-12-22T16:36:48.453594+00:00"
     },
+    "2a926cd3-bf5a-4520-b985-f7a8d9de7343": {
+      "title": "Senior Product Data Analyst",
+      "first_seen": "2026-12-31T14:18:04.966036+00:00"
+    },
     "49ce68d6-7838-45de-8ce7-4606b451e201": {
       "title": "Strategy & Ops Lead",
       "first_seen": "2026-12-24T10:02:09.252576+00:00"
@@ -132,5 +136,5 @@
       "first_seen": "2026-12-24T18:37:32.179323+00:00"
     }
   },
-  "last_board_total": 57
+  "last_board_total": 58
 }

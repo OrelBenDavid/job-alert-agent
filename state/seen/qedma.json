@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T05:58:02.473654+00:00",
-  "last_count": 4,
+  "last_success": "2026-12-31T14:18:04.993529+00:00",
+  "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
     "E5.772": {
@@ -18,7 +18,15 @@
     "CD.677": {
       "title": "Senior Quantum Researcher",
       "first_seen": "2026-12-16T16:59:41.185683+00:00"
+    },
+    "2A.770": {
+      "title": "Sr. Quantum Hardware & Error Reduction Researcher",
+      "first_seen": "2026-12-31T14:18:04.993529+00:00"
+    },
+    "2A.775": {
+      "title": "Technical Product Manager",
+      "first_seen": "2026-12-31T14:18:04.993529+00:00"
     }
   },
-  "last_board_total": 5
+  "last_board_total": 7
 }

@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T05:58:02.475108+00:00",
-  "last_count": 8,
+  "last_success": "2026-12-31T14:18:04.994944+00:00",
+  "last_count": 9,
   "consecutive_failures": 0,
   "jobs": {
     "59.573": {
@@ -34,7 +34,11 @@
     "26.F63": {
       "title": "Tax Manager",
       "first_seen": "2026-08-13T11:24:41.029739+00:00"
+    },
+    "B6.771": {
+      "title": "Treasury Assistant",
+      "first_seen": "2026-12-31T14:18:04.994944+00:00"
     }
   },
-  "last_board_total": 17
+  "last_board_total": 19
 }

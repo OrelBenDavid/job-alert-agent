@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T05:58:02.478637+00:00",
-  "last_count": 22,
+  "last_success": "2026-12-31T14:18:04.998063+00:00",
+  "last_count": 21,
   "consecutive_failures": 0,
   "jobs": {
     "8961954002": {
@@ -86,10 +86,6 @@
     "8944628002": {
       "title": "Staff Data Scientist- Foundation Models",
       "first_seen": "2026-11-16T19:29:33.201593+00:00"
-    },
-    "8934488002": {
-      "title": "Talent Acquisition Partner (Maternity Leave cover for 1 year)",
-      "first_seen": "2026-11-08T17:52:13.268735+00:00"
     }
   },
   "last_board_total": 48

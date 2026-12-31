@@ -1,12 +1,8 @@
 {
-  "last_success": "2026-12-31T05:58:02.389568+00:00",
-  "last_count": 27,
+  "last_success": "2026-12-31T14:18:04.912009+00:00",
+  "last_count": 26,
   "consecutive_failures": 0,
   "jobs": {
-    "3e6b46ef-3a45-41fa-bec7-338cb9683b82": {
-      "title": "Director of Supply Chain",
-      "first_seen": "2026-10-26T12:44:14.668705+00:00"
-    },
     "fa8e398e-7bd5-4c4b-bd89-0e8fcac30926": {
       "title": "FPGA Engineer",
       "first_seen": "2026-11-16T19:29:33.081029+00:00"
@@ -112,5 +108,5 @@
       "first_seen": "2026-11-08T10:06:45.229763+00:00"
     }
   },
-  "last_board_total": 37
+  "last_board_total": 36
 }

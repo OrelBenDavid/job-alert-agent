@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T05:58:02.491310+00:00",
-  "last_count": 9,
+  "last_success": "2026-12-31T14:18:05.010270+00:00",
+  "last_count": 10,
   "consecutive_failures": 0,
   "jobs": {
     "88.E47": {
@@ -31,6 +31,10 @@
       "title": "FP&A Analyst",
       "first_seen": "2026-08-26T13:07:18.688200+00:00"
     },
+    "2A.77D": {
+      "title": "Mobile Organic Growth Manager (Temporary for 9 months)",
+      "first_seen": "2026-12-31T14:18:05.010270+00:00"
+    },
     "04.47A": {
       "title": "Product Manager",
       "first_seen": "2026-10-20T14:14:49.902223+00:00"
@@ -40,5 +44,5 @@
       "first_seen": "2026-12-29T17:05:56.958419+00:00"
     }
   },
-  "last_board_total": 12
+  "last_board_total": 13
 }

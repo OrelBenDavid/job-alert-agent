@@ -1,6 +1,6 @@
 {
-  "last_success": "2026-12-31T05:58:02.359394+00:00",
-  "last_count": 37,
+  "last_success": "2026-12-31T14:18:04.883763+00:00",
+  "last_count": 35,
   "consecutive_failures": 0,
   "jobs": {
     "https://careers.wix.com/position/oracle-f9f9d5ad-229a-56f7-9b30-d5296de9c974-T1798462399-744000169243375": {
@@ -29,10 +29,6 @@
     },
     "https://careers.wix.com/position/oracle-7e18f090-fe25-593f-a526-605f43d6920a-T1790767998-744000169042409": {
       "title": "AI Marketing Builder",
-      "first_seen": "2026-12-27T12:59:43.983375+00:00"
-    },
-    "https://careers.wix.com/position/oracle-15a3e81f-47e3-5b76-9d2b-097a0646aeca-T1796110270-744000169042319": {
-      "title": "B2B Finance Business Partner",
       "first_seen": "2026-12-27T12:59:43.983375+00:00"
     },
     "https://careers.wix.com/position/oracle-0c16ba7b-8ac3-53fc-96dd-b49862035962-T1798352462-744000169041128": {
@@ -89,10 +85,6 @@
     },
     "https://careers.wix.com/position/oracle-25f2c6bd-bd3d-5a34-8742-fcec85101a32-T1789628523-744000168465990": {
       "title": "DevOps Engineer - xPlatforms",
-      "first_seen": "2026-12-23T18:03:49.837720+00:00"
-    },
-    "https://careers.wix.com/position/oracle-1cde0a80-e2b2-587b-95d6-dd600388f932-T1788788675-744000168042329": {
-      "title": "Product Manager - WOW",
       "first_seen": "2026-12-23T18:03:49.837720+00:00"
     },
     "https://careers.wix.com/position/oracle-d4b491b5-e4c2-56b6-ae19-3ae1695ba2a8-T1796290300-744000167634079": {
