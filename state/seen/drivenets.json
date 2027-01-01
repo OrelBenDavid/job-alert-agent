@@ -1,6 +1,6 @@
 {
-  "last_success": "2027-01-01T06:25:33.370743+00:00",
-  "last_count": 40,
+  "last_success": "2027-01-01T17:15:58.209587+00:00",
+  "last_count": 39,
   "consecutive_failures": 0,
   "jobs": {
     "AA.B6C": {
@@ -58,10 +58,6 @@
     "90.57A": {
       "title": "Product Manager, Network Domain",
       "first_seen": "2026-11-11T19:29:47.803144+00:00"
-    },
-    "33.67C": {
-      "title": "Program & Release Manager",
-      "first_seen": "2026-12-07T13:01:52.843247+00:00"
     },
     "A7.677": {
       "title": "Project Delivery Manager - AI Infrastructure Deployments",
@@ -164,5 +160,5 @@
       "first_seen": "2026-11-26T16:44:07.662704+00:00"
     }
   },
-  "last_board_total": 52
+  "last_board_total": 51
 }

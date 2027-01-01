@@ -1,5 +1,5 @@
 {
-  "last_success": "2027-01-01T06:25:33.356650+00:00",
+  "last_success": "2027-01-01T17:15:58.194553+00:00",
   "last_count": 43,
   "consecutive_failures": 0,
   "jobs": {
@@ -23,13 +23,13 @@
       "title": "Data Scientist",
       "first_seen": "2026-12-07T13:01:52.812512+00:00"
     },
-    "5041536101": {
-      "title": "DevOps Engineer",
-      "first_seen": "2026-11-19T20:25:30.203432+00:00"
-    },
     "5042127101": {
       "title": "DevOps Engineer",
       "first_seen": "2026-11-25T19:06:15.862342+00:00"
+    },
+    "5041536101": {
+      "title": "DevOps Engineer",
+      "first_seen": "2026-11-19T20:25:30.203432+00:00"
     },
     "4853323101": {
       "title": "Full Stack Developer",
@@ -131,6 +131,14 @@
       "title": "Software Architect",
       "first_seen": "2026-08-18T19:28:22.756143+00:00"
     },
+    "5036503101": {
+      "title": "Software Engineer",
+      "first_seen": "2026-11-17T15:51:27.161943+00:00"
+    },
+    "5030362101": {
+      "title": "Software Engineer",
+      "first_seen": "2026-11-10T19:36:40.115616+00:00"
+    },
     "5030360101": {
       "title": "Software Engineer",
       "first_seen": "2026-11-10T19:36:40.115616+00:00"
@@ -138,14 +146,6 @@
     "5024653101": {
       "title": "Software Engineer",
       "first_seen": "2026-11-03T16:57:44.503344+00:00"
-    },
-    "5030362101": {
-      "title": "Software Engineer",
-      "first_seen": "2026-11-10T19:36:40.115616+00:00"
-    },
-    "5036503101": {
-      "title": "Software Engineer",
-      "first_seen": "2026-11-17T15:51:27.161943+00:00"
     },
     "5028381101": {
       "title": "Software Engineer Data Platform",
@@ -176,5 +176,5 @@
       "first_seen": "2026-12-17T19:38:47.313740+00:00"
     }
   },
-  "last_board_total": 99
+  "last_board_total": 98
 }
