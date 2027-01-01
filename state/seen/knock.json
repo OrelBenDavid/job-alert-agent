@@ -1,6 +1,6 @@
 {
-  "last_success": "2027-01-01T17:15:58.238419+00:00",
-  "last_count": 3,
+  "last_success": "2027-01-01T23:27:57.362458+00:00",
+  "last_count": 2,
   "consecutive_failures": 0,
   "jobs": {
     "6202778004": {
@@ -10,11 +10,7 @@
     "6310282004": {
       "title": "Loan Servicing Specialist - Remote",
       "first_seen": "2026-12-31T21:18:17.686225+00:00"
-    },
-    "6174396004": {
-      "title": "Mortgage Account Executive - Remote",
-      "first_seen": "2026-09-11T23:09:52.967255+00:00"
     }
   },
-  "last_board_total": 3
+  "last_board_total": 2
 }
