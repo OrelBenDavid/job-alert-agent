@@ -1,5 +1,5 @@
 {
-  "last_success": "2027-01-01T23:27:57.433882+00:00",
+  "last_success": "2027-01-02T05:48:41.827075+00:00",
   "last_count": 6,
   "consecutive_failures": 0,
   "jobs": {
@@ -15,13 +15,13 @@
       "title": "HR Applications Specialist",
       "first_seen": "2026-12-28T11:08:31.836450+00:00"
     },
-    "8278521": {
-      "title": "Senior Product Manager",
-      "first_seen": "2026-10-19T12:52:15.572235+00:00"
-    },
     "8273430": {
       "title": "Senior Product Manager",
       "first_seen": "2026-10-14T11:38:23.232902+00:00"
+    },
+    "8278521": {
+      "title": "Senior Product Manager",
+      "first_seen": "2026-10-19T12:52:15.572235+00:00"
     },
     "7694156": {
       "title": "VP R&D",
